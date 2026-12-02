@@ -1,4 +1,4 @@
-name: Deploy NgekosAja public demo to GitHub Pages
+name: Deploy NgekosAja to GitHub Pages
 
 on:
   push:

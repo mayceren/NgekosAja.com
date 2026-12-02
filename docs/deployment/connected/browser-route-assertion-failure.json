@@ -1,0 +1,21 @@
+{
+  "scope": "local-connected-artifact-with-mocked-supabase",
+  "passed": [
+    "Fresh visitor and legacy Demo preference open Connected guest home; empty catalogue has no sample fallback or role selector",
+    "Navbar routes to genuine Supabase forms with secondary Demo actions and no local identity selector"
+  ],
+  "failed": [
+    {
+      "type": "TimeoutError",
+      "message": "LOCAL_BROWSER_PREDICATE_TIMEOUT"
+    }
+  ],
+  "javascript_errors": [],
+  "console_errors": [],
+  "asset_failures": [],
+  "blocked_unmocked_external": [],
+  "cloud_requests_sent": 0,
+  "emails_sent": 0,
+  "live_pages_tested": false,
+  "status": "failed"
+}

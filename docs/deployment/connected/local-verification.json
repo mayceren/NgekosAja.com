@@ -1,0 +1,116 @@
+{
+  "checked_at": "2026-12-02T15:06:46.477Z",
+  "scope": "local-connected-revision-audit",
+  "cloud_calls": 0,
+  "emails_sent": 0,
+  "commit_or_push": false,
+  "node_tests": {
+    "passed": 54,
+    "failed": 0,
+    "suites": [
+      "tests/pages-build.test.mjs",
+      "tests/backend-core.test.mjs",
+      "tests/live-core.test.mjs",
+      "tests/complaint-engine.test.mjs",
+      "tests/payment-edge.test.mjs"
+    ]
+  },
+  "demo_domain": {
+    "passed": 30
+  },
+  "artifact": {
+    "success": true,
+    "scope": "local-static-artifact",
+    "files": 72,
+    "asset_references": 54,
+    "base_path": "/NgekosAja.com/",
+    "connected_enabled": true,
+    "default_mode": "connected",
+    "cloud_payment_enabled": false,
+    "credentials_found": 0,
+    "remote_operations": 0
+  },
+  "syntax_files": 49,
+  "local_links": {
+    "documents": 6,
+    "checked": 87,
+    "missing": []
+  },
+  "protected_paths_unchanged": [
+    "supabase/migrations",
+    "supabase/functions",
+    "supabase/config.toml",
+    "config/runtime.js",
+    "index.html",
+    "css"
+  ],
+  "frozen_b2_artifacts_unchanged": true,
+  "browser": {
+    "connected_demo_groups": 9,
+    "full_demo_groups": 11,
+    "auth_artifact_mock_groups": 51,
+    "unexpected_errors": 0,
+    "cloud_requests_sent": 0,
+    "emails_sent": 0,
+    "responsive": [
+      {
+        "width": 1440,
+        "height": 900,
+        "demo_public_routes": 3,
+        "demo_dashboards": 3,
+        "overflow": false,
+        "connected_auth_forms": 2
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "demo_public_routes": 3,
+        "demo_dashboards": 3,
+        "overflow": false,
+        "connected_auth_forms": 2
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "demo_public_routes": 3,
+        "demo_dashboards": 3,
+        "overflow": false,
+        "connected_auth_forms": 2
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "demo_public_routes": 3,
+        "demo_dashboards": 3,
+        "overflow": false,
+        "connected_auth_forms": 2
+      },
+      {
+        "width": 360,
+        "height": 800,
+        "demo_public_routes": 3,
+        "demo_dashboards": 3,
+        "overflow": false,
+        "connected_auth_forms": 2
+      }
+    ]
+  },
+  "source_auth": {
+    "scope": "local-connected-auth-regression-with-mocked-http",
+    "artifact_subpath": false,
+    "cloud_requests_sent": 0,
+    "email_requests_sent": 0,
+    "blocked_external": [],
+    "status": "passed",
+    "groups": 51,
+    "javascript_errors": []
+  },
+  "cloud_readonly_reference": "docs/deployment/connected/cloud-readonly-review.json",
+  "cloud_readonly_failed_checks": [
+    "development_properties_not_published"
+  ],
+  "public_release": "NO-GO: hosted security/data/callback approval and live deployment E2E pending",
+  "status": "local-checks-passed-public-release-blocked",
+  "documentation_checked_at": "2026-12-02T15:10:08.340200+00:00",
+  "workflow_yaml": "validated with PyYAML BaseLoader; minimum permissions and dist artifact verified"
+}

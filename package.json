@@ -12,6 +12,7 @@
     "preview:pages": "node scripts/preview-pages.mjs",
     "test:pages": "node --test tests/pages-build.test.mjs",
     "test:pages-browser": "python tests/pages_browser.py",
+    "test:pages-audit": "node scripts/pages-local-audit.mjs",
     "dev": "node scripts/serve-auth.mjs",
     "auth:configure": "node scripts/configure-auth.mjs",
     "auth:provision-development": "node scripts/provision-development-accounts.mjs",

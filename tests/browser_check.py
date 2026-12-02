@@ -24,7 +24,9 @@ with sync_playwright() as p:
     blocked_external.append(target.scheme+'://'+target.netloc+target.path)
     route.abort()
   context.route('**/*',offline_guard)
- context.add_init_script("localStorage.setItem('ngekosaja.mode.v3','demo')")
+ # This dedicated Demo regression models a previously explicit choice. Initial
+ # Connected defaults and real selection are covered by the Pages Auth suite.
+ context.add_init_script("localStorage.setItem('ngekosaja.mode.v3','demo');sessionStorage.setItem('ngekosaja.demo.intent.v1','explicit')")
  page=context.new_page()
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)

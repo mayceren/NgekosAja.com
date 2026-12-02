@@ -1,42 +1,46 @@
-# Deployment architecture
+# Deployment architecture — Connected default, optional Demo
 
-Phase7 mempersiapkan **public product demonstration** melalui GitHub Pages. UI/UX, framework, data model dan Supabase development existing dipertahankan. Branding tetap NgekosAja.com sebagai platform PropTech; tidak menambah label akademik pada interface.
+Revisi 2 Desember 2026 menggantikan build Demo-only sebelumnya. Website tetap HTML/CSS/Vanilla JS, GitHub Pages pada `/NgekosAja.com/`, dan Supabase existing sebagai backend. Tidak ada redesign atau migrasi database.
 
 ```text
-Repository public / main (setelah push disetujui)
-    GitHub Actions build: contents:read
-      Node24 → unit tests offline → allowlist build → artifact verification
-      dist/ → upload-pages-artifact
-    GitHub Actions deploy: pages:write + id-token:write
-      configure-pages (enablement:false) → deploy-pages
-    https://mayceren.github.io/NgekosAja.com/
-      Demo role switching → LocalStorage → simulated business flows
-
-Development source / localhost
-    config/runtime.js existing → Supabase Auth/PostgreSQL/RLS/Realtime/Storage
-    Backend deployment, fixture tests and automation remain separate approvals
+Reviewed main → GitHub Actions build/verify → dist/ → Pages (approval pending)
+  Fresh visitor → Connected guest homepage → published catalogue RPC / RLS
+  Masuk / Daftar → existing Supabase Auth → PostgreSQL profile / trusted roles
+  Coba Mode Demo → explicit tab intent → sample LocalStorage → role selector
+  Keluar dari Demo → dispose Demo UI → anonymous Connected home
 ```
 
-## Artifact boundary
+## Safe build
 
-[Explicit file manifest](../../scripts/pages-public-files.json) berisi 70 file: index, 6 CSS, 42 JS aplikasi dan 21 aset lokal/lisensi yang diperlukan. Dua file generated (`config/runtime.js`, `.nojekyll`) menghasilkan **72 file** dalam dist. File baru di root, js, assets atau directory lainnya tidak otomatis ikut artifact: manifest harus direview untuk menambahnya. Markdown internal, tests/fixtures/results, migration/dumps, logs, `.git`, `.github`, tooling, node_modules dan `.env` tidak disalin.
+[Allowlist](../../scripts/pages-public-files.json) tetap 70 source files: index, 6 CSS, 42 JS dan 21 aset/lisensi. Runtime dan `.nojekyll` generated menghasilkan **72 file**. Build tidak menyalin root repository, `.env`, config development, docs, tests, fixtures, logs, migration, dumps, node_modules atau administrative scripts.
 
-[Build library](../../scripts/lib/pages-build.mjs) memakai Node standard library; tidak membaca environment secret atau runtime config development. Config browser generated hanya berisi `deploymentMode:public-demo`, `defaultMode:demo`, `connectedEnabled:false`. Tidak ada Supabase URL, publishable key, service key, password atau session di config tersebut. SDK yang sudah lokal tetap tersedia sebagai aset existing, tetapi public demo tidak membuat client atau koneksi Cloud.
+[pages-public.json](../../config/pages-public.json) adalah input yang sengaja publik. Validator menerima hanya exact Supabase Project URL, `sb_publishable_` key, `deploymentMode:public-connected`, `defaultMode:connected`, `connectedEnabled:true`, `paymentSimulationEnabled:false`. Unknown fields, secret keys, project lain dan flag settlement aktif ditolak. `config/runtime.js` development tidak dievaluasi/disalin; environment secret tidak dibaca. Publishable Key bukan otorisasi admin: RLS dan API server tetap menegakkan akses.
 
-Build memvalidasi seluruh source allowlist sebelum mengganti **hanya directory dist yang telah diverifikasi berada langsung di root project**. Symlink input/output ditolak. Verify menolak file output tambahan, runtime config berbeda, pola credential, missing/root-absolute/path-escaping asset dan casing tidak cocok. Tidak menggunakan seluruh root repository sebagai artifact. Dist diabaikan Git; workflow selalu membangunnya ulang.
+Symlink, traversal, output tambahan, credential patterns, asset root-absolute/missing/case mismatch dan runtime berbeda ditolak verifier. Hanya fixed `dist/` yang telah dicek berada langsung di root project dapat diganti. Dist diabaikan Git. Build publik meredaksi empat alamat fixture dari allowlist UI payment yang hanya relevan lokal; source development dan semua pembatasan server tetap utuh. Verifier menolak identitas fixture literal dalam artifact.
 
-Hanya index dalam artifact mendapat meta Referrer Policy `no-referrer` dan CSP publik: script/font dari self, gambar self/data/blob, style self/inline untuk UI existing, **connect-src 'none'**, object none, base/form self. Browser menolak HTTP API dan WebSocket dari Demo sebagai lapisan tambahan. Source index dan development Connected tidak diberi CSP ini. CSP/meta bukan pengganti RLS; fitur backend tetap memerlukan persetujuan dan audit tersendiri.
+## CSP dan subpath
 
-## Routing dan state
+Index artifact mendapat `no-referrer` serta CSP: scripts/font self; styles self/inline untuk UI existing; images self/data/blob dan exact origin Storage project; object none, base/form self. `connect-src` hanya:
 
-Asset HTML relatif (`css/...`, `js/...`, `assets/...`) dan font CSS relatif (`../assets/...`) bekerja pada subpath. Navigasi menggunakan `#/...`; server menerima index yang sama saat refresh, tanpa SPA rewrite atau404 fallback. History Auth mempertahankan `location.pathname`, dan callback builder mempertahankan directory project. Receipt dicetak dari DOM yang sama, tanpa stylesheet root-absolute atau URL backend baru.
+```text
+https://wfmhsbdfdcugxblqsaob.supabase.co
+wss://wfmhsbdfdcugxblqsaob.supabase.co
+```
 
-Demo memakai namespace LocalStorage existing, dipisahkan dari Auth sessions dan data backend. Public build memaksa Demo meskipun browser menyimpan preferensi connected; callback nyata dibersihkan, mode switch connected ditolak dan tombol terkait diganti pemilih peran dengan komponen existing. Source localhost tanpa flag public tetap berperilaku seperti sebelumnya. Ini kontrol produk; otorisasi backend tetap harus ditegakkan RLS/Edge, bukan mengandalkan flag frontend.
+Tidak ada wildcard jaringan, unsafe-eval, CDN atau origin pembayaran tambahan. CSP memperbolehkan koneksi yang sah; RLS/Storage/Edge masih menentukan otorisasi. Mock browser menguji fetch Auth/REST/signing, signed image dan WebSocket tanpa terhubung ke Cloud. Source localhost tidak diberi CSP artifact ini.
 
-## Workflow privileges dan batas
+Assets HTML relatif dan fonts CSS relatif bekerja pada subpath. Navigasi hash `#/...` mempertahankan index pada refresh. Callback builder memakai `index.html?auth_flow=...` dalam directory project, membuang hash/query sebelumnya. Receipt memakai DOM/print styles existing.
 
-Build hanya `contents:read`; checkout tidak menyimpan credential Git. Deploy saja mendapat `pages:write` dan `id-token:write`, memakai environment `github-pages` dan hanya branch main. Concurrency tidak membatalkan deployment yang sedang berjalan. Tidak ada Supabase secret, npm install, third-party action, migration, seed, Auth admin, Edge deploy atau Cron activation. Setup Pages tidak otomatis mengaktifkan hosting (`enablement:false`).
+## Session dan pemisahan Demo
 
-Actions resmi yang diverifikasi pada2Desember2026: checkout v6, setup-node v6, configure-pages v5, upload-pages-artifact v4 dan deploy-pages v5. Workflow belum dijalankan di GitHub; kompatibilitas runner/action dan permissions aktual masih harus dibuktikan pada deployment pertama. [Setup](GITHUB_PAGES_SETUP.md).
+Legacy `localStorage:ngekosaja.mode.v3=demo` diabaikan saat startup. Hanya `sessionStorage:ngekosaja.demo.intent.v1=explicit`, ditulis setelah pilihan Demo, yang mempertahankan mode saat refresh. Tab baru dengan hanya preferensi lama mulai Connected; pilihan satu tab tidak memaksa tab lain berpindah. SessionStorage yang diblokir masih memungkinkan Demo volatil, tanpa jaminan refresh.
 
-Phase6 deferred48jam dan scheduled worker yang belum lulus tidak diubah menjadi lulus oleh Phase7. Public Demo dapat dipersiapkan terpisah sesuai keputusan pengguna; deployment Connected dan kesiapan backend penuh tetap mempunyai gate sendiri.
+Auth callback yang valid selalu memilih Connected dan membersihkan intent Demo. Masuk/Daftar tidak menjalankan `registerDemo`; error Cloud tidak mengubah mode atau membuat identitas lokal. Masuk Demo ditolak ketika identitas Supabase aktif. Entry/exit membersihkan client, subscription, cache, pending payment UI dan percakapan terpilih; data sample tidak dihapus kecuali Reset. Auth persistence/PKCE/profile/role/protected routes existing dipertahankan.
+
+Public `paymentSimulationEnabled:false` menolak capability/settlement sebelum transport dan menyajikan info Demo pada checkout/tagihan/Boost. Demo memakai simulator lokal existing. Flag frontend bukan security boundary server: payment RPC server-only, exact development identities, project/environment checks, JWT dan CORS server tidak dilonggarkan.
+
+## Actions dan publication gate
+
+[Workflow](../../.github/workflows/deploy-pages.yml) hanya menguji build offline, build, verify, upload dist dan deploy resmi. Build `contents:read`; deploy `pages:write`/`id-token:write`, branch main/environment guard; enablement false, checkout credentials tidak disimpan. Tidak ada command Supabase atau secrets backend. Belum ada workflow/deployment live pada revisi ini.
+
+Implementasi lokal tidak memberi persetujuan publikasi. Audit Cloud read-only menemukan risiko Auth dan published fixture; [approval plan](GITHUB_PAGES_SETUP.md) dan [security review](SECURITY_CHECKLIST.md) harus diselesaikan. Phase6 deferred/scheduler belum ditutup; tidak ada Cron activation.

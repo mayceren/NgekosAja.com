@@ -1,41 +1,41 @@
-# Phase7 testing — evidence separation
+# Phase 7 revision — testing evidence
 
-Tanggal **2 Desember 2026**. Target QA adalah artifact lokal pada `/NgekosAja.com/`; **belum ada deployment GitHub Pages yang aktif dan diverifikasi**. Semua pengujian Phase7 tidak memakai credential akun Cloud atau mengirim email.
+Tanggal **2 Desember 2026**. Connected default dan Demo opsional diuji lokal; **login/signup publik di deployment URL belum diuji**. Tidak ada Cloud signup/login/email atau remote write dalam suite revisi ini.
 
-| Kategori | Hasil aktual / sumber |
+| Kelompok | Bukti dan batas |
 | --- | --- |
-| Static build |72file,54HTML/CSS asset references valid, config public demo tanpa backend key, secret findings0; `npm run build`, `npm run verify:pages` |
-| Safe build unit/integration |10tes lulus: allowlist/private config exclusion, source credential rejection, output/config tamper, root/missing/case paths, junction denial, secret patterns, public mode/callback, connected defaults/callbacks, loopback artifact serving/internal path denial, workflow contract |
-| Node / domain regression | **37 tes Node lulus, 0 gagal**, sudah termasuk 10 tes build di atas dan 27 tes backend-core/live-core/complaint-engine. **30 skenario domain Demo lulus** secara terpisah. [Audit final lokal](local/local-verification.json); tidak dijumlahkan sebagai Cloud tests |
-| Artifact browser | [Chromium local report](local/browser-results.json): public Demo default, images/fonts/styles/scripts,12hash routes+refresh, callback stripping, responsive/mobile; actual local DOM/SDK, tidak memanggil Cloud |
-| Full Demo regression |11kelompok pada dist/subpath; hasil tertanam pada report browser: marketplace/filter/detail/gallery/favorites/compare, pembayaran gagal/berhasil+fee+owner sync+receipt PDF, isolasi demo, invoice/finance, keluhan/attachment/chat, Boost/property/room/tenant workflows, persistence/reset/mobile |
-| Existing Auth regression |51kelompok dengan SDK/DOM asli + **mock HTTP Auth/PostgREST**, [report](local/auth-mock/auth-browser-results.json), [transport boundary](local/auth-mock/boundary-results.json). Login/signup/logout/session/role/protected routes/profile/PKCE/recovery diuji sintetis; bukan Cloud signup atau email |
-| Cloud tests Phase7 | **Belum dijalankan**: tidak signup/login akun Cloud, CORS/Realtime/Storage live atau remote mutation. Public artifact sengaja disconnected; bukti Phase1–6 terdahulu tidak dihitung sebagai tes Phase7 |
-| Live GitHub Pages | **Belum dijalankan**: GitHub metadata sebelum persiapan menunjukkan has_pages=false; web read target tidak memberi bukti halaman aktif. Workflow upload/deploy/HTTPS URL harus diverifikasi setelah approval dan aktivasi |
-| Manual pengguna | **Belum dilaporkan** untuk deployment ini; input password dari sesi terdahulu bukan manual test Phase7 |
+| Build/verifier |72 allowlisted files,54 HTML/CSS asset references; Connected true, payment false, public-only runtime, credential scan0. `npm run build` / `npm run verify:pages` |
+| Build unit/integration |13 tes lokal lulus: input/config/secret validation, output tamper, paths/casing/junction, explicit Demo persistence/migration/callback, public payment pre-transport denial dan workflow/preview boundary |
+| Regresi lokal akhir | **54 tes Node lulus/0 gagal**, termasuk 13 build dan backend-core/live-core/complaint-engine/payment Edge mock; **30 skenario domain Demo lulus** terpisah. [Audit revisi](connected/local-verification.json), tanpa Cloud calls |
+| Auth artifact mock | **51 kelompok lulus**, SDK/DOM asli pada `/NgekosAja.com/` dengan HTTP mock, [hasil](connected/auth-artifact-mock/auth-browser-results.json), [boundary](connected/auth-artifact-mock/boundary-results.json). Signup session/no-session/duplicate, login/password, profile/role, session reload/logout, PKCE, recovery, email change, denied routes dan signed-in Demo refusal. Bukan Cloud Auth pass |
+| Connected/Demo artifact browser | [Hasil terbaru](connected/browser-results.json): default/legacy preference, real forms, signup gagal tidak membuat Demo, empty/error catalogue, explicit role/refresh/reset/exit, responsive, exact-origin CSP mock fetch/image/WebSocket, blocked public payment. Report status harus passed sebelum readiness lokal dianggap lulus |
+| Full Demo regression |11 kelompok UI existing dijalankan oleh harness pada artifact setelah explicit Demo setup; receipt PDF dan hasil tersimpan di report browser. Tidak mengirim request backend selama Demo |
+| Source localhost Auth |51 kelompok Auth mock juga lulus pada source development, [report](connected/auth-source-mock/auth-browser-results.json), [boundary](connected/auth-source-mock/boundary-results.json); menjaga kompatibilitas alur akun existing tanpa CSP artifact. Tidak dijumlahkan sebagai Cloud pass |
+| Cloud read-only aktual | [Review](connected/cloud-readonly-review.json): schema/RLS/role/Storage metadata, GET Auth settings, anonymous catalogue/private-read checks dan payment OPTIONS. **Published fixture check gagal (count1)**; tujuh kontrol lain lulus. Tidak disimpulkan semua security siap publik |
+| Live Cloud Auth/Realtime/Storage | **Belum dijalankan dalam revisi**: tidak membuat akun, mengirim email, memakai existing private accounts, upload atau settlement. Mock WebSocket/signing membuktikan CSP compatibility saja, bukan RLS lintas-user live |
+| GitHub Actions/Pages live | **Belum dijalankan**. Local Node20.12.0/Windows bukan bukti CI Linux/Node24 atau URL deployment aktif |
+| Manual pengguna | Belum dilaporkan untuk revisi ini |
 
-Responsive browser memeriksa1440×900,1024×768,768×1024,390×844 dan360×800, public pages serta dashboard sesuai rincian JSON terbaru. Report yang gagal tidak boleh diperlakukan sebagai pass; ringkasan readiness mengikuti status report final. Console errors, resource failures dan request eksternal yang dicoba harus0. Browser smoke dan existing11kelompok Demo disimpan terpisah dari51mock Auth; jangan dijumlahkan menjadi Cloud pass.
+Raw report build Demo-only sebelumnya dalam `local/` dipertahankan sebagai **histori**, bukan hasil revisi Connected. Receipt gagal awal pada `connected/` juga dipertahankan: predicate polling harness berbenturan dengan CSP dan mock capability/route assertion belum sesuai router backend. Perbaikan hanya pada harness/error UI; CSP script-src self tidak dilonggarkan dan tidak ada request yang lolos ke Cloud.
 
-Hasil akhir: **6 kelompok browser subpath + 11 kelompok existing Demo lulus**, termasuk5ukuran×(5public pages+3dashboard) tanpa document overflow; Console/resource errors0 dan receipt PDF berhasil. CSP `connect-src 'none'` aktif pada artifact yang diuji. Parser YAML memvalidasi workflow/permissions/dist path; syntax47file JavaScript valid dan seluruh tautan dokumen lokal valid. Migration16beserta15migration sebelumnya dan Supabase function/config files tidak berubah; SHA tersimpan di audit final. GitHub Actions/Linux/Node24 belum dijalankan; hasil Node lokal berasal dari20.12.0 dan tidak dianggap hasil CI.
+**Hasil final browser: 9 kelompok Connected/Demo + 11 kelompok regresi UI Demo lulus.** Signup duplicate/failure hanya memanggil endpoint mock satu kali, tanpa identitas Demo baru atau recovery/resend otomatis; explicit Demo/refresh/exit dan lima viewport lulus, unexpected JavaScript/Console/resource failures0. CSP mock signing/image/WebSocket lulus; payment publik berhenti sebelum transport. Ini tidak membuktikan login/signup Cloud atau delivery email publik. Audit syntax49file dan seluruh tautan dokumen lokal valid; backend migrations/functions/config dan frozen B2 artifacts tidak berubah.
 
-## Reproduksi
+## Menjalankan QA aman
 
 ```powershell
 npm run test:pages
 npm run build
 npm run verify:pages
 npm run test:pages-browser
-python tests/pages_connected_regression.py
+python tests/pages_connected_regression.py --artifact
 ```
 
-Node unit test hanya file sintetis dan server loopback, tidak network eksternal. QA browser memerlukan Playwright/Chromium pada environment development; website dan CI static build tidak memerlukannya. Tidak ada dependency browser berbayar yang ditambahkan. Source/runtime scripts tidak menginstal Supabase atau menjalankan CLI dari workflow.
+Harness memulai server loopback miliknya, browser profiles baru, mock exact Supabase HTTP origin dan memblokir transport eksternal lainnya; WebSocket mock tidak melakukan connect_to_server. Form email/password memakai nilai sintetis, tidak credential akun Cloud. Mock signup/recover/resend tidak mengirim email. CSP tetap aktif; polling test memakai DevTools function calls agar tidak memerlukan unsafe-eval di produk. Semua server milik harness ditutup pada finally.
 
-PDF lokal di `.database-test/pages-browser/receipt-demo.pdf` membuktikan renderer cetak Chromium menghasilkan dokumen, bukan bukti deployment/payment asli. Temporary browser profiles kosong dan semua proses server milik harness ditutup saat selesai. Jangan membuka private administrative files melalui web server; preview hanya melayani dist.
+Viewport1440×900,1024×768,768×1024,390×844 dan360×800 mencakup login/register Connected, public Demo pages dan Owner/Tenant/Admin dashboards. Console/error yang berasal dari response422/503 yang sengaja dimock dipisahkan dari unexpected script/resource/CSP failures. Tidak menghitung response error yang sengaja diuji sebagai kegagalan aplikasi; tidak mengabaikan error lain.
 
-## Regresi backend yang tidak diulang
+## Batas dan langkah live setelah approval
 
-SQL migration/functions/RLS/config tidak diubah Phase7, sehingga remote database/migration/E2E finansial tidak diulang. Phase6 tetap memiliki deferred48–72jam, scheduled worker StageC dan gap manual/Storage terdokumentasi. [Status aktual Phase6](../automation/CLOUD_STAGE_B.md). Local Auth mock dan public-demo flags tidak mengubah hasil Cloud historis atau mengizinkan deployment Connected.
+SQL migration, server payment functions, RLS/grants/config tidak diubah; remote migration/financial tests tidak diulang. Regresi domain/core/Edge yang relevan dicatat terpisah dalam audit akhir revisi. Phase6 deferred48jam dan scheduled worker tetap [pending](../automation/CLOUD_STAGE_B.md).
 
-## Pengujian setelah deployment — belum dilakukan
-
-Periksa workflow artifact/dist dan deployed commit SHA; buka target HTTPS dan ulangi home/marketplace/detail/hash refresh, role Demo, checkout/receipt/Boost, mobile dan Console/Network. Catat tanggal, URL, commit, hasil dan batas sebagai **live Pages smoke**, terpisah dari hasil lokal. Jika Connected disetujui kemudian, audit exact callback origin/subpath, session persistence, protected routes/RLS/isolation, Realtime, Storage dan CORS terlebih dahulu; pengujian yang dapat mengirim email memerlukan scope/approval tersendiri.
+Sesudah security gate dan deployment disetujui: verifikasi commit/artifact/HTTPS/subpath, lalu login/logout/session/protected routes memakai akun testing existing melalui terminal privat/browser, dengan plan dan approval tersendiri. Signup/verification/recovery/email change harus mempunyai scope serta penerima email yang disetujui; jangan mengulang kejadian pengiriman email otomatis. Catat hasil live dan manual terpisah dari mock. Jangan membuat ulang akun, reset remote, mengaktifkan Cron atau menambah payment origin sebagai bagian hosting.

@@ -1,6 +1,8 @@
 # NgekosAja.com
 
-**Phase7 — persiapan GitHub Pages untuk public product demo.** Target `https://mayceren.github.io/NgekosAja.com/`; **belum dipublikasikan/diverifikasi live**. Build menghasilkan `dist/` dengan allowlist eksplisit dan config Demo-only tanpa key/backend connection. Workflow GitHub Actions men-deploy hanya artifact tersebut; tidak menjalankan migration, Edge deployment, email atau konfigurasi Supabase. UI/UX dan source Connected localhost existing dipertahankan.
+**Phase 7 revisi — Connected sebagai default, Demo opsional.** Target GitHub Pages `https://mayceren.github.io/NgekosAja.com/`; **belum dipublikasikan atau diuji live**. Masuk/Daftar memakai Supabase Auth existing; Coba Mode Demo pada kedua halaman membuka pemilihan peran secara sukarela. Pilihan Demo bertahan saat refresh dalam tab yang sama; Keluar dari Demo kembali ke homepage normal. Preferensi otomatis dari build Demo lama tidak diadopsi. UI/UX existing dipertahankan.
+
+Build `dist/` tetap memakai allowlist 72 file. Runtime dibuat dari [public-only config](config/pages-public.json), berisi Project URL/Publishable Key dan flag yang divalidasi; config development tidak disalin. CSP membatasi koneksi HTTPS/WSS ke exact Supabase project. **Settlement publik dinonaktifkan**; checkout simulasi lengkap tersedia di Demo lokal. Identitas fixture development tidak disertakan dalam artifact.
 
 ```powershell
 npm run test:pages
@@ -9,7 +11,7 @@ npm run verify:pages
 npm run preview:pages
 ```
 
-Buka **http://127.0.0.1:5501/NgekosAja.com/**. [Setup dan langkah commit/push/Settings Pages](docs/deployment/GITHUB_PAGES_SETUP.md), [arsitektur](docs/deployment/DEPLOYMENT_ARCHITECTURE.md), [security review](docs/deployment/SECURITY_CHECKLIST.md), [hasil test terpisah](docs/deployment/TESTING.md), [readiness](docs/deployment/PHASE7_READINESS.md). Commit/push/aktivasi Pages memerlukan persetujuan; tidak dilakukan pada persiapan lokal. Redirect Auth dan Connected publik tetap audit/persetujuan tersendiri; origin payment simulator tidak ditambahkan. GO persiapan Demo ini mengikuti keputusan hosting terbaru dan tidak menutup gate backend Phase6 berikut.
+Buka **http://127.0.0.1:5501/NgekosAja.com/**. Ini preview dengan backend existing, sehingga interaksi akun nyata dapat mengubah Cloud/meminta email; automated QA memakai mock terpisah. [Setup dan approval plan](docs/deployment/GITHUB_PAGES_SETUP.md), [arsitektur](docs/deployment/DEPLOYMENT_ARCHITECTURE.md), [security review](docs/deployment/SECURITY_CHECKLIST.md), [testing](docs/deployment/TESTING.md), [readiness](docs/deployment/PHASE7_READINESS.md). **NO-GO publikasi Connected terbuka**: audit read-only menemukan signup aktif/Confirm Email nonaktif, callback Pages belum ada dan satu properti fixture masih published. Tidak ada perubahan Cloud, akun/password, email, Cron, commit atau push pada revisi ini; publikasi dan perubahan hosted config menunggu persetujuan terpisah. Gate Phase 6 berikut tetap berlaku.
 
 Phase 6 menambahkan **Smart Automation & Intelligent Operations**: recurring invoice dan reminder server-only, follow-up keluhan, analisis aturan v3, serta Automation Center administrator read-only. **Cloud:16migration applied, pg_cron1.6.4, dua jobs/settings nonaktif. B2 langsung lulus18kelompok Cloud E2E dan postflight read-only terpisah21checks pada2Desember2026.** Delapan run nyata **manual**, bukan scheduled worker. [Hasil B2](docs/automation/CLOUD_STAGE_B.md), [completion](docs/automation/PHASE6_COMPLETION.md), [testing terpisah](docs/automation/TESTING.md), [Tahap A/ACL](docs/automation/CLOUD_STAGE_A.md). Fixture approved dibuat dan ditutup tanpa DELETE; tidak ada email, perubahan akun/password/role, settlement baru, reset, deploy ulang atau git push.
 

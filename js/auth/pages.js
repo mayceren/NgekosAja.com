@@ -139,7 +139,7 @@
         '<a class="auth-forgot" href="#/verify">Email belum diverifikasi?</a>';
     }
     const config = A.configurationError || A.configError();
-    return `<main class="auth-layout auth-connected" id="main" tabindex="-1"><section class="auth-story"><img src="assets/images/room-2.jpg" alt="Kamar nyaman bernuansa natural"><div class="auth-story-overlay"></div>${N.logo()}<div class="auth-story-copy"><span class="eyebrow">RUANG BARU. CERITA BARU.</span><h2>Pulang ke tempat<br>yang terasa <em>seperti rumah.</em></h2><p>Satu identitas, akses yang sesuai, dan urusan kos yang lebih tenang.</p></div><span class="auth-story-foot">NgekosAja.com · Ruang untuk cerita berikutnya.</span></section><section class="auth-form-area"><a class="auth-back text-btn" href="#/">Kembali ke beranda</a><div class="auth-form-wrap"><h1>${title}</h1><p>${intro}</p>${config ? `<div class="notice auth-config-warning" role="status">${e(config)}</div>` : ""}${A.notice ? `<div class="notice" role="status">${e(A.notice)}</div>` : ""}${body}<p class="auth-switch">${page === "register" ? 'Sudah punya akun? <a href="#/login">Masuk</a>' : 'Belum punya akun? <a href="#/register">Daftar sekarang</a>'}</p><div class="auth-divider"><span>ingin melihat alurnya dulu?</span></div>${action("Coba demo tanpa akun", "demo")}<small class="auth-disclaimer">Demo memakai data simulasi terpisah. Kata sandi akun sungguhan hanya dikirim ke Supabase Auth.</small></div></section></main>`;
+    return `<main class="auth-layout auth-connected" id="main" tabindex="-1"><section class="auth-story"><img src="assets/images/room-2.jpg" alt="Kamar nyaman bernuansa natural"><div class="auth-story-overlay"></div>${N.logo()}<div class="auth-story-copy"><span class="eyebrow">RUANG BARU. CERITA BARU.</span><h2>Pulang ke tempat<br>yang terasa <em>seperti rumah.</em></h2><p>Satu identitas, akses yang sesuai, dan urusan kos yang lebih tenang.</p></div><span class="auth-story-foot">NgekosAja.com · Ruang untuk cerita berikutnya.</span></section><section class="auth-form-area"><a class="auth-back text-btn" href="#/">${N.icon('arrow')}Kembali ke beranda</a><div class="auth-form-wrap"><h1>${title}</h1><p>${intro}</p>${config ? `<div class="notice auth-config-warning" role="status">${e(config)}</div>` : ""}${A.notice ? `<div class="notice" role="status">${e(A.notice)}</div>` : ""}${body}<p class="auth-switch">${page === "register" ? 'Sudah punya akun? <a href="#/login">Masuk</a>' : 'Belum punya akun? <a href="#/register">Daftar sekarang</a>'}</p><div class="auth-divider"><span>Atau ingin mencoba terlebih dahulu?</span></div>${action("Coba Mode Demo", "demo")}<small class="auth-disclaimer">Jelajahi fitur NgekosAja.com tanpa membuat akun. Semua data menggunakan simulasi.</small></div></section></main>`;
   };
   A.profilePage = (section = "profile") => {
     const p = A.profile;
@@ -261,7 +261,7 @@
       return N.empty(
         "Listing belum dapat dimuat.",
         A.catalogueError,
-        action("Coba lagi", "retry-listings"),
+        action("Coba lagi", "retry-listings") + (A.user ? "" : action("Coba Mode Demo", "demo")),
       );
     if (!A.catalogue)
       return '<div class="connected-loading" role="status">Memuat listing publik…</div>';
@@ -398,10 +398,10 @@
   N.navbar = (active) =>
     A.mode === "connected"
       ? A.navbar(active)
-      : `<div class="demo-mode-bar">DEMO MODE · Data simulasi lokal ${A.connectedAvailable ? '<button data-auth-action="connected">Kembali ke akun sungguhan</button>' : '<button data-action="roles">Jelajahi peran demo</button>'}</div>` +
+      : `<div class="demo-mode-bar">DEMO MODE · Data simulasi lokal ${A.connectedAvailable ? '<button data-auth-action="connected">Keluar dari Demo</button>' : '<button data-action="roles">Jelajahi peran demo</button>'}</div>` +
         oldNavbar(active);
   N.footer = () => (A.mode === "connected" ? A.footer() : oldFooter());
   N.dashboardShell = (page, body) =>
-    `<div class="demo-mode-bar">DEMO MODE · Tidak terhubung ke backend ${A.connectedAvailable ? '<button data-auth-action="connected">Kembali ke akun sungguhan</button>' : '<button data-action="roles">Ganti peran demo</button>'}</div>` +
+    `<div class="demo-mode-bar">DEMO MODE · Data simulasi lokal ${A.connectedAvailable ? '<button data-auth-action="connected">Keluar dari Demo</button>' : '<button data-action="roles">Ganti peran demo</button>'}</div>` +
     oldDashboard(page, body);
 })(window.NA, window.NK);

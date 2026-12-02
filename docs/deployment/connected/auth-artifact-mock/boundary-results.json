@@ -1,0 +1,10 @@
+{
+  "scope": "local-connected-auth-regression-with-mocked-http",
+  "artifact_subpath": true,
+  "cloud_requests_sent": 0,
+  "email_requests_sent": 0,
+  "blocked_external": [],
+  "status": "passed",
+  "groups": 51,
+  "javascript_errors": []
+}

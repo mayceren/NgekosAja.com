@@ -1,0 +1,8 @@
+{
+  "supabaseUrl": "https://wfmhsbdfdcugxblqsaob.supabase.co",
+  "publishableKey": "sb_publishable_XaT1nz5X-mjFxr65eef5Ew_Tao5_kEe",
+  "deploymentMode": "public-connected",
+  "defaultMode": "connected",
+  "connectedEnabled": true,
+  "paymentSimulationEnabled": false
+}

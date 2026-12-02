@@ -66,5 +66,5 @@ A.start=async()=>{
  }finally{A.ready=true;booting=false;}
 };
 window.addEventListener('focus',()=>{if(A.mode==='connected'&&A.user&&Date.now()-A.lastVerified>30000)A.refreshIdentity();});
-window.addEventListener('storage',event=>{if(event.key==='ngekosaja.mode.v3'&&event.newValue!==A.mode)location.reload();});
+// Mode intent is tab-scoped. Another tab cannot switch this tab's real session.
 })(window.NA);

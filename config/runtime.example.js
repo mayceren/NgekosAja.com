@@ -2,5 +2,6 @@
 window.NGEKOSAJA_PUBLIC_CONFIG = Object.freeze({
   supabaseUrl: 'https://YOUR_PROJECT_REF.supabase.co',
   publishableKey: 'YOUR_SB_PUBLISHABLE_KEY',
-  defaultMode: 'connected'
+  defaultMode: 'connected',
+  connectedEnabled: true
 });

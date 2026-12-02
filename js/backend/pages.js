@@ -209,7 +209,7 @@
   }).catch(error=>{
    if(error.code==='STALE'||token!==B.renderToken||key!==location.hash||scope!==B.scope()||revision!==B.revision)return;
    if(window.NP?.liveHash===key){window.NP.liveHash=null;window.NP.connection('CLOSED');return;}
-   root.innerHTML=B.personal('Data belum dapat dimuat',N.empty('Coba lagi sebentar',B.error(error),B.button('Muat ulang','refresh')));
+   root.innerHTML=B.personal('Data belum dapat dimuat',N.empty('Coba lagi sebentar',B.error(error),B.button('Muat ulang','refresh')+(A.user?'':'<button type="button" class="btn btn-outline" data-auth-action="demo">Coba Mode Demo</button>')));
   });
   return true;
  };

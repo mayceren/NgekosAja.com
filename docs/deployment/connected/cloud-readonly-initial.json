@@ -1,0 +1,187 @@
+{
+  "checked_at": "2026-12-02T14:45:59.930Z",
+  "scope": "cloud-read-only-public-security-review",
+  "remote_mutations": false,
+  "login_attempts": 0,
+  "signup_attempts": 0,
+  "emails_requested": 0,
+  "identities_saved": false,
+  "service_key_used": false,
+  "checks": {
+    "schema_security": true,
+    "anonymous_isolation": true,
+    "safe_catalogue": true,
+    "pages_payment_origin_not_allowed": true
+  },
+  "limitations": [
+    "No real Cloud login/signup or email.",
+    "No authenticated cross-user/Realtime/Storage E2E repeated; earlier results remain historical.",
+    "Rate configuration is not evidence of load/abuse resilience.",
+    "Public registration readiness requires manual hosted-config review and separate approval."
+  ],
+  "schema": {
+    "migrations": 16,
+    "tables": 38,
+    "policies": 52,
+    "rls_disabled": 0,
+    "invalid_constraints": 0,
+    "invalid_indexes": 0,
+    "unsafe_definer_paths": 0,
+    "browser_server_writer": false,
+    "anonymous_server_writer": false
+  },
+  "scheduler": {
+    "jobs": 2,
+    "active": 0,
+    "enabled_settings": 0
+  },
+  "hosted_config": {
+    "auth.site_url": {
+      "observed": true,
+      "value": "http://localhost:5500"
+    },
+    "auth.additional_redirect_urls": {
+      "observed": true,
+      "value": [
+        "http://127.0.0.1:5500/index.html?auth_flow=verify",
+        "http://127.0.0.1:5500/index.html?auth_flow=recovery",
+        "http://127.0.0.1:5500/index.html?auth_flow=email-change",
+        "http://localhost:5500/index.html?auth_flow=verify",
+        "http://localhost:5500/index.html?auth_flow=recovery",
+        "http://localhost:5500/index.html?auth_flow=email-change"
+      ]
+    },
+    "auth.enable_signup": {
+      "observed": true,
+      "value": true,
+      "source": "local field equals hosted config per CLI diff"
+    },
+    "auth.email.enable_signup": {
+      "observed": false
+    },
+    "auth.email.enable_confirmations": {
+      "observed": true,
+      "value": false,
+      "source": "local field equals hosted config per CLI diff"
+    },
+    "auth.email.max_frequency": {
+      "observed": true,
+      "value": "1m0s"
+    },
+    "auth.rate_limit.email_sent": {
+      "observed": true,
+      "value": 2,
+      "source": "local field equals hosted config per CLI diff"
+    },
+    "auth.rate_limit.sign_in_sign_ups": {
+      "observed": true,
+      "value": 30,
+      "source": "local field equals hosted config per CLI diff"
+    },
+    "auth.rate_limit.token_refresh": {
+      "observed": true,
+      "value": 150,
+      "source": "local field equals hosted config per CLI diff"
+    },
+    "auth.rate_limit.token_verifications": {
+      "observed": true,
+      "value": 30,
+      "source": "local field equals hosted config per CLI diff"
+    },
+    "auth.captcha.enabled": {
+      "observed": false
+    }
+  },
+  "public_auth": {
+    "http_status": 200,
+    "disable_signup": false,
+    "email_enabled": true,
+    "mailer_autoconfirm": true,
+    "captcha_enabled": null,
+    "allow_origin": "https://mayceren.github.io"
+  },
+  "catalogue": {
+    "http_status": 200,
+    "published_rows": 1,
+    "private_identity_fields_present": false,
+    "development_marker_visible": false,
+    "allow_origin": "https://mayceren.github.io"
+  },
+  "private_reads": [
+    {
+      "table": "profiles",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "user_roles",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "properties",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "tenants",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "invoices",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "transactions",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "messages",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    },
+    {
+      "table": "notifications",
+      "status": 401,
+      "rows_visible": 0,
+      "denied_or_empty": true
+    }
+  ],
+  "edge_metadata": [
+    {
+      "name": "simulate-boost-payment",
+      "status": "ACTIVE",
+      "verify_jwt": true,
+      "version": 3
+    },
+    {
+      "name": "simulate-rent-payment",
+      "status": "ACTIVE",
+      "verify_jwt": true,
+      "version": 3
+    }
+  ],
+  "payment_preflight": [
+    {
+      "function": "simulate-rent-payment",
+      "status": 403,
+      "pages_origin_allowed": false
+    },
+    {
+      "function": "simulate-boost-payment",
+      "status": 403,
+      "pages_origin_allowed": false
+    }
+  ],
+  "status": "read-only-review-completed-public-release-not-approved"
+}

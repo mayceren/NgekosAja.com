@@ -20,7 +20,10 @@
     }
     N.closeModal();
     document.getElementById("toast-root").replaceChildren();
-    A.setMode(mode);
+    if (!A.setMode(mode)) return;
+    N.pendingPayment = null;
+    N.selectedConversation = "";
+    if (mode === "demo") N.setRole("guest", "guest");
     A.notice = "";
     A.identityError = "";
     A.catalogue = undefined;
