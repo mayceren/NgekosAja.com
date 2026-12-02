@@ -1,0 +1,130 @@
+{
+  "checked_at": "2026-12-02T16:29:23.150395+00:00",
+  "decision": "NO-GO",
+  "decision_scope": "public-readiness-of-GitHub-Pages-Connected-Mode",
+  "repository_already_public": true,
+  "pages_deployment_already_succeeded": true,
+  "local_head": "a05da6f9e03632f0a30044254313731ca79efc07",
+  "remote_main": "1384f7af2807099516695c49fec135fabf4b660b",
+  "commits_scanned": 21,
+  "tracked_files_scanned": 698,
+  "unique_blobs": 866,
+  "scanner": "Gitleaks 8.30.1",
+  "gitleaks_counts": {
+    "history": 40,
+    "tracked": 40,
+    "local_dist": 1,
+    "deployed_artifact": 1,
+    "ci_job_logs": 0,
+    "extracted_media_fonts": 0
+  },
+  "confirmed_nonpublic_credentials_found": 0,
+  "credential_validity_tested": false,
+  "active_secret_status": "not-assessed-no-confirmed-secret-candidate",
+  "images_ocr": 93,
+  "pdf_versions": 8,
+  "font_versions": 2,
+  "findings": [
+    {
+      "id": "H-01",
+      "severity": "high",
+      "category": "https-deployment-readiness",
+      "file": "CNAME (remote only)",
+      "commits": [
+        "1384f7af2807099516695c49fec135fabf4b660b"
+      ]
+    },
+    {
+      "id": "M-01",
+      "severity": "medium",
+      "category": "real-namespace-demo-contacts",
+      "files": [
+        "js/schema.js",
+        "js/data.js"
+      ],
+      "commits": [
+        "a40d06d71ae4705290eecefa8bf17e05e44e83ae",
+        "916e26c23fcf46d25652b8142650695d1827ed95",
+        "2be99a1112d9e48657dc189c7570d6508600bd07"
+      ]
+    },
+    {
+      "id": "M-02",
+      "severity": "medium",
+      "category": "commit-contact-metadata",
+      "file": "Git author/committer metadata",
+      "commits": [
+        "300baff2ece8b11a5e93b351305501afbb9a735c",
+        "1384f7af2807099516695c49fec135fabf4b660b"
+      ]
+    },
+    {
+      "id": "M-03",
+      "severity": "medium",
+      "category": "cloud-fixture-identity-minimization",
+      "files": [
+        "docs/auth/development-account-plan.json",
+        "docs/auth/development-account-apply-results.json",
+        "docs/payment/cloud-e2e/results.json",
+        "docs/automation/stage-b/live/final-review.json"
+      ],
+      "commits": [
+        "19b1b4441776208240d4ed7acc12232d8e36fa6d",
+        "6e39eb6907a3475c39ed7d1a2afe0a972a9bb781",
+        "e8d804463202d22fd66e9f6d2eab2f8730f29ee7"
+      ]
+    },
+    {
+      "id": "M-04",
+      "severity": "medium",
+      "category": "future-session-artifact-ignore-gaps",
+      "file": ".gitignore",
+      "commits": [
+        "a05da6f9e03632f0a30044254313731ca79efc07"
+      ]
+    },
+    {
+      "id": "M-05",
+      "severity": "medium",
+      "category": "release-gates-and-stale-documentation",
+      "files": [
+        "README.md",
+        "docs/deployment/PHASE7_READINESS.md",
+        ".github/workflows/deploy-pages.yml"
+      ],
+      "commits": [
+        "d89facdf84526e87ee56df21422b95d26cba53bb",
+        "1384f7af2807099516695c49fec135fabf4b660b"
+      ]
+    },
+    {
+      "id": "L-01",
+      "severity": "low",
+      "category": "local-identity-path",
+      "file": "tests/upgrade-results.json",
+      "commits": [
+        "a40d06d71ae4705290eecefa8bf17e05e44e83ae"
+      ]
+    },
+    {
+      "id": "I-01",
+      "severity": "informational",
+      "category": "public-key-request-id-and-negative-test-false-positives"
+    }
+  ],
+  "all_values_redacted": true,
+  "existing_tracked_files_changed": false,
+  "gitignore_changed": false,
+  "git_history_changed": false,
+  "commit_or_push": false,
+  "supabase_calls": 0,
+  "emails_requested": 0,
+  "keys_rotated": false,
+  "limitations": [
+    "No validity probe or hosted Supabase configuration re-audit.",
+    "Only current deployed artifact downloaded; older artifacts and dynamic Pages job logs not scanned.",
+    "No guarantee for unreachable refs, removed refs, forks or caches.",
+    "OCR and PDF extraction have decoding limits.",
+    "No real-login/browser E2E on final HTTPS origin."
+  ]
+}

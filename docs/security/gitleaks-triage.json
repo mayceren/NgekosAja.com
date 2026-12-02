@@ -1,0 +1,767 @@
+{
+  "scanner": "Gitleaks",
+  "version": "8.30.1",
+  "release_zip_sha256": "d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e",
+  "redaction": 100,
+  "log_opts": "--all --full-history",
+  "baseline_or_custom_allowlist_used": false,
+  "inline_allow_comments_ignored": true,
+  "credential_validation_attempts": 0,
+  "findings": [
+    {
+      "scope": "history",
+      "file": "config/pages-public.json",
+      "line": 3,
+      "commit": "d89facdf84526e87ee56df21422b95d26cba53bb",
+      "rule": "generic-api-key",
+      "classification": "public-publishable-key",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/after-workers.json",
+      "line": 420,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/after-workers.json",
+      "line": 438,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/after-workers.json",
+      "line": 456,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/after-workers.json",
+      "line": 474,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 211,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 229,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 247,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 265,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 283,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 301,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 319,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/deferred/review.json",
+      "line": 337,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 494,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 512,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 530,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 548,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 566,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 584,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 602,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/postflight.json",
+      "line": 620,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/run-m1-1796210930154.json",
+      "line": 15,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/run-r1-1796210923928.json",
+      "line": 15,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1607,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1625,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1643,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1661,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1679,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1697,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1715,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review.json",
+      "line": 1733,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1607,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1625,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1643,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1661,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1679,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1697,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1715,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1733,
+      "commit": "e8d804463202d22fd66e9f6d2eab2f8730f29ee7",
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "history",
+      "file": "config/runtime.js",
+      "line": 4,
+      "commit": "254dec7a0bd4e4398a10266214e2a440bc5f4289",
+      "rule": "generic-api-key",
+      "classification": "public-publishable-key",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/config/runtime.js",
+      "line": 4,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "public-publishable-key",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/config/pages-public.json",
+      "line": 3,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "public-publishable-key",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/run-r1-1796210923928.json",
+      "line": 15,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/run-m1-1796210930154.json",
+      "line": 15,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/after-workers.json",
+      "line": 420,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/after-workers.json",
+      "line": 438,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/after-workers.json",
+      "line": 456,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/after-workers.json",
+      "line": 474,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 211,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 229,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 247,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 265,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 283,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 301,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 319,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/deferred/review.json",
+      "line": 337,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 494,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 512,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 530,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 548,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 566,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 584,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 602,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/postflight.json",
+      "line": 620,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1607,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1625,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1643,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1661,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1679,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1697,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1715,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review-before-budget-field-correction.json",
+      "line": 1733,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1607,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1625,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1643,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1661,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1679,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1697,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1715,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "tracked",
+      "file": "tracked-snapshot/docs/automation/stage-b/live/final-review.json",
+      "line": 1733,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "automation-request-id-not-an-authentication-secret",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "dist",
+      "file": "C:/Users/Mayceren/Documents/technopreneurship/NgekosAja/dist/config/runtime.js",
+      "line": 4,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "public-publishable-key",
+      "matched_value": "[REDACTED]"
+    },
+    {
+      "scope": "deployed",
+      "file": ".database-test/security-audit/deployed/config/runtime.js",
+      "line": 4,
+      "commit": null,
+      "rule": "generic-api-key",
+      "classification": "public-publishable-key",
+      "matched_value": "[REDACTED]"
+    }
+  ],
+  "scopes": {
+    "history": {
+      "findings": 40
+    },
+    "tracked": {
+      "findings": 40
+    },
+    "dist": {
+      "findings": 1
+    },
+    "deployed": {
+      "findings": 1
+    },
+    "workflow": {
+      "findings": 0
+    }
+  }
+}

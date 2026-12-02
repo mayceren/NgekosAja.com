@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-12-02T16:10:54.239Z",
+  "repository": "mayceren/NgekosAja.com",
+  "visibility": "public",
+  "private": false,
+  "default_branch": "main",
+  "has_pages": true,
+  "branches": [
+    {
+      "name": "main",
+      "sha": "1384f7af2807099516695c49fec135fabf4b660b",
+      "protected": false
+    }
+  ],
+  "runs": [
+    {
+      "id": 46919263483,
+      "head_sha": "1384f7af2807099516695c49fec135fabf4b660b",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "path": ".github/workflows/deploy-pages.yml",
+      "created_at": "2026-12-02T15:49:20Z"
+    },
+    {
+      "id": 46919263158,
+      "head_sha": "1384f7af2807099516695c49fec135fabf4b660b",
+      "event": "dynamic",
+      "status": "completed",
+      "conclusion": "success",
+      "path": "dynamic/pages/pages-build-deployment",
+      "created_at": "2026-12-02T15:49:20Z"
+    },
+    {
+      "id": 46919181411,
+      "head_sha": "300baff2ece8b11a5e93b351305501afbb9a735c",
+      "event": "dynamic",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "path": "dynamic/pages/pages-build-deployment",
+      "created_at": "2026-12-02T15:48:55Z"
+    },
+    {
+      "id": 46917546791,
+      "head_sha": "300baff2ece8b11a5e93b351305501afbb9a735c",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "path": ".github/workflows/deploy-pages.yml",
+      "created_at": "2026-12-02T15:40:52Z"
+    },
+    {
+      "id": 46916823029,
+      "head_sha": "a05da6f9e03632f0a30044254313731ca79efc07",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "path": ".github/workflows/deploy-pages.yml",
+      "created_at": "2026-12-02T15:37:17Z"
+    },
+    {
+      "id": 46913074568,
+      "head_sha": "d89facdf84526e87ee56df21422b95d26cba53bb",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "path": ".github/workflows/deploy-pages.yml",
+      "created_at": "2026-12-02T15:19:01Z"
+    },
+    {
+      "id": 46900236704,
+      "head_sha": "75b1d907455c04c355f03903082fb0f3545bda8d",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "path": ".github/workflows/deploy-pages.yml",
+      "created_at": "2026-12-02T14:14:07Z"
+    }
+  ],
+  "workflow_run_total": 7
+}

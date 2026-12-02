@@ -1,0 +1,20 @@
+# PROPOSAL ONLY — not applied to repository .gitignore.
+# Keep existing .env/.local-db/.database-test/Supabase temp/dist rules.
+# Review explicit raw-evidence locations before applying; do not ignore all JSON/docs/tests.
+
+.security-audit-private/
+private-audit/
+playwright/.auth/
+**/storage-state.json
+**/storageState.json
+**/*-storage-state.json
+**/auth-state.json
+**/*.har
+**/trace.zip
+**/trace-*.zip
+**/traces/
+test-results/
+playwright-report/
+
+# These patterns do not remove already tracked data or sanitize Git history.
+# Do not add blanket docs/**/*.json, tests/**, screenshots/** or *.sql exclusions.

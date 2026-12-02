@@ -1,0 +1,23 @@
+{
+  "scope": "live-static-pages-get-only",
+  "auth_calls": 0,
+  "supabase_calls": 0,
+  "emails_requested": 0,
+  "requests": [
+    {
+      "url": "https://mayceren.github.io/NgekosAja.com/",
+      "status": 301,
+      "redirect_location": "http://ngekosaja.com/"
+    },
+    {
+      "url": "https://ngekosaja.com/",
+      "status": 403,
+      "redirect_location": null
+    },
+    {
+      "url": "https://ngekosaja.com/config/runtime.js",
+      "status": 403,
+      "redirect_location": null
+    }
+  ]
+}

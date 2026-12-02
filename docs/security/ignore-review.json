@@ -1,0 +1,59 @@
+{
+  "scope": "existing-gitignore-and-historical-filenames",
+  "tracked_ignored_paths": [],
+  "path_tests": [
+    {
+      "path": ".env",
+      "ignored": true
+    },
+    {
+      "path": ".env.production",
+      "ignored": true
+    },
+    {
+      "path": ".database-test/security-audit/private.json",
+      "ignored": true
+    },
+    {
+      "path": ".local-db/data/PG_VERSION",
+      "ignored": true
+    },
+    {
+      "path": "supabase/.temp/project-ref",
+      "ignored": true
+    },
+    {
+      "path": "credentials-test.json",
+      "ignored": true
+    },
+    {
+      "path": "dist/index.html",
+      "ignored": true
+    },
+    {
+      "path": "future-storage-state.json",
+      "ignored": false
+    },
+    {
+      "path": "playwright/.auth/user.json",
+      "ignored": false
+    },
+    {
+      "path": "future-session.har",
+      "ignored": false
+    },
+    {
+      "path": "future-trace.zip",
+      "ignored": false
+    },
+    {
+      "path": "private-audit/raw-response.json",
+      "ignored": false
+    }
+  ],
+  "historical_sensitive_filename_candidates": [],
+  "custom_gitleaks_config_present": false,
+  "gitleaks_ignore_present": false,
+  "gitleaks_config_env_present": false,
+  "harness_note": "Windows text-mode stdin transformed filename separators/line endings in initial probes; final probe uses byte input with LF and validates exit status. No .gitignore change."
+}

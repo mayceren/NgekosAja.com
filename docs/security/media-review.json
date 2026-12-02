@@ -1,0 +1,1412 @@
+{
+  "scope": "offline-historical-image-ocr-and-pdf-text-metadata",
+  "images": 93,
+  "image_failures": 0,
+  "pdf_versions": 8,
+  "pdf_pages": 16,
+  "images_with_exif": 0,
+  "external_uploads": 0,
+  "rows": [
+    {
+      "blob": "f66b799bac79bbe9a0d2a784b20d965a867d4e73",
+      "files": [
+        "assets/images/room-1.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "03c5fab6f8d77ff6b4b6fd26c0da8eb7ee2edf54",
+      "files": [
+        "assets/images/room-2.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "41cb20efe961e085040ba5502d573ace0eb50c4a",
+      "files": [
+        "assets/images/room-3.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "461815bf5b7fd62f1533a89accc771dec31a7f05",
+      "files": [
+        "assets/images/room-4.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "b8693a7022f97217956429133977ed1320f09086",
+      "files": [
+        "assets/images/room-5.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "66d4f217fa7a8c09022e7da50a88ccb66d1dcef5",
+      "files": [
+        "assets/images/room-6.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "39582fd05fcec89c823cc1cc8699d5aeb519592c",
+      "files": [
+        "assets/images/room-7.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "49804a772f1be043020f6ebf40c168eb3949d3a9",
+      "files": [
+        "assets/images/room-8.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "4f169ef77156bac3fabbffdf4057370aa8ae066e",
+      "files": [
+        "tests/home-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "3c30cfcbab7c6aa1b36a3b0b44f8f64b30eef163",
+      "files": [
+        "tests/home-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "ae995550d9a8fef37b5ba757463017b889815753",
+      "files": [
+        "tests/home-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "1e30de358f93dd88be60c3974f191a9a3d8208bc",
+      "files": [
+        "tests/marketplace-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "6894f3fdc5fe9ffc5714d189511fe0ede4cc3c73",
+      "files": [
+        "tests/owner-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "d53595a242e0d8e89d114d6bef84e92e14604e75",
+      "files": [
+        "tests/owner-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "c5433c1fc2c9401b76ed134d982083113321e5f1",
+      "files": [
+        "tests/payment-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "f5d62bb7f5544bb4a7acca8bb6585c28f1131915",
+      "files": [
+        "tests/tenant-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "c9f95db931fe2c2105251f3603b19a8956ffa4ae",
+      "files": [
+        "tests/tenant-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "8da9645218475a3f35ea5232287e2542777cf0cc",
+      "files": [
+        "assets/images/bathroom.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "77f063b1514b950ff8b0d3ec7919d407ec10d8ad",
+      "files": [
+        "assets/images/kitchen.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "0d56e888da46fb80697d2eb3ebd75b05add93570",
+      "files": [
+        "assets/images/room-10.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "f05b190ddc81b83aaf3a07a0199d76f0bf14cd4d",
+      "files": [
+        "assets/images/room-11.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "422fb87fb67fff6c13e3d8c9e56c0b3125afb6ed",
+      "files": [
+        "assets/images/room-12.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "3e70699ea6d948ef1e3e4b892935380f836dc40f",
+      "files": [
+        "assets/images/room-9.jpg"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "dd571d55e860aaf05b88afdef157d864f7008fd3",
+      "files": [
+        "screenshots/boost-listing.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "67d1f01c186d004d7202083dbf35abe2dcccada5",
+      "files": [
+        "screenshots/chat.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "85ca7d61539ee2c1e6b0946ef79b3c0840c38636",
+      "files": [
+        "screenshots/complaint-analysis.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "7fe38f9adeffb706ac4848bf76c60fdf0fae1804",
+      "files": [
+        "screenshots/complaint-management.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "4df9a166453a5ab44f03145d12c45de9234d5a2a",
+      "files": [
+        "screenshots/financial-report.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "8c995ad157974940886943ce2939c9903ba2ef3f",
+      "files": [
+        "screenshots/homepage-full.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "694a0e4fae7366cf4de004aa0f4e60adb45511a2",
+      "files": [
+        "screenshots/homepage.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "73ae7cff88bf25cfb5e16cc9f8e475d263069795",
+      "files": [
+        "screenshots/login.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "f6c9a8927eab91883a25429a7bd73da7d08d36dd",
+      "files": [
+        "screenshots/marketplace.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "3077abe1fd1817495ad2f7320b7319c2a4907ec1",
+      "files": [
+        "screenshots/mobile-homepage-full.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "3714506d030f7927043c805ef12b244544502aac",
+      "files": [
+        "screenshots/mobile-homepage.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "ea4ed85455915fdf9c7421f9db71e869528922a0",
+      "files": [
+        "screenshots/mobile-tenant-dashboard.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "48611e2b5870e0319afe20c3902485dab737a45c",
+      "files": [
+        "screenshots/owner-dashboard.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "f34c4d64a70609bd8648e920ed9190f5031f7402",
+      "files": [
+        "screenshots/payment-checkout.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "0760602ed9f874263dcc44d390a781e3aed01f6f",
+      "files": [
+        "screenshots/payment-success.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "79bd07baa552dcce75123e2f9b22c7e05a847eaa",
+      "files": [
+        "screenshots/platform-admin.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "671a7d7b43de679eb80909b7c555547fc966c4d2",
+      "files": [
+        "screenshots/property-detail.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "6dd84093f774026f4179a561393e96e3a43bdf08",
+      "files": [
+        "screenshots/property-management.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "27395e4435f96fa818b9d14469599d777f69a72e",
+      "files": [
+        "screenshots/room-management.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "d2d507083e7e91bc0158f750a86893410c4c16b9",
+      "files": [
+        "screenshots/tenant-dashboard.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "be6c1555f9d246ba73716dea3010e9277a235105",
+      "files": [
+        "screenshots/tenant-management.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "a975e81489c075a1c67be1956f984e24d1f79052",
+      "files": [
+        "screenshots/financial-report.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "c3dca201800557d2ecabee4a034289c966acde8b",
+      "files": [
+        "tests/auth-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "673a8f34d7db864033b728e57dbd07739a6de3fd",
+      "files": [
+        "tests/auth-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "a56cc1b0eadc93aaeead75f728c05e4ce323f827",
+      "files": [
+        "tests/account-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "b469db98bbeb6352eb0e5f7f17ebbf5fce499989",
+      "files": [
+        "tests/account-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "c5c7619f417abdec60b77632fd20b3ba839ddc6e",
+      "files": [
+        "tests/account-tablet.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "48d2c24bf2040f0126b50537e9ba6c045c57a1ef",
+      "files": [
+        "tests/auth-desktop.png",
+        "tests/branding/auth-desktop.png",
+        "tests/backend/auth-regression/auth-desktop.png",
+        "tests/phase4/regression-auth/auth-desktop.png",
+        "tests/payment/regression-auth/auth-desktop.png",
+        "tests/payment-simulator/regression-auth/auth-desktop.png",
+        "tests/automation/regression-auth/auth-desktop.png",
+        "docs/deployment/local/auth-mock/auth-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "edc01f653f82586c7eb7063b3a7ce58c5a67f530",
+      "files": [
+        "tests/account-desktop.png",
+        "tests/branding/account-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "156551f27ad9cfb8a482e1b8ce44a365a461c2ff",
+      "files": [
+        "tests/account-mobile.png",
+        "tests/branding/account-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "eb7e4590efdb2708bde6361c02b51129f53c5c6f",
+      "files": [
+        "tests/account-tablet.png",
+        "tests/branding/account-tablet.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "1a3b8164f68a46629a128bd08315b068d4497cd2",
+      "files": [
+        "tests/logout-confirmation.png",
+        "tests/branding/logout-confirmation.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "672dc72e1c4f93b802a479dd26f5e8f6335a3914",
+      "files": [
+        "tests/branding/about-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "c8e82b2e241c1adf831f2fd28208d9d75708dd5e",
+      "files": [
+        "tests/branding/about-390.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "b978369b7c1bc51b91aa6fb78a9b0621e390236b",
+      "files": [
+        "tests/branding/sandbox-checkout.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "9ab5472709afc85e13c1dce44456d0db17cd09fc",
+      "files": [
+        "tests/branding/sandbox-receipt.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "d71cc87e9dfcc7e2871aae6b105fa2a73cee1432",
+      "files": [
+        "tests/backend/admin-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "f8f2a2a882d8f33144b33e23fd705c7d3b66fd9b",
+      "files": [
+        "tests/backend/auth-regression/account-desktop.png",
+        "tests/phase4/regression-auth/account-desktop.png",
+        "tests/payment/regression-auth/account-desktop.png",
+        "tests/payment-simulator/regression-auth/account-desktop.png",
+        "tests/automation/regression-auth/account-desktop.png",
+        "docs/deployment/local/auth-mock/account-desktop.png",
+        "docs/deployment/connected/auth-artifact-mock/account-desktop.png",
+        "docs/deployment/connected/auth-source-mock/account-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "196dbe3bc6988d207612df46f48140b6825ac42a",
+      "files": [
+        "tests/backend/auth-regression/account-mobile.png",
+        "tests/phase4/regression-auth/account-mobile.png",
+        "tests/payment/regression-auth/account-mobile.png",
+        "tests/payment-simulator/regression-auth/account-mobile.png",
+        "tests/automation/regression-auth/account-mobile.png",
+        "docs/deployment/local/auth-mock/account-mobile.png",
+        "docs/deployment/connected/auth-artifact-mock/account-mobile.png",
+        "docs/deployment/connected/auth-source-mock/account-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "7c2a016ad69e97b90227acd9a7c01e104585943b",
+      "files": [
+        "tests/backend/auth-regression/account-tablet.png",
+        "tests/phase4/regression-auth/account-tablet.png",
+        "tests/payment/regression-auth/account-tablet.png",
+        "tests/payment-simulator/regression-auth/account-tablet.png",
+        "tests/automation/regression-auth/account-tablet.png",
+        "docs/deployment/local/auth-mock/account-tablet.png",
+        "docs/deployment/connected/auth-artifact-mock/account-tablet.png",
+        "docs/deployment/connected/auth-source-mock/account-tablet.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 1,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false,
+      "phone_provenance": "matches-auth-form-placeholder"
+    },
+    {
+      "blob": "c84c987ce296844c12e1a6d5c8b0e00c96669af8",
+      "files": [
+        "tests/backend/auth-regression/logout-confirmation.png",
+        "tests/phase4/regression-auth/logout-confirmation.png",
+        "tests/payment/regression-auth/logout-confirmation.png",
+        "tests/payment-simulator/regression-auth/logout-confirmation.png",
+        "tests/automation/regression-auth/logout-confirmation.png",
+        "docs/deployment/local/auth-mock/logout-confirmation.png",
+        "docs/deployment/connected/auth-artifact-mock/logout-confirmation.png",
+        "docs/deployment/connected/auth-source-mock/logout-confirmation.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "eb43c55f4ed17bdd2b4e081295ea0cb6d5b34815",
+      "files": [
+        "tests/backend/chat-mobile.png",
+        "tests/phase4/regression-backend/chat-mobile.png",
+        "tests/payment/regression-backend/chat-mobile.png",
+        "tests/payment-simulator/regression-backend/chat-mobile.png",
+        "tests/automation/regression-backend/chat-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "78e26fcce74ecdca698c57ca02b1059592625562",
+      "files": [
+        "tests/backend/owner-desktop.png",
+        "tests/phase4/regression-backend/owner-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "03805e1097b5fc614b280bd14f1b4e3c5918fa64",
+      "files": [
+        "tests/phase4/browser/chat-desktop.png",
+        "tests/payment/regression-phase4/chat-desktop.png",
+        "tests/payment-simulator/regression-phase4/chat-desktop.png",
+        "tests/automation/regression-phase4/chat-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "2b9e96faabfd1f06af4cdff687bb94eb2e8532e8",
+      "files": [
+        "tests/phase4/browser/chat-mobile.png",
+        "tests/payment/regression-phase4/chat-mobile.png",
+        "tests/payment-simulator/regression-phase4/chat-mobile.png",
+        "tests/automation/regression-phase4/chat-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "42816b7c968a5703af63eb840346830f0ad09d89",
+      "files": [
+        "tests/phase4/browser/property-uploader.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "c3c2c8f32305b1b6e6f7f0b01024f52ec3429263",
+      "files": [
+        "tests/phase4/regression-backend/admin-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "aa0c7269e81d767e7dc3fcf02dff7c829243637e",
+      "files": [
+        "tests/payment/browser/checkout-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "7145119469ec1b4f849fb2e7487a9ddb0b2468e4",
+      "files": [
+        "tests/payment/browser/checkout-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "1253e94e70df6bb1214d43e2aba6cba1d7ce569c",
+      "files": [
+        "tests/payment/regression-backend/admin-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "f518a5568c9b24363be6ee02eb4f8b40de9ba2a1",
+      "files": [
+        "tests/payment/regression-backend/owner-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "5b1ac055d6f221c10985e230c19e5ea9cc4d9c42",
+      "files": [
+        "tests/payment/regression-phase4/property-uploader.png",
+        "tests/payment-simulator/regression-phase4/property-uploader.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "9895fd5512b10e1854c71f337c9d674d92d483b8",
+      "files": [
+        "tests/payment-simulator/browser/checkout-desktop.png",
+        "tests/automation/regression-payment/checkout-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "092af97a578fdfa0df18530d6b609125e7cde70d",
+      "files": [
+        "tests/payment-simulator/browser/checkout-mobile.png",
+        "tests/automation/regression-payment/checkout-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "3e62f3411641899a453d36594d6247d2e98bcff4",
+      "files": [
+        "tests/payment-simulator/browser/checkout-tablet.png",
+        "tests/automation/regression-payment/checkout-tablet.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "ebe7708d80b2f123916a1728559106b399fb7426",
+      "files": [
+        "tests/payment-simulator/browser/receipt-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "bd2ba60adf34871ebd7d3d1cd241786251afcdc6",
+      "files": [
+        "tests/payment-simulator/browser/success-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "1df0e3fc02f0ad472283c2e32c784af7f5ea204d",
+      "files": [
+        "tests/payment-simulator/browser/success-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "02260d711e615d29dcd51a091cdac15222d4a54e",
+      "files": [
+        "tests/payment-simulator/regression-backend/admin-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "86bdf667649d00addc1251874935310c9747e8a2",
+      "files": [
+        "tests/payment-simulator/regression-backend/owner-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "2c023b8efbd85ccceff6a94ab3a7a96c3dafd82b",
+      "files": [
+        "tests/automation/browser/automation-1440.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "d7ddc02e4b57a7473643d37a0df68a361953f7e7",
+      "files": [
+        "tests/automation/browser/automation-390.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "030bb09ee6ab1896adc4d0daeb0a7007369e0893",
+      "files": [
+        "tests/automation/browser/automation-768.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "9807a4d72d827b65cf4bacd263c971d4bb27608b",
+      "files": [
+        "tests/automation/regression-backend/admin-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "20b744cdc02b3ae87055bc93d28b1ccebb2578cf",
+      "files": [
+        "tests/automation/regression-backend/owner-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "63cc3dd727fd39e81738ec414ffbdb30b9944056",
+      "files": [
+        "tests/automation/regression-payment/receipt-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "6ef1a37d9e1be8011eca361cdeb9e9bcdd0964c5",
+      "files": [
+        "tests/automation/regression-payment/success-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "6068fb05679dc6eae515eac1bf9aaefc33aa8a7c",
+      "files": [
+        "tests/automation/regression-payment/success-mobile.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "0b9cb5cb4938527d5c3d6b7d14f5b2d780a2ad97",
+      "files": [
+        "tests/automation/regression-phase4/property-uploader.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "d730ed4487ea96360de229c80b37155d7986e1bc",
+      "files": [
+        "docs/deployment/connected/auth-artifact-mock/auth-desktop.png",
+        "docs/deployment/connected/auth-source-mock/auth-desktop.png"
+      ],
+      "type": "image",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": true,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "c73aa77c3ac374f207698ff442c08f17038d75bb",
+      "files": [
+        "screenshots/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "111cc2f2945d4acd721ce33822c34acba4fd2224",
+      "files": [
+        "screenshots/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "d3e4edf803c2fc8fbc2f1c93850d348553a15e7d",
+      "files": [
+        "tests/branding/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "de2a10d90464937d3282ea57359f7e9ff0de9302",
+      "files": [
+        "tests/backend/demo-regression/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "980ff99526420f8dad23890e546c93f35d2f1c52",
+      "files": [
+        "tests/phase4/regression-demo/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "383e8e284e9154ef4c74c75d0cbf96618a8e7d49",
+      "files": [
+        "tests/payment/regression-demo/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "cf885f5a38176ed2439c18aaf7712d0da84a3085",
+      "files": [
+        "tests/payment-simulator/regression-demo/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    },
+    {
+      "blob": "5b5fa341e49831940876b057115c0d18ecf29b82",
+      "files": [
+        "tests/automation/regression-demo/receipt-demo.pdf"
+      ],
+      "type": "pdf",
+      "ocr_error": null,
+      "email_count": 0,
+      "phone_count": 0,
+      "credential_shapes": false,
+      "has_demo_or_mock_marker": false,
+      "text_retained_publicly": false
+    }
+  ],
+  "limitations": [
+    "OCR may miss small/obscured text; zero matches is not mathematical proof.",
+    "PDF extraction inspects text and metadata; no claim that arbitrary embedded files or all vector glyph encodings are decoded."
+  ],
+  "ocr_nonempty_images": 79,
+  "ocr_empty_images": 14,
+  "images_without_text_are_property_photos": true,
+  "font_inspection": [
+    {
+      "file": "assets/fonts/CormorantGaramond.ttf",
+      "blob": "d992a83ce525c330fad3a19087746bcb2dc038ee",
+      "inspection": "font-name-table-and-printable-strings"
+    },
+    {
+      "file": "assets/fonts/PlusJakartaSans.ttf",
+      "blob": "0cb13a998ed525ba226d911b10d6c4c4f923a961",
+      "inspection": "font-name-table-and-printable-strings"
+    }
+  ],
+  "gitleaks_extracted_media": {
+    "files": 103,
+    "findings": 0,
+    "exit_code": 0
+  }
+}
