@@ -1,0 +1,22 @@
+{
+  "key": "r1",
+  "checked_at": "2026-12-02T11:28:43.928Z",
+  "result": {
+    "business_date": "2026-12-02",
+    "created": 1,
+    "created_at": "2026-12-02T11:28:42.563045+00:00",
+    "deferred": 0,
+    "error_summary": [],
+    "errors": 0,
+    "finished_at": "2026-12-02T11:28:42.58977+00:00",
+    "id": "54a4c474-5d1b-4a97-a14b-07b387ff5453",
+    "job_name": "recurring",
+    "processed": 1,
+    "request_key": "62459603-ef98-4072-a2c9-c4931f600558",
+    "skipped": 0,
+    "source": "manual",
+    "started_at": "2026-12-02T11:28:42.582294+00:00",
+    "status": "succeeded",
+    "updated_at": "2026-12-02T11:28:42.589829+00:00"
+  }
+}

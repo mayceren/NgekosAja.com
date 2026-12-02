@@ -1,6 +1,8 @@
 # Pengujian Internal Payment Simulator
 
-Status final sementara: **NO-GO Phase 6**. Cloud JWT Prospect/Admin: belum ada login valid untuk uji penolakan; upaya Prospect berhenti saat login dan password Administrator tidak tersedia. Manual akun pribadi: response Edge settlement belum diverifikasi; hasil UI saja tidak membuktikan guard server.
+**Update 2 Desember 2026:** Phase6 B2 mencatat rental Edge403 Prospect/Admin pada invoice development paid existing; [18kelompok B2](../automation/stage-b/live/callback-fixed-results.json), [postflight21checks](../automation/stage-b/live/final-review.json). **Boost denial kedua role kini lulus** pada [7checks suplemen Cloud](boost-denials/results.json): actual login/getUser/profil/role/logout, Edge403 `DEVELOPMENT_ACCOUNT_REQUIRED`, hash transaksi/attempt/campaign dan bisnis identik sebelum/sesudah. Target properti QA archived existing; tidak ada fixture/settlement/email baru. Akun pribadi manual tetap pending. Histori14kelompok utama dan percobaan denial lama di bawah dipertahankan sebagai histori; tidak dijalankan ulang atau ditimpa.
+
+Tiga tes transport `tests/boost-denial-guard.test.mjs` lulus **offline**, memeriksa blokir email, pembayaran sewa, akun lain dan request di luar allowlist sebelum network. Hasil tersebut tidak digabung menjadi Cloud pass. Jangan menjalankan ulang runner suplemen yang sudah sukses.
 
 ## Local/mock
 

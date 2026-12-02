@@ -1,0 +1,18 @@
+﻿{
+    "checked_at":  "2026-12-02T11:10:59.8021800+00:00",
+    "status":  "interrupted-receipt-awaiting-private-terminal-error",
+    "original_receipt_sha256":  "8ae32c88957ff6fb4e15eeb1d1d592172bd35b8afda897c5a74b42b130c4fa56",
+    "cloud_tests_proven_passed":  0,
+    "partial_fixture_rows":  0,
+    "counts_unchanged":  true,
+    "preserved_hashes_equal":  true,
+    "cron_metadata_unchanged":  true,
+    "cron_runs_unchanged":  true,
+    "authentication_attempts":  "not-provable-from-incomplete-receipt; no new successful last_sign_in_at observed",
+    "original_receipt_preserved":  true,
+    "rerun_performed":  false,
+    "credentials_requested_in_chat":  false,
+    "prospect_admin":  "passwords not supplied; remain untested",
+    "scheduled_worker":  "not tested; Cron remains inactive",
+    "phase7":  "NO-GO; Cloud JWT and automation evidence incomplete"
+}

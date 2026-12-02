@@ -1,0 +1,19 @@
+{
+  "recorded_date": "2026-12-02",
+  "scope": "offline-python-request-allowlist-only",
+  "command": "python -m unittest discover -s tests -p test_automation_cloud_guard.py -v",
+  "tests_run": 13,
+  "passed": 13,
+  "failed": 0,
+  "cloud_calls": 0,
+  "emails_requested": 0,
+  "runner_python_ast_syntax": "passed",
+  "operator_node_syntax": "passed",
+  "cloud_e2e_proven": false,
+  "additional_lifecycle_fault_injection_tests": {"run": 4, "passed": 4, "failed": 0, "cloud_calls": 0},
+  "local_browser_startup_all_cloud_blocked": "3 checks passed; see local-startup-results.json",
+  "updated_runner_python_syntax": "passed",
+  "updated_operator_node_syntax": "passed",
+  "private_launcher_powershell_syntax_errors": 0,
+  "callback_regression": "one-argument closure, matching login identity allowed in fake route only, forbidden requests blocked with scalar-only JSON audit; actual Playwright callback exercised against loopback only"
+}

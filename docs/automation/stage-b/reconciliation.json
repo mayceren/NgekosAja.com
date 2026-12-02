@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-02T10:41:41.696Z",
+  "scope": "local-reconciliation-of-actual-cloud-read-only-snapshots",
+  "checks": {
+    "plan_fingerprint_valid": true,
+    "before_matches_approved_inventory": true,
+    "after_inventory_unchanged": true,
+    "cron_metadata_unchanged": true,
+    "runtime_functions_unchanged": true,
+    "schema_postflight_unchanged": true,
+    "preflight_passed": true,
+    "postflight_passed": true
+  },
+  "success": true,
+  "remote_mutations": false,
+  "auth_logins": 0,
+  "scheduled_worker_executed": false,
+  "limitation": "Compares returned metadata/counts/fixture invoice states; not a new full-row digest of all business tables."
+}

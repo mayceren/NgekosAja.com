@@ -1,0 +1,171 @@
+{
+  "checked_at": "2026-12-02T10:16:59.197Z",
+  "source": "GitHub connector GET git/trees/main?recursive=1",
+  "repository": "mayceren/NgekosAja.com",
+  "ref": "main",
+  "commit": "6e39eb6907a3475c39ed7d1a2afe0a972a9bb781",
+  "truncated": false,
+  "files": [
+    {
+      "path": "docs/automation/AUTOMATION_ARCHITECTURE.md",
+      "sha": "fefbdbbfe3f66273ade7f39a457f80ca416ca8a7"
+    },
+    {
+      "path": "docs/automation/AUTOMATION_SECURITY.md",
+      "sha": "b4b87c8d352b5120351049f595657346f031d5f9"
+    },
+    {
+      "path": "docs/automation/CLOUD_STAGE_A.md",
+      "sha": "7f3269aae27f4e6ce5641156a1ef51b44bff8d88"
+    },
+    {
+      "path": "docs/automation/COMPLAINT_ANALYSIS.md",
+      "sha": "1ed9a6bd23956ed0e5c47badad7a46333e9d2f7c"
+    },
+    {
+      "path": "docs/automation/CRON_SETUP.md",
+      "sha": "8f372e00fa597d83b165008d3297378cd309831e"
+    },
+    {
+      "path": "docs/automation/DEPLOYMENT_PLAN.md",
+      "sha": "d1180e14836ab55b6d21bd87fe3b3b597452347c"
+    },
+    {
+      "path": "docs/automation/PAYMENT_REMINDERS.md",
+      "sha": "99b6ebd5bfe03228ac2493526659a15f87b5bab1"
+    },
+    {
+      "path": "docs/automation/PHASE6_COMPLETION.md",
+      "sha": "c13caed985ad30d91fe855e216de959ac5af7d35"
+    },
+    {
+      "path": "docs/automation/RECURRING_INVOICES.md",
+      "sha": "8514167aa195d95cbdb8bce3d13337f047ce324b"
+    },
+    {
+      "path": "docs/automation/TESTING.md",
+      "sha": "bc19986f1995170a8e86803f6337a089862a3248"
+    },
+    {
+      "path": "docs/automation/cloud-dry-run.json",
+      "sha": "bdc8ecb04757c2d0039aab0e1ea9fecc99b99169"
+    },
+    {
+      "path": "docs/automation/cloud-preflight.json",
+      "sha": "25348aa1e373bfa1c6512bd3aabd6c56f00fe592"
+    },
+    {
+      "path": "docs/automation/cloud-stage-a-approved-plan.json",
+      "sha": "f671bfe0e10ed07d043cdb816a42fc72ce12be83"
+    },
+    {
+      "path": "docs/automation/cloud-stage-a-initial-preflight.json",
+      "sha": "6d09aafe433d08e108523f04c8f3663dbe1af158"
+    },
+    {
+      "path": "docs/automation/cloud-stage-a-results.json",
+      "sha": "3ded1b53b08e3c313a800e5abbe4c4957ec0b54d"
+    },
+    {
+      "path": "js/analysis.js",
+      "sha": "f8aee948f24d445830c56260bb0dc44b2f4c4eab"
+    },
+    {
+      "path": "js/components/automation-center.js",
+      "sha": "002e772a3e597282448fa01378507da8f85b9399"
+    },
+    {
+      "path": "js/core/complaint-engine.js",
+      "sha": "aad7528bc9f6d0ddc2ae14de64f5f6538f291bb2"
+    },
+    {
+      "path": "js/core/complaint-rules.js",
+      "sha": "a82a6740645530eba7ae07d1874a9c5b998554ee"
+    },
+    {
+      "path": "js/services/automation-service.js",
+      "sha": "36e48dd48482dadd8e5771738c5c7d8c125e2263"
+    },
+    {
+      "path": "supabase/automation/activate-cron.sql",
+      "sha": "e466a959559d483dbdae35f134a5f2b676510a14"
+    },
+    {
+      "path": "supabase/automation/disable-cron.sql",
+      "sha": "2a0a2b4a7eaa4c595d8a140b11eb3eeaabb6eb47"
+    },
+    {
+      "path": "supabase/automation/install-cron.sql",
+      "sha": "f34231e8985ca76e6086a099e3f209d5e801ad37"
+    },
+    {
+      "path": "supabase/automation/register-cron.sql",
+      "sha": "06d04ef02355b8fdc8ad5e6e51d060f346eced3c"
+    },
+    {
+      "path": "supabase/migrations/20261118000100_foundation_identity.sql",
+      "sha": "0ec15d6de6e31e3d781118b10ff145e0beb67dea"
+    },
+    {
+      "path": "supabase/migrations/20261118000200_properties_rooms.sql",
+      "sha": "44162e4f0e954d1804a30aa0681ba9fe7e33b28d"
+    },
+    {
+      "path": "supabase/migrations/20261118000300_tenants_agreements.sql",
+      "sha": "3d55b22e52d52528bb859a7d6eb9808213831f17"
+    },
+    {
+      "path": "supabase/migrations/20261118000400_finance_promotions.sql",
+      "sha": "b9a70150dd82a64fa8594d8b424f20dd37918ddc"
+    },
+    {
+      "path": "supabase/migrations/20261118000500_complaints.sql",
+      "sha": "37da14faa1d809d51d6ce847c12da23ab9f0c410"
+    },
+    {
+      "path": "supabase/migrations/20261118000600_messaging_personal_data.sql",
+      "sha": "abd7d2b9f160919b65c89b2ca068acc314a7f086"
+    },
+    {
+      "path": "supabase/migrations/20261118000700_atomic_business_operations.sql",
+      "sha": "7a8edc57638b29c2841deabc886da4c29358188c"
+    },
+    {
+      "path": "supabase/migrations/20261118000800_complaint_chat_notifications.sql",
+      "sha": "617cb1e58497df5adbf0dacaf13bc08f2fffa9ae"
+    },
+    {
+      "path": "supabase/migrations/20261118000900_public_catalogue_reports.sql",
+      "sha": "ceebbb7eec8f16a498798fa190b2d8a2c27dcda0"
+    },
+    {
+      "path": "supabase/migrations/20261118001000_rls_and_audit.sql",
+      "sha": "149b593409c96e486c3d4c5b2df24b5a4425816f"
+    },
+    {
+      "path": "supabase/migrations/20261118001100_integrity_hardening.sql",
+      "sha": "04ad33a92708b424abf9cce7c814c7931af9a2d1"
+    },
+    {
+      "path": "supabase/migrations/20261119000100_final_verification_fixes.sql",
+      "sha": "f0248dbbcd0f68b0f006ac6b42dfb136dfaba8ad"
+    },
+    {
+      "path": "supabase/migrations/20261119000200_backend_integration.sql",
+      "sha": "b05b794028c7e486b27635cefbddb2fcc226e218"
+    },
+    {
+      "path": "supabase/migrations/20261119000300_realtime_storage.sql",
+      "sha": "74fde1924a3756c63a843148bfe95ffbde7c919a"
+    },
+    {
+      "path": "supabase/migrations/20261120000100_internal_payment_simulator.sql",
+      "sha": "01ea47a6dac897a4e6e61c06e7db007e6eb98670"
+    },
+    {
+      "path": "supabase/migrations/20261202000100_smart_automation.sql",
+      "sha": "b253ce220816277b4135558737961dfd1325b01d"
+    }
+  ],
+  "remote_writes": false
+}

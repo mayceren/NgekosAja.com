@@ -1,8 +1,10 @@
 # Phase 6 — Review & Approval Plan
 
-Disiapkan 2 Desember 2026. **Tahap A telah disetujui dan selesai diverifikasi pada 2 Desember 2026.** Target tunggal `ngekosaja-development` (`wfmhsbdfdcugxblqsaob`). Aktivasi/live run/fixture belum disetujui. [Hasil aktual Tahap A](CLOUD_STAGE_A.md), [jejak eksekusi](cloud-stage-a-results.json).
+Disiapkan 2 Desember 2026. **Tahap A telah disetujui dan selesai diverifikasi pada 2 Desember 2026.** Target tunggal `ngekosaja-development` (`wfmhsbdfdcugxblqsaob`). B2 kemudian disetujui hanya sesuai manifest fixture yang dibekukan; aktivasi Cron tetap belum disetujui. [Hasil aktual Tahap A](CLOUD_STAGE_A.md), [jejak eksekusi](cloud-stage-a-results.json), [pelaksanaan B2](stage-b/live/APPROVED_EXECUTION.md).
 
-## Kondisi aktual
+## Kondisi Tahap A — historis sebelum B2
+
+Status terbaru: B2 langsung18kelompok dan postflight21checks lulus, Boost denial Prospect/Admin juga lulus pada report terpisah. Ada4invoice cancelled,1schedule inactive,3complaint dan1attachment baru; data lama terjaga. Deferred48jam belum waktunya, Cron tetap inactive/settingsfalse. [Laporan B2 aktual](CLOUD_STAGE_B.md), [runner deferred](stage-b/live/deferred/README.md). Counts Tahap A di bawah bukan counts Cloud terbaru.
 
 [Dry-run terakhir](cloud-dry-run.json): ACTIVE_HEALTHY, **16 migration applied, 38 tabel RLS aktif, nol pending**, dua simulator Edge ACTIVE v3 dengan verify_jwt=true. Cron 1.6.4 terpasang, dua job nonaktif; effective timezone GMT; DB UTC. Data bisnis tetap: 3 invoice, 8 notification, 0 recurring schedule, 0 complaint. Kondisi sebelum apply disimpan pada [rencana disetujui](cloud-stage-a-approved-plan.json).
 
@@ -34,4 +36,6 @@ Fallback operasional setelah aktivasi: [disable-cron.sql](../../supabase/automat
 
 ## Kesimpulan review
 
-**Tahap A selesai; GO untuk menyiapkan plan Tahap B, belum GO untuk aktivasi atau finalisasi Phase 7.** Nol migration pending; extension dan dua inactive job terverifikasi. Preview read-only lulus; permission anon/authenticated pada Cron ditolak lewat schema USAGE. Lima provider-owned function ACL masih PUBLIC EXECUTE, dengan effective access 0; [catatan aktual](CLOUD_STAGE_A.md). Scheduled worker, login Cloud/multi-akun dan business E2E Phase 6 belum diuji. Detail [testing](TESTING.md) dan [completion](PHASE6_COMPLETION.md).
+**Tahap A selesai; B2 langsung lulus18kelompok Cloud E2E dan postflight21checks.** Keenam login/JWT, controlled recurring/reminders/complaints, Admin monitoring, A/B isolation dan complaint Storage teruji. Seluruh8runs **manual**, Cron tetap nonaktif. Lima provider-owned PUBLIC EXECUTE tetap mempunyai effective browser access0; tidak mengubah privilege provider. **NO-GO aktivasi Cron/Phase7**: deferred confirmation48jam dan scheduled worker masih pending, bersama gap scope lain yang dicatat. [B2 actual](CLOUD_STAGE_B.md), [testing](TESTING.md), [completion](PHASE6_COMPLETION.md).
+
+B2 dijalankan sesuai approval2Desember2026:4invoice baru cancelled,1scheduleinactive,2complaintsresolved dan1awaitingconfirmation;17notifikasi,0settlement. Settings di-enable hanya dalam transaksi guarded operator dan false sebelum commit; dua permanent jobs tetap inactive. Resume deferred mulai4Desember18.29WIB sesuai [window B2](CLOUD_STAGE_B.md), bukan mengulang setup. StageC perlu approval sendiri sesuai [rencana C](STAGE_C_PLAN.md).

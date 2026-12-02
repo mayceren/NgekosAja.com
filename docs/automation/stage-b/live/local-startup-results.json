@@ -1,0 +1,12 @@
+{
+  "scope": "local-browser-startup-all-cloud-blocked",
+  "cloud_requests_sent": 0,
+  "auth_attempts": 0,
+  "passwords_used": false,
+  "passed": [
+    "Local static server, connected login rendering and selectors; no login or Cloud traffic",
+    "Real Playwright context route callback keeps fixture identity and JSON-safe audit; local POST blocked",
+    "Owned static server shutdown"
+  ],
+  "failed": []
+}

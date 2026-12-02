@@ -1,0 +1,143 @@
+{
+  "scope": "actual-cloud-prospect-admin-boost-denial-only",
+  "started_at": "2026-12-02T13:02:39.616Z",
+  "status": "passed",
+  "passed": [
+    {
+      "account": "prospect",
+      "check": "actual-cloud-existing-login-getUser-profile-role"
+    },
+    {
+      "account": "prospect",
+      "check": "actual-boost-edge-denial",
+      "http_status": 403,
+      "code": "DEVELOPMENT_ACCOUNT_REQUIRED"
+    },
+    {
+      "account": "prospect",
+      "check": "logout"
+    },
+    {
+      "account": "admin",
+      "check": "actual-cloud-existing-login-getUser-profile-role"
+    },
+    {
+      "account": "admin",
+      "check": "actual-boost-edge-denial",
+      "http_status": 403,
+      "code": "DEVELOPMENT_ACCOUNT_REQUIRED"
+    },
+    {
+      "account": "admin",
+      "check": "logout"
+    },
+    {
+      "check": "independent-financial-and-business-hashes-unchanged"
+    }
+  ],
+  "failed": [],
+  "emails_requested": 0,
+  "business_writes_permitted": false,
+  "passwords_saved": false,
+  "service_role_used": false,
+  "personal_account_used": false,
+  "before": {
+    "accounts": [
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "c334a3b9-0dd8-4599-b6bd-c0dd5fc5880b",
+        "key": "admin",
+        "roles": [
+          "admin",
+          "prospect"
+        ]
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "9b37b9d6-1df5-4e1d-9ca5-a3c2e0bf0612",
+        "key": "prospect",
+        "roles": [
+          "prospect"
+        ]
+      }
+    ],
+    "checked_at": "2026-12-02T13:02:42.226578+00:00",
+    "hashes": {
+      "automation_runs": "32086deb3ffff4869f300f407f79abca",
+      "automation_settings": "eb27133adc1c154d0718b993a3b9954b",
+      "boost_campaigns": "4556f868146b4ca2932d5510ba162745",
+      "complaints": "7c43d11101b093e5cde50ea3a69aa0b3",
+      "invoices": "55146effd25935c5e055f680f7810dae",
+      "notifications": "5e35d8b142c5e31716a143382c4bd6dc",
+      "payment_attempts": "d417e959ea6aa04877d91546eadeb3e3",
+      "profiles": "1f6cb11e4e92c37b3cedface7467f7c4",
+      "properties": "f5f96b792d59477eb5eb6b3513b8e7e5",
+      "rental_agreements": "d06dbed24467635df077aa611058e25d",
+      "rooms": "2c6057cfa1ce5c428dca05181e6821aa",
+      "transactions": "2336cdc90768106b332c27fe2faa8eff",
+      "user_roles": "dc8b94e2f49f5410df4b370b640951d3"
+    },
+    "history": 16,
+    "jobs_active": 0,
+    "property": {
+      "active_campaigns": 1,
+      "fixture_owned": true,
+      "id": "c5a40f26-3b9e-4196-ae81-8328fe7fd746",
+      "owner_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+      "status": "archived"
+    },
+    "settings_enabled": 0
+  },
+  "after": {
+    "accounts": [
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "9b37b9d6-1df5-4e1d-9ca5-a3c2e0bf0612",
+        "key": "prospect",
+        "roles": [
+          "prospect"
+        ]
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "c334a3b9-0dd8-4599-b6bd-c0dd5fc5880b",
+        "key": "admin",
+        "roles": [
+          "admin",
+          "prospect"
+        ]
+      }
+    ],
+    "checked_at": "2026-12-02T13:04:05.42937+00:00",
+    "hashes": {
+      "automation_runs": "32086deb3ffff4869f300f407f79abca",
+      "automation_settings": "eb27133adc1c154d0718b993a3b9954b",
+      "boost_campaigns": "4556f868146b4ca2932d5510ba162745",
+      "complaints": "7c43d11101b093e5cde50ea3a69aa0b3",
+      "invoices": "55146effd25935c5e055f680f7810dae",
+      "notifications": "5e35d8b142c5e31716a143382c4bd6dc",
+      "payment_attempts": "d417e959ea6aa04877d91546eadeb3e3",
+      "profiles": "1f6cb11e4e92c37b3cedface7467f7c4",
+      "properties": "f5f96b792d59477eb5eb6b3513b8e7e5",
+      "rental_agreements": "d06dbed24467635df077aa611058e25d",
+      "rooms": "2c6057cfa1ce5c428dca05181e6821aa",
+      "transactions": "2336cdc90768106b332c27fe2faa8eff",
+      "user_roles": "dc8b94e2f49f5410df4b370b640951d3"
+    },
+    "history": 16,
+    "jobs_active": 0,
+    "property": {
+      "active_campaigns": 1,
+      "fixture_owned": true,
+      "id": "c5a40f26-3b9e-4196-ae81-8328fe7fd746",
+      "owner_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+      "status": "archived"
+    },
+    "settings_enabled": 0
+  },
+  "finished_at": "2026-12-02T13:04:04.654Z"
+}

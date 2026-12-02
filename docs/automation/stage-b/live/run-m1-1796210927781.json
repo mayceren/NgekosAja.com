@@ -1,0 +1,16 @@
+{
+  "key": "m1",
+  "checked_at": "2026-12-02T11:28:47.781Z",
+  "result": {
+    "business_date": "2026-12-02",
+    "created": 5,
+    "deferred": 0,
+    "dry_run": false,
+    "error_summary": [],
+    "errors": 0,
+    "job": "reminders",
+    "processed": 5,
+    "skipped": 0,
+    "status": "succeeded"
+  }
+}

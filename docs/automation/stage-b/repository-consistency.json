@@ -1,0 +1,252 @@
+{
+  "checked_at": "2026-12-02T10:39:18.429Z",
+  "github_commit": "6e39eb6907a3475c39ed7d1a2afe0a972a9bb781",
+  "local_head": "6e39eb6907a3475c39ed7d1a2afe0a972a9bb781",
+  "baseline_commit_matches": true,
+  "files": [
+    {
+      "path": "docs/automation/AUTOMATION_ARCHITECTURE.md",
+      "github_blob": "fefbdbbfe3f66273ade7f39a457f80ca416ca8a7",
+      "local_blob": "fefbdbbfe3f66273ade7f39a457f80ca416ca8a7",
+      "match": true
+    },
+    {
+      "path": "docs/automation/AUTOMATION_SECURITY.md",
+      "github_blob": "b4b87c8d352b5120351049f595657346f031d5f9",
+      "local_blob": "4cb6605f415e8ad0ecb6c0f3cb9c887ebfe83300",
+      "match": false
+    },
+    {
+      "path": "docs/automation/CLOUD_STAGE_A.md",
+      "github_blob": "7f3269aae27f4e6ce5641156a1ef51b44bff8d88",
+      "local_blob": "7f3269aae27f4e6ce5641156a1ef51b44bff8d88",
+      "match": true
+    },
+    {
+      "path": "docs/automation/COMPLAINT_ANALYSIS.md",
+      "github_blob": "1ed9a6bd23956ed0e5c47badad7a46333e9d2f7c",
+      "local_blob": "1ed9a6bd23956ed0e5c47badad7a46333e9d2f7c",
+      "match": true
+    },
+    {
+      "path": "docs/automation/CRON_SETUP.md",
+      "github_blob": "8f372e00fa597d83b165008d3297378cd309831e",
+      "local_blob": "8f372e00fa597d83b165008d3297378cd309831e",
+      "match": true
+    },
+    {
+      "path": "docs/automation/DEPLOYMENT_PLAN.md",
+      "github_blob": "d1180e14836ab55b6d21bd87fe3b3b597452347c",
+      "local_blob": "b4c354a889a493a086cfc52fcc9d861fdeb77c99",
+      "match": false
+    },
+    {
+      "path": "docs/automation/PAYMENT_REMINDERS.md",
+      "github_blob": "99b6ebd5bfe03228ac2493526659a15f87b5bab1",
+      "local_blob": "99b6ebd5bfe03228ac2493526659a15f87b5bab1",
+      "match": true
+    },
+    {
+      "path": "docs/automation/PHASE6_COMPLETION.md",
+      "github_blob": "c13caed985ad30d91fe855e216de959ac5af7d35",
+      "local_blob": "38e8d55e3356acf3a48fbdb615355ed6eeb989f4",
+      "match": false
+    },
+    {
+      "path": "docs/automation/RECURRING_INVOICES.md",
+      "github_blob": "8514167aa195d95cbdb8bce3d13337f047ce324b",
+      "local_blob": "8514167aa195d95cbdb8bce3d13337f047ce324b",
+      "match": true
+    },
+    {
+      "path": "docs/automation/TESTING.md",
+      "github_blob": "bc19986f1995170a8e86803f6337a089862a3248",
+      "local_blob": "436474ccd17ec12e4d9940af0e22c7b7b84dc126",
+      "match": false
+    },
+    {
+      "path": "docs/automation/cloud-dry-run.json",
+      "github_blob": "bdc8ecb04757c2d0039aab0e1ea9fecc99b99169",
+      "local_blob": "bdc8ecb04757c2d0039aab0e1ea9fecc99b99169",
+      "match": true
+    },
+    {
+      "path": "docs/automation/cloud-preflight.json",
+      "github_blob": "25348aa1e373bfa1c6512bd3aabd6c56f00fe592",
+      "local_blob": "25348aa1e373bfa1c6512bd3aabd6c56f00fe592",
+      "match": true
+    },
+    {
+      "path": "docs/automation/cloud-stage-a-approved-plan.json",
+      "github_blob": "f671bfe0e10ed07d043cdb816a42fc72ce12be83",
+      "local_blob": "f671bfe0e10ed07d043cdb816a42fc72ce12be83",
+      "match": true
+    },
+    {
+      "path": "docs/automation/cloud-stage-a-initial-preflight.json",
+      "github_blob": "6d09aafe433d08e108523f04c8f3663dbe1af158",
+      "local_blob": "6d09aafe433d08e108523f04c8f3663dbe1af158",
+      "match": true
+    },
+    {
+      "path": "docs/automation/cloud-stage-a-results.json",
+      "github_blob": "3ded1b53b08e3c313a800e5abbe4c4957ec0b54d",
+      "local_blob": "3ded1b53b08e3c313a800e5abbe4c4957ec0b54d",
+      "match": true
+    },
+    {
+      "path": "js/analysis.js",
+      "github_blob": "f8aee948f24d445830c56260bb0dc44b2f4c4eab",
+      "local_blob": "f8aee948f24d445830c56260bb0dc44b2f4c4eab",
+      "match": true
+    },
+    {
+      "path": "js/components/automation-center.js",
+      "github_blob": "002e772a3e597282448fa01378507da8f85b9399",
+      "local_blob": "002e772a3e597282448fa01378507da8f85b9399",
+      "match": true
+    },
+    {
+      "path": "js/core/complaint-engine.js",
+      "github_blob": "aad7528bc9f6d0ddc2ae14de64f5f6538f291bb2",
+      "local_blob": "aad7528bc9f6d0ddc2ae14de64f5f6538f291bb2",
+      "match": true
+    },
+    {
+      "path": "js/core/complaint-rules.js",
+      "github_blob": "a82a6740645530eba7ae07d1874a9c5b998554ee",
+      "local_blob": "a82a6740645530eba7ae07d1874a9c5b998554ee",
+      "match": true
+    },
+    {
+      "path": "js/services/automation-service.js",
+      "github_blob": "36e48dd48482dadd8e5771738c5c7d8c125e2263",
+      "local_blob": "36e48dd48482dadd8e5771738c5c7d8c125e2263",
+      "match": true
+    },
+    {
+      "path": "supabase/automation/activate-cron.sql",
+      "github_blob": "e466a959559d483dbdae35f134a5f2b676510a14",
+      "local_blob": "e466a959559d483dbdae35f134a5f2b676510a14",
+      "match": true
+    },
+    {
+      "path": "supabase/automation/disable-cron.sql",
+      "github_blob": "2a0a2b4a7eaa4c595d8a140b11eb3eeaabb6eb47",
+      "local_blob": "2a0a2b4a7eaa4c595d8a140b11eb3eeaabb6eb47",
+      "match": true
+    },
+    {
+      "path": "supabase/automation/install-cron.sql",
+      "github_blob": "f34231e8985ca76e6086a099e3f209d5e801ad37",
+      "local_blob": "f34231e8985ca76e6086a099e3f209d5e801ad37",
+      "match": true
+    },
+    {
+      "path": "supabase/automation/register-cron.sql",
+      "github_blob": "06d04ef02355b8fdc8ad5e6e51d060f346eced3c",
+      "local_blob": "06d04ef02355b8fdc8ad5e6e51d060f346eced3c",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000100_foundation_identity.sql",
+      "github_blob": "0ec15d6de6e31e3d781118b10ff145e0beb67dea",
+      "local_blob": "0ec15d6de6e31e3d781118b10ff145e0beb67dea",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000200_properties_rooms.sql",
+      "github_blob": "44162e4f0e954d1804a30aa0681ba9fe7e33b28d",
+      "local_blob": "44162e4f0e954d1804a30aa0681ba9fe7e33b28d",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000300_tenants_agreements.sql",
+      "github_blob": "3d55b22e52d52528bb859a7d6eb9808213831f17",
+      "local_blob": "3d55b22e52d52528bb859a7d6eb9808213831f17",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000400_finance_promotions.sql",
+      "github_blob": "b9a70150dd82a64fa8594d8b424f20dd37918ddc",
+      "local_blob": "b9a70150dd82a64fa8594d8b424f20dd37918ddc",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000500_complaints.sql",
+      "github_blob": "37da14faa1d809d51d6ce847c12da23ab9f0c410",
+      "local_blob": "37da14faa1d809d51d6ce847c12da23ab9f0c410",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000600_messaging_personal_data.sql",
+      "github_blob": "abd7d2b9f160919b65c89b2ca068acc314a7f086",
+      "local_blob": "abd7d2b9f160919b65c89b2ca068acc314a7f086",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000700_atomic_business_operations.sql",
+      "github_blob": "7a8edc57638b29c2841deabc886da4c29358188c",
+      "local_blob": "7a8edc57638b29c2841deabc886da4c29358188c",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000800_complaint_chat_notifications.sql",
+      "github_blob": "617cb1e58497df5adbf0dacaf13bc08f2fffa9ae",
+      "local_blob": "617cb1e58497df5adbf0dacaf13bc08f2fffa9ae",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118000900_public_catalogue_reports.sql",
+      "github_blob": "ceebbb7eec8f16a498798fa190b2d8a2c27dcda0",
+      "local_blob": "ceebbb7eec8f16a498798fa190b2d8a2c27dcda0",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118001000_rls_and_audit.sql",
+      "github_blob": "149b593409c96e486c3d4c5b2df24b5a4425816f",
+      "local_blob": "149b593409c96e486c3d4c5b2df24b5a4425816f",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261118001100_integrity_hardening.sql",
+      "github_blob": "04ad33a92708b424abf9cce7c814c7931af9a2d1",
+      "local_blob": "04ad33a92708b424abf9cce7c814c7931af9a2d1",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261119000100_final_verification_fixes.sql",
+      "github_blob": "f0248dbbcd0f68b0f006ac6b42dfb136dfaba8ad",
+      "local_blob": "f0248dbbcd0f68b0f006ac6b42dfb136dfaba8ad",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261119000200_backend_integration.sql",
+      "github_blob": "b05b794028c7e486b27635cefbddb2fcc226e218",
+      "local_blob": "b05b794028c7e486b27635cefbddb2fcc226e218",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261119000300_realtime_storage.sql",
+      "github_blob": "74fde1924a3756c63a843148bfe95ffbde7c919a",
+      "local_blob": "74fde1924a3756c63a843148bfe95ffbde7c919a",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261120000100_internal_payment_simulator.sql",
+      "github_blob": "01ea47a6dac897a4e6e61c06e7db007e6eb98670",
+      "local_blob": "01ea47a6dac897a4e6e61c06e7db007e6eb98670",
+      "match": true
+    },
+    {
+      "path": "supabase/migrations/20261202000100_smart_automation.sql",
+      "github_blob": "b253ce220816277b4135558737961dfd1325b01d",
+      "local_blob": "b253ce220816277b4135558737961dfd1325b01d",
+      "match": true
+    }
+  ],
+  "all_baseline_files_match": false,
+  "critical_source_files_match": true,
+  "cloud_runtime_function_fingerprints_match_stage_a": true,
+  "remote_writes": false
+}

@@ -3,6 +3,8 @@ import {readFileSync,readdirSync,existsSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 const report={scope:'local-static-and-unit',cloud_mutations:false,emails_requested:0,checks:[],failures:[]};
+const output=process.argv.find(x=>x.startsWith('--output='))?.slice(9)||'tests/automation/local-audit.json';
+if(!['tests/automation/local-audit.json','docs/automation/stage-b/local-audit.json'].includes(output))throw Error('INVALID_LOCAL_AUDIT_OUTPUT');
 const text=f=>readFileSync(f,'utf8');
 const walk=dir=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(dir+'/'+e.name):[dir+'/'+e.name]);
 const check=(name,fn)=>{try{const detail=fn();report.checks.push({name,...detail});}catch(e){report.failures.push({name,message:String(e.message).replace(/eyJ[\w.-]+/g,'[redacted]')});process.exitCode=1;}};
@@ -55,4 +57,4 @@ check('automation documentation local links',()=>{
  return {files:files.length,links};
 });
 report.phase6_migration={file:'20261202000100_smart_automation.sql',sha256:createHash('sha256').update(readFileSync('supabase/migrations/20261202000100_smart_automation.sql')).digest('hex')};
-report.executed_at=new Date().toISOString();writeFileSync('tests/automation/local-audit.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
+report.executed_at=new Date().toISOString();writeFileSync(output,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

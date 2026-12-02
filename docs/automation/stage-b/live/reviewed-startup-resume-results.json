@@ -1,0 +1,29 @@
+{
+  "scope": "actual-cloud-browser-jwt-and-operator-stage-b2",
+  "started_at": "2026-12-02T11:14:58.957372+00:00",
+  "approval_fingerprint": "0c015a23d6140c2adcd32cf4dbbaa851106a9470d7a8b5f357d2e8acdd4dd7d4",
+  "status": "running",
+  "passed": [],
+  "failed": [],
+  "not_run": [],
+  "fixture_ids": {},
+  "emails_requested": 0,
+  "passwords_saved": false,
+  "personal_account_used": false,
+  "service_role_used": false,
+  "scheduled_worker_tested": false,
+  "permanent_jobs_activated": false,
+  "screenshots_traces_har": false,
+  "manual_user_tests": "not-reported",
+  "blocked_requests": [],
+  "resumed_from_incomplete_receipt_sha256": "8ae32c88957ff6fb4e15eeb1d1d592172bd35b8afda897c5a74b42b130c4fa56",
+  "stage": "existing-fixture-login-submit",
+  "checkpoint_at": "2026-12-02T11:20:28.699848+00:00",
+  "active_account": "tenant-a",
+  "auth_attempts": [
+    {
+      "account": "tenant-a",
+      "attempted_at": "2026-12-02T11:20:28.699848+00:00"
+    }
+  ]
+}

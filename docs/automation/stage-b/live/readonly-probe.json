@@ -1,0 +1,133 @@
+{
+  "analyses": [],
+  "attachment_count": 0,
+  "checked_at": "2026-12-02T10:57:38.642001+00:00",
+  "complaints": [],
+  "counts": {
+    "activity_logs": 35,
+    "automation_runs": 0,
+    "boost_campaigns": 1,
+    "complaint_analyses": 0,
+    "complaint_attachments": 0,
+    "complaint_histories": 0,
+    "complaint_notes": 0,
+    "complaint_suggestions": 0,
+    "complaints": 0,
+    "invoices": 3,
+    "media_uploads": 1,
+    "notifications": 8,
+    "payment_attempts": 3,
+    "recurring_invoices": 0,
+    "storage_objects": 1,
+    "transactions": 3
+  },
+  "cron": [
+    {
+      "active": false,
+      "command": "select private.run_automation('recurring',false,null,1000,pg_catalog.gen_random_uuid(),'scheduled');",
+      "database": "postgres",
+      "jobid": 1,
+      "jobname": "ngekosaja-generate-recurring-invoices",
+      "nodename": "localhost",
+      "nodeport": 5432,
+      "schedule": "0 1 1 * *",
+      "username": "postgres"
+    },
+    {
+      "active": false,
+      "command": "select private.run_automation('reminders',false,null,1000,pg_catalog.gen_random_uuid(),'scheduled');",
+      "database": "postgres",
+      "jobid": 2,
+      "jobname": "ngekosaja-generate-payment-reminders",
+      "nodename": "localhost",
+      "nodeport": 5432,
+      "schedule": "15 1 * * *",
+      "username": "postgres"
+    }
+  ],
+  "cron_runs": 0,
+  "history": [
+    "20261118000100",
+    "20261118000200",
+    "20261118000300",
+    "20261118000400",
+    "20261118000500",
+    "20261118000600",
+    "20261118000700",
+    "20261118000800",
+    "20261118000900",
+    "20261118001000",
+    "20261118001100",
+    "20261119000100",
+    "20261119000200",
+    "20261119000300",
+    "20261120000100",
+    "20261202000100"
+  ],
+  "invoices": [],
+  "notification_ids": [
+    {
+      "id": "41add726-a8bd-4a36-9a89-c6d83bfbe88f"
+    },
+    {
+      "id": "4aea9c8f-bc23-4a92-8a65-61b146181e43"
+    },
+    {
+      "id": "591e5709-48c6-4f0c-876e-6bf7e77fb0ff"
+    },
+    {
+      "id": "631fa459-b0f1-4d49-a9c9-0e25f8b076aa"
+    },
+    {
+      "id": "6c2db1b2-a036-4f07-bfe0-2db9f9d9c834"
+    },
+    {
+      "id": "7242cc9a-e1f9-42dd-b573-52a2129129cc"
+    },
+    {
+      "id": "9dcb3438-d9a4-4ba5-b054-bc054267132d"
+    },
+    {
+      "id": "ddb4244a-69b8-41bd-b36d-471b57c99762"
+    }
+  ],
+  "notifications": [],
+  "preserved": {
+    "auth_identity": "5db10119b0f8499fb8a71b43b3dbc99d",
+    "boost_campaigns": "4556f868146b4ca2932d5510ba162745",
+    "old_invoices": "71bb1eca3f23d9f9e3c340e0d7ade180",
+    "old_notifications": "9e72856bd6db3218bba6ccd7e50c7c17",
+    "payment_attempts": "d417e959ea6aa04877d91546eadeb3e3",
+    "profiles": "1f6cb11e4e92c37b3cedface7467f7c4",
+    "properties": "f5f96b792d59477eb5eb6b3513b8e7e5",
+    "rental_agreements": "d06dbed24467635df077aa611058e25d",
+    "rooms": "2c6057cfa1ce5c428dca05181e6821aa",
+    "transactions": "2336cdc90768106b332c27fe2faa8eff",
+    "user_roles": "dc8b94e2f49f5410df4b370b640951d3"
+  },
+  "runs": [],
+  "schedules": [],
+  "settings": [
+    {
+      "business_timezone": "Asia/Jakarta",
+      "complaint_followups": false,
+      "created_at": "2026-12-02T09:18:56.504053+00:00",
+      "enabled": false,
+      "job_name": "recurring",
+      "retention_days": 30,
+      "schedule_utc": "0 1 1 * *",
+      "updated_at": "2026-12-02T09:18:56.504053+00:00"
+    },
+    {
+      "business_timezone": "Asia/Jakarta",
+      "complaint_followups": true,
+      "created_at": "2026-12-02T09:18:56.504053+00:00",
+      "enabled": false,
+      "job_name": "reminders",
+      "retention_days": 30,
+      "schedule_utc": "15 1 * * *",
+      "updated_at": "2026-12-02T09:18:56.504053+00:00"
+    }
+  ],
+  "suggestions": []
+}

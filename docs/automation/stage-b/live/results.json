@@ -1,0 +1,22 @@
+{
+  "scope": "actual-cloud-browser-jwt-and-operator-stage-b2",
+  "started_at": "2026-12-02T10:58:17.658742+00:00",
+  "approval_fingerprint": "0c015a23d6140c2adcd32cf4dbbaa851106a9470d7a8b5f357d2e8acdd4dd7d4",
+  "status": "running",
+  "passed": [],
+  "failed": [],
+  "not_run": [
+    "prospect: password existing tidak diberikan; tidak ditebak/reset",
+    "admin: password existing tidak diberikan; tidak ditebak/reset"
+  ],
+  "fixture_ids": {},
+  "emails_requested": 0,
+  "passwords_saved": false,
+  "personal_account_used": false,
+  "service_role_used": false,
+  "scheduled_worker_tested": false,
+  "permanent_jobs_activated": false,
+  "screenshots_traces_har": false,
+  "manual_user_tests": "not-reported",
+  "blocked_requests": []
+}

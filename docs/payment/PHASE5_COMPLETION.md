@@ -1,6 +1,6 @@
 # Phase 5 — hasil implementasi dan final verification
 
-**NO-GO untuk Phase 6 pada scope development/UAS.** Empat akun development existing telah menjalankan **14 kelompok Cloud E2E nyata tanpa kegagalan**, dan reconciliation database read-only lulus. Cloud JWT Prospect/Admin: belum ada login valid untuk uji penolakan; upaya Prospect berhenti saat login dan password Administrator tidak tersedia. Manual akun pribadi: response Edge settlement belum diverifikasi; hasil UI saja tidak membuktikan guard server.
+**Pemeriksaan Phase5 masih memiliki gap scope; belum dinyatakan lengkap atau production-ready.** Empat akun existing lulus **14 kelompok Cloud E2E historis**. Pada **2 Desember 2026, Phase6 B2** membuktikan rental denial Prospect/Admin; [receipt B2](../automation/stage-b/live/callback-fixed-results.json), [postflight](../automation/stage-b/live/final-review.json). **Boost denial kedua role kini juga lulus** pada [report suplemen7checks](boost-denials/results.json): HTTP403 `DEVELOPMENT_ACCOUNT_REQUIRED`, actual login/profil/role/logout dan hash data bisnis/finansial sebelum/sesudah identik. Target properti QA archived existing; tanpa fixture/settlement/email baru. Akun pribadi manual masih belum diuji. Phase6 berjalan dalam approval development bertahap, bukan klaim seluruh gate Phase5 telah ditutup.
 
 ## Cloud sungguhan
 
@@ -17,7 +17,7 @@ Persetujuan [fixture plan](cloud-e2e/APPROVAL_PLAN.md) dicatat terpisah pada [ap
 
 ## Pemeriksaan akses yang tertinggal
 
-Prospect/Administrator: **BELUM TERVERIFIKASI — runner tambahan berhenti pada login Prospect (FIXTURE_LOGIN_FAILED); password Administrator tidak diisi. Tidak mengklaim password salah karena report tidak menyimpan kode/status Auth server. Tidak ada retry, reset, email atau business writes**. Akun pribadi: **Belum diuji manual (dikonfirmasi pengguna); akun pribadi dikecualikan dari otomatisasi**. Laporan utama dengan tiga pengecualian tidak diedit menjadi lulus. Hasil tambahan harus dicatat pada file tersendiri.
+Histori 20November: runner tambahan berhenti pada login Prospect; password Admin tidak diisi. Laporan lama tidak diubah menjadi lulus atau disimpulkan password salah. **Update2Desember: rental denial Prospect/Admin lulus B2; Boost denial keduanya lulus pada report suplemen terpisah.** Akun pribadi belum diuji manual dan dikecualikan dari otomatisasi. Negative B2 menargetkan invoice development paid; suplemen menargetkan properti QA archived. Tidak mengulang checkout sukses, provisioning, password change atau email.
 
 ## Local/mock dan histori deployment
 

@@ -1,0 +1,191 @@
+{
+  "scope": "actual-cloud-browser-jwt-and-operator-stage-b2",
+  "started_at": "2026-12-02T11:26:55.290173+00:00",
+  "approval_fingerprint": "0c015a23d6140c2adcd32cf4dbbaa851106a9470d7a8b5f357d2e8acdd4dd7d4",
+  "status": "immediate-stage-b2-passed-deferred-and-scope-gaps-pending",
+  "passed": [
+    "Actual Cloud login/profile/role/session persistence: tenant-a",
+    "Actual Cloud login/profile/role/session persistence: tenant-b",
+    "Actual Cloud login/profile/role/session persistence: owner-a",
+    "Actual Cloud login/profile/role/session persistence: owner-b",
+    "Actual Cloud login/profile/role/session persistence: prospect",
+    "Actual Cloud login/profile/role/session persistence: admin",
+    "Approved fixture INSERT and complaint INSERT Realtime; foreign owner receives no complaint",
+    "Tenant JWT upload/create/finalize private complaint attachment; A reads, B signing denied",
+    "Controlled recurring committed once; actual invoice INSERT Realtime isolated; same/new-key retries",
+    "H-3/H/overdue + waiting/ETA committed once; paid/cancelled/fresh confirmation excluded; suggestions do not alter decisions",
+    "Concurrent retry contenders: committed runs create zero; persisted row counts reconciled separately",
+    "Owner A manual accepted_by analysis; foreign reads/edit and non-admin monitoring denied",
+    "Admin Cloud overview/history, automation_runs/settings Realtime, actual Automation Center refresh",
+    "Actual Edge settlement denied 403 before mutation: prospect",
+    "Actual Edge settlement denied 403 before mutation: admin",
+    "Every supplied actual JWT denied direct server settlement RPC and private automation runner",
+    "Four new invoices cancelled; schedule inactive; two complaints tenant-confirmed; existing data/financial fingerprints preserved",
+    "Logout all supplied development sessions; browser contexts discarded"
+  ],
+  "failed": [],
+  "not_run": [
+    "Confirmation follow-up after real 48 hours: requires explicit user resume within 48-72h window",
+    "Actual scheduled worker/temporary job: Stage C separate approval",
+    "Personal account manual settlement denial: not reported",
+    "Other Storage buckets positive tests: outside approved fixture scope"
+  ],
+  "fixture_ids": {
+    "manual_invoices": [
+      "b4630aed-def5-4399-8efa-212470a8ecdc",
+      "428565d0-f7c3-41e9-818d-2f7401dba989",
+      "1d7285b2-62fb-4d83-a210-7afd06ab8d4d"
+    ],
+    "schedule": "8f1b7cb6-5b4d-48aa-8cdb-ddbf7c9c4fe1",
+    "upload": "f01dc0a7-2f9b-4a43-926f-2ad045731eea",
+    "storage_path": "2231cc5d-625d-40e6-a641-91d44b5b5eb5/abb7cff0-e155-431b-8698-9af9751f986d.webp",
+    "confirmation_complaint": "f6af3631-bb10-4761-813d-59aba478ae82",
+    "recurring_invoice": "834d5cbc-2e3f-43da-8cb9-13ee659f5d46"
+  },
+  "emails_requested": 0,
+  "passwords_saved": false,
+  "personal_account_used": false,
+  "service_role_used": false,
+  "scheduled_worker_tested": false,
+  "permanent_jobs_activated": false,
+  "screenshots_traces_har": false,
+  "manual_user_tests": "not-reported",
+  "blocked_requests": [],
+  "resumed_from_callback_failure_sha256": "9fc14bb15aae92c87d09dfc5d4a56b4db8ffc7250a2e80606df02a6709cf0862",
+  "stage": "existing-fixture-login-submit",
+  "checkpoint_at": "2026-12-02T11:28:30.871063+00:00",
+  "local_server_pid": 15344,
+  "active_account": "admin",
+  "auth_attempts": [
+    {
+      "account": "tenant-a",
+      "attempted_at": "2026-12-02T11:28:22.903806+00:00"
+    },
+    {
+      "account": "tenant-b",
+      "attempted_at": "2026-12-02T11:28:25.377318+00:00"
+    },
+    {
+      "account": "owner-a",
+      "attempted_at": "2026-12-02T11:28:26.941072+00:00"
+    },
+    {
+      "account": "owner-b",
+      "attempted_at": "2026-12-02T11:28:28.327971+00:00"
+    },
+    {
+      "account": "prospect",
+      "attempted_at": "2026-12-02T11:28:29.612177+00:00"
+    },
+    {
+      "account": "admin",
+      "attempted_at": "2026-12-02T11:28:30.871063+00:00"
+    }
+  ],
+  "deferred_confirmation": {
+    "id": "f6af3631-bb10-4761-813d-59aba478ae82",
+    "transition_updated_at": "2026-12-02T11:28:39.266429+00:00",
+    "not_before_epoch": 1796383719.266429,
+    "not_after_epoch": 1796470119.266429,
+    "status": "requires-user-resume-after-real-48-hours-no-job-created"
+  },
+  "concurrency": [
+    {
+      "keys": [
+        "r3",
+        "r4"
+      ],
+      "results": [
+        {
+          "committed": true,
+          "result": {
+            "business_date": "2026-12-02",
+            "created": 0,
+            "deferred": 0,
+            "dry_run": false,
+            "error_summary": [],
+            "errors": 0,
+            "job": "recurring",
+            "processed": 0,
+            "skipped": 0,
+            "status": "succeeded"
+          }
+        },
+        {
+          "committed": true,
+          "result": {
+            "business_date": "2026-12-02",
+            "created": 0,
+            "deferred": 0,
+            "dry_run": false,
+            "error_summary": [],
+            "errors": 0,
+            "job": "recurring",
+            "processed": 0,
+            "skipped": 0,
+            "status": "succeeded"
+          }
+        }
+      ]
+    },
+    {
+      "keys": [
+        "m3",
+        "m4"
+      ],
+      "results": [
+        {
+          "committed": true,
+          "result": {
+            "business_date": "2026-12-02",
+            "created": 0,
+            "deferred": 0,
+            "dry_run": false,
+            "error_summary": [],
+            "errors": 0,
+            "job": "reminders",
+            "processed": 0,
+            "skipped": 0,
+            "status": "succeeded"
+          }
+        },
+        {
+          "committed": true,
+          "result": {
+            "business_date": "2026-12-02",
+            "created": 0,
+            "deferred": 0,
+            "dry_run": false,
+            "error_summary": [],
+            "errors": 0,
+            "job": "reminders",
+            "processed": 0,
+            "skipped": 0,
+            "status": "succeeded"
+          }
+        }
+      ]
+    }
+  ],
+  "row_deltas": {
+    "activity_logs": 16,
+    "automation_runs": 8,
+    "boost_campaigns": 0,
+    "complaint_analyses": 1,
+    "complaint_attachments": 1,
+    "complaint_histories": 8,
+    "complaint_notes": 5,
+    "complaint_suggestions": 3,
+    "complaints": 3,
+    "invoices": 4,
+    "media_uploads": 1,
+    "notifications": 17,
+    "payment_attempts": 0,
+    "recurring_invoices": 1,
+    "storage_objects": 1,
+    "transactions": 0
+  },
+  "preserved_hashes_equal": true,
+  "permanent_cron_unchanged": true,
+  "finished_at": "2026-12-02T11:29:12.332889+00:00"
+}

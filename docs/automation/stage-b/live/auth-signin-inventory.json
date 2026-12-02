@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-02T11:09:16.872Z",
+  "scope": "read-only-existing-development-last-successful-login-not-password-proof",
+  "accounts": [
+    {
+      "key": "admin",
+      "last_sign_in_at": "2026-11-19T08:27:58.115682+00:00"
+    },
+    {
+      "key": "owner-a",
+      "last_sign_in_at": "2026-11-20T13:22:49.203822+00:00"
+    },
+    {
+      "key": "owner-b",
+      "last_sign_in_at": "2026-11-20T13:22:50.726413+00:00"
+    },
+    {
+      "key": "prospect",
+      "last_sign_in_at": "2026-11-19T08:27:47.402333+00:00"
+    },
+    {
+      "key": "tenant-a",
+      "last_sign_in_at": "2026-11-20T13:22:45.275168+00:00"
+    },
+    {
+      "key": "tenant-b",
+      "last_sign_in_at": "2026-11-20T13:22:47.477455+00:00"
+    }
+  ]
+}

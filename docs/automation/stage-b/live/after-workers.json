@@ -1,0 +1,576 @@
+{
+  "analyses": [],
+  "attachment_count": 1,
+  "checked_at": "2026-12-02T11:28:55.747449+00:00",
+  "complaints": [
+    {
+      "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+      "category": "Air",
+      "confirmed_at": null,
+      "created_at": "2026-11-29T11:28:37.264323+00:00",
+      "description": "Kran bocorr dan air terus menetes di kamar testing.",
+      "estimated_completion": "2026-12-01",
+      "id": "74b4ab6d-9ccb-43cc-8576-574f0748efb6",
+      "priority": "low",
+      "status": "waiting",
+      "title": "DEVELOPMENT PHASE6B e38100f3 Keran bocor",
+      "updated_at": "2026-11-29T11:28:37.264323+00:00",
+      "urgency": "low"
+    },
+    {
+      "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+      "category": "AC",
+      "confirmed_at": null,
+      "created_at": "2026-11-29T11:28:37.264323+00:00",
+      "description": "AC tidak dingin di kamar testing sejak kemarin.",
+      "estimated_completion": null,
+      "id": "d6c5332d-a895-46e3-a46e-9d5d1d459857",
+      "priority": "low",
+      "status": "waiting",
+      "title": "DEVELOPMENT PHASE6B e38100f3 AC tidak dingin",
+      "updated_at": "2026-11-29T11:28:37.264323+00:00",
+      "urgency": "low"
+    },
+    {
+      "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+      "category": "Listrik",
+      "confirmed_at": null,
+      "created_at": "2026-12-02T11:28:39.095438+00:00",
+      "description": "Fixture testing: lampu rusak dengan percikan api, bukan laporan keadaan darurat nyata.",
+      "estimated_completion": null,
+      "id": "f6af3631-bb10-4761-813d-59aba478ae82",
+      "priority": "low",
+      "status": "awaiting_confirmation",
+      "title": "DEVELOPMENT PHASE6B e38100f3 Lampu kamar rusak",
+      "updated_at": "2026-12-02T11:28:39.266429+00:00",
+      "urgency": "low"
+    }
+  ],
+  "counts": {
+    "activity_logs": 44,
+    "automation_runs": 4,
+    "boost_campaigns": 1,
+    "complaint_analyses": 0,
+    "complaint_attachments": 1,
+    "complaint_histories": 4,
+    "complaint_notes": 1,
+    "complaint_suggestions": 3,
+    "complaints": 3,
+    "invoices": 7,
+    "media_uploads": 2,
+    "notifications": 21,
+    "payment_attempts": 3,
+    "recurring_invoices": 1,
+    "storage_objects": 2,
+    "transactions": 3
+  },
+  "cron": [
+    {
+      "active": false,
+      "command": "select private.run_automation('recurring',false,null,1000,pg_catalog.gen_random_uuid(),'scheduled');",
+      "database": "postgres",
+      "jobid": 1,
+      "jobname": "ngekosaja-generate-recurring-invoices",
+      "nodename": "localhost",
+      "nodeport": 5432,
+      "schedule": "0 1 1 * *",
+      "username": "postgres"
+    },
+    {
+      "active": false,
+      "command": "select private.run_automation('reminders',false,null,1000,pg_catalog.gen_random_uuid(),'scheduled');",
+      "database": "postgres",
+      "jobid": 2,
+      "jobname": "ngekosaja-generate-payment-reminders",
+      "nodename": "localhost",
+      "nodeport": 5432,
+      "schedule": "15 1 * * *",
+      "username": "postgres"
+    }
+  ],
+  "cron_runs": 0,
+  "history": [
+    "20261118000100",
+    "20261118000200",
+    "20261118000300",
+    "20261118000400",
+    "20261118000500",
+    "20261118000600",
+    "20261118000700",
+    "20261118000800",
+    "20261118000900",
+    "20261118001000",
+    "20261118001100",
+    "20261119000100",
+    "20261119000200",
+    "20261119000300",
+    "20261120000100",
+    "20261202000100"
+  ],
+  "invoices": [
+    {
+      "admin_fee": 2000,
+      "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+      "amount": 1500000,
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "due_date": "2026-12-01",
+      "id": "1d7285b2-62fb-4d83-a210-7afd06ab8d4d",
+      "notes": "DEVELOPMENT PHASE6B e38100f3 cancelled",
+      "period_start": "2027-03-01",
+      "property_name_snapshot": "DEVELOPMENT TEST Kos A",
+      "room_number_snapshot": "A-01",
+      "status": "cancelled",
+      "tenant_name_snapshot": "Development Penghuni A",
+      "updated_at": "2026-12-02T11:28:38.257383+00:00"
+    },
+    {
+      "admin_fee": 2000,
+      "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+      "amount": 1500000,
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "due_date": "2026-12-02",
+      "id": "428565d0-f7c3-41e9-818d-2f7401dba989",
+      "notes": "DEVELOPMENT PHASE6B e38100f3 due_today",
+      "period_start": "2027-02-01",
+      "property_name_snapshot": "DEVELOPMENT TEST Kos A",
+      "room_number_snapshot": "A-01",
+      "status": "pending",
+      "tenant_name_snapshot": "Development Penghuni A",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00"
+    },
+    {
+      "admin_fee": 2000,
+      "agreement_id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+      "amount": 1700000,
+      "created_at": "2026-12-02T11:28:42.563045+00:00",
+      "due_date": "2026-12-28",
+      "id": "834d5cbc-2e3f-43da-8cb9-13ee659f5d46",
+      "notes": "Tagihan bulanan terjadwal",
+      "period_start": "2026-12-01",
+      "property_name_snapshot": "DEVELOPMENT TEST Kos B",
+      "room_number_snapshot": "B-01",
+      "status": "pending",
+      "tenant_name_snapshot": "Development Penghuni B",
+      "updated_at": "2026-12-02T11:28:42.563045+00:00"
+    },
+    {
+      "admin_fee": 2000,
+      "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+      "amount": 1500000,
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "due_date": "2026-12-05",
+      "id": "b4630aed-def5-4399-8efa-212470a8ecdc",
+      "notes": "DEVELOPMENT PHASE6B e38100f3 h3",
+      "period_start": "2027-01-01",
+      "property_name_snapshot": "DEVELOPMENT TEST Kos A",
+      "room_number_snapshot": "A-01",
+      "status": "pending",
+      "tenant_name_snapshot": "Development Penghuni A",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00"
+    }
+  ],
+  "notification_ids": [
+    {
+      "id": "15d46dff-3fb5-41bc-99ab-ba79c1eb70f8"
+    },
+    {
+      "id": "1adf7586-e99a-4729-bb7b-c00df5907d94"
+    },
+    {
+      "id": "2fe16f49-553a-44b7-930d-01e1be1d05ad"
+    },
+    {
+      "id": "41add726-a8bd-4a36-9a89-c6d83bfbe88f"
+    },
+    {
+      "id": "4aea9c8f-bc23-4a92-8a65-61b146181e43"
+    },
+    {
+      "id": "591e5709-48c6-4f0c-876e-6bf7e77fb0ff"
+    },
+    {
+      "id": "631fa459-b0f1-4d49-a9c9-0e25f8b076aa"
+    },
+    {
+      "id": "67b45c57-071e-42e1-a48e-cd5adfa282c2"
+    },
+    {
+      "id": "6c2db1b2-a036-4f07-bfe0-2db9f9d9c834"
+    },
+    {
+      "id": "722abf3e-f0f5-4662-83df-8c9ab2c6c8e7"
+    },
+    {
+      "id": "7242cc9a-e1f9-42dd-b573-52a2129129cc"
+    },
+    {
+      "id": "7b2d5154-45c7-4b92-8ad1-55a2a2cd7491"
+    },
+    {
+      "id": "81c1d6d8-5722-4e20-b911-dd37e720b594"
+    },
+    {
+      "id": "8ce38c15-6412-44a3-8998-19c0d21a8365"
+    },
+    {
+      "id": "9ccdf3ea-3b91-4f1c-918c-4c509788d5cf"
+    },
+    {
+      "id": "9dcb3438-d9a4-4ba5-b054-bc054267132d"
+    },
+    {
+      "id": "c374a99e-26cf-4a95-9154-6e2bbf7ca468"
+    },
+    {
+      "id": "cb74974d-fcf0-4808-9985-b572fa422025"
+    },
+    {
+      "id": "dd067791-39c6-434b-88a5-e77ff11f6c44"
+    },
+    {
+      "id": "ddb4244a-69b8-41bd-b36d-471b57c99762"
+    },
+    {
+      "id": "f29b9692-5fbd-4643-9c69-93d5134e4693"
+    }
+  ],
+  "notifications": [
+    {
+      "body": "DEVELOPMENT TEST Kos A · 2027-03-01",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "dedupe_key": "invoice:1d7285b2-62fb-4d83-a210-7afd06ab8d4d",
+      "id": "2fe16f49-553a-44b7-930d-01e1be1d05ad",
+      "invoice_id": "1d7285b2-62fb-4d83-a210-7afd06ab8d4d",
+      "read_at": "2026-12-02T11:28:38.249669+00:00",
+      "route": "#/tenant/bills",
+      "title": "Tagihan sewa baru",
+      "updated_at": "2026-12-02T11:28:38.259823+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    },
+    {
+      "body": "DEVELOPMENT TEST Kos A · 2027-02-01",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "dedupe_key": "invoice:428565d0-f7c3-41e9-818d-2f7401dba989",
+      "id": "7b2d5154-45c7-4b92-8ad1-55a2a2cd7491",
+      "invoice_id": "428565d0-f7c3-41e9-818d-2f7401dba989",
+      "read_at": null,
+      "route": "#/tenant/bills",
+      "title": "Tagihan sewa baru",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    },
+    {
+      "body": "DEVELOPMENT PHASE6B e38100f3 AC tidak dingin · waiting",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "dedupe_key": "complaint:d6c5332d-a895-46e3-a46e-9d5d1d459857:2bcd038b-7389-4e7b-81d5-795718486e43",
+      "id": "81c1d6d8-5722-4e20-b911-dd37e720b594",
+      "invoice_id": null,
+      "read_at": null,
+      "route": "#/complaints",
+      "title": "Perkembangan laporan",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00",
+      "user_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee"
+    },
+    {
+      "body": "DEVELOPMENT PHASE6B e38100f3 Keran bocor · waiting",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "dedupe_key": "complaint:74b4ab6d-9ccb-43cc-8576-574f0748efb6:e40bf3d1-8c78-4ba6-bfce-f95288f48969",
+      "id": "c374a99e-26cf-4a95-9154-6e2bbf7ca468",
+      "invoice_id": null,
+      "read_at": null,
+      "route": "#/complaints",
+      "title": "Perkembangan laporan",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00",
+      "user_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee"
+    },
+    {
+      "body": "DEVELOPMENT TEST Kos A · 2027-01-01",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "dedupe_key": "invoice:b4630aed-def5-4399-8efa-212470a8ecdc",
+      "id": "cb74974d-fcf0-4808-9985-b572fa422025",
+      "invoice_id": "b4630aed-def5-4399-8efa-212470a8ecdc",
+      "read_at": null,
+      "route": "#/tenant/bills",
+      "title": "Tagihan sewa baru",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    },
+    {
+      "body": "DEVELOPMENT PHASE6B e38100f3 Lampu kamar rusak · waiting",
+      "created_at": "2026-12-02T11:28:39.095438+00:00",
+      "dedupe_key": "complaint:f6af3631-bb10-4761-813d-59aba478ae82:41372e9f-a407-42bd-906c-23547637ba22",
+      "id": "8ce38c15-6412-44a3-8998-19c0d21a8365",
+      "invoice_id": null,
+      "read_at": null,
+      "route": "#/complaints",
+      "title": "Perkembangan laporan",
+      "updated_at": "2026-12-02T11:28:39.095438+00:00",
+      "user_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee"
+    },
+    {
+      "body": "DEVELOPMENT PHASE6B e38100f3 Lampu kamar rusak · awaiting_confirmation",
+      "created_at": "2026-12-02T11:28:39.261725+00:00",
+      "dedupe_key": "complaint:f6af3631-bb10-4761-813d-59aba478ae82:73c72998-b7b2-4735-9689-c83ea949238e",
+      "id": "f29b9692-5fbd-4643-9c69-93d5134e4693",
+      "invoice_id": null,
+      "read_at": null,
+      "route": "#/complaints",
+      "title": "Perkembangan laporan",
+      "updated_at": "2026-12-02T11:28:39.261725+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    },
+    {
+      "body": "DEVELOPMENT TEST Kos B · 2026-12-01",
+      "created_at": "2026-12-02T11:28:42.563045+00:00",
+      "dedupe_key": "invoice:834d5cbc-2e3f-43da-8cb9-13ee659f5d46",
+      "id": "1adf7586-e99a-4729-bb7b-c00df5907d94",
+      "invoice_id": "834d5cbc-2e3f-43da-8cb9-13ee659f5d46",
+      "read_at": null,
+      "route": "#/tenant/bills",
+      "title": "Tagihan sewa baru",
+      "updated_at": "2026-12-02T11:28:42.563045+00:00",
+      "user_id": "939dad29-4833-4c45-b25b-4530e0e29cae"
+    },
+    {
+      "body": "DEVELOPMENT TEST Kos A · jatuh tempo 2026-11-19",
+      "created_at": "2026-12-02T11:28:48.696545+00:00",
+      "dedupe_key": "reminder:060b787e-49b2-41d9-943a-fb82e874755d:overdue",
+      "id": "15d46dff-3fb5-41bc-99ab-ba79c1eb70f8",
+      "invoice_id": "060b787e-49b2-41d9-943a-fb82e874755d",
+      "read_at": null,
+      "route": "#/tenant/bills",
+      "title": "Pengingat pembayaran sewa",
+      "updated_at": "2026-12-02T11:28:48.696545+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    },
+    {
+      "body": "DEVELOPMENT TEST Kos A · jatuh tempo 2026-12-05",
+      "created_at": "2026-12-02T11:28:48.696545+00:00",
+      "dedupe_key": "reminder:b4630aed-def5-4399-8efa-212470a8ecdc:h3",
+      "id": "67b45c57-071e-42e1-a48e-cd5adfa282c2",
+      "invoice_id": "b4630aed-def5-4399-8efa-212470a8ecdc",
+      "read_at": null,
+      "route": "#/tenant/bills",
+      "title": "Pengingat pembayaran sewa",
+      "updated_at": "2026-12-02T11:28:48.696545+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    },
+    {
+      "body": "Estimasi laporan terlewati. Tinjau perkembangan penanganan.",
+      "created_at": "2026-12-02T11:28:48.696545+00:00",
+      "dedupe_key": "workflow:74b4ab6d-9ccb-43cc-8576-574f0748efb6:eta:2026-12-01:1795951717.264323",
+      "id": "722abf3e-f0f5-4662-83df-8c9ab2c6c8e7",
+      "invoice_id": null,
+      "read_at": null,
+      "route": "#/complaints",
+      "title": "Tindak lanjut laporan fasilitas",
+      "updated_at": "2026-12-02T11:28:48.696545+00:00",
+      "user_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee"
+    },
+    {
+      "body": "Laporan menunggu tindak lanjut pengelola.",
+      "created_at": "2026-12-02T11:28:48.696545+00:00",
+      "dedupe_key": "workflow:d6c5332d-a895-46e3-a46e-9d5d1d459857:waiting:1795951717.264323",
+      "id": "9ccdf3ea-3b91-4f1c-918c-4c509788d5cf",
+      "invoice_id": null,
+      "read_at": null,
+      "route": "#/complaints",
+      "title": "Tindak lanjut laporan fasilitas",
+      "updated_at": "2026-12-02T11:28:48.696545+00:00",
+      "user_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee"
+    },
+    {
+      "body": "DEVELOPMENT TEST Kos A · jatuh tempo 2026-12-02",
+      "created_at": "2026-12-02T11:28:48.696545+00:00",
+      "dedupe_key": "reminder:428565d0-f7c3-41e9-818d-2f7401dba989:due_today",
+      "id": "dd067791-39c6-434b-88a5-e77ff11f6c44",
+      "invoice_id": "428565d0-f7c3-41e9-818d-2f7401dba989",
+      "read_at": null,
+      "route": "#/tenant/bills",
+      "title": "Pengingat pembayaran sewa",
+      "updated_at": "2026-12-02T11:28:48.696545+00:00",
+      "user_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+    }
+  ],
+  "preserved": {
+    "auth_identity": "5db10119b0f8499fb8a71b43b3dbc99d",
+    "boost_campaigns": "4556f868146b4ca2932d5510ba162745",
+    "old_invoices": "71bb1eca3f23d9f9e3c340e0d7ade180",
+    "old_notifications": "9e72856bd6db3218bba6ccd7e50c7c17",
+    "payment_attempts": "d417e959ea6aa04877d91546eadeb3e3",
+    "profiles": "1f6cb11e4e92c37b3cedface7467f7c4",
+    "properties": "f5f96b792d59477eb5eb6b3513b8e7e5",
+    "rental_agreements": "d06dbed24467635df077aa611058e25d",
+    "rooms": "2c6057cfa1ce5c428dca05181e6821aa",
+    "transactions": "2336cdc90768106b332c27fe2faa8eff",
+    "user_roles": "dc8b94e2f49f5410df4b370b640951d3"
+  },
+  "runs": [
+    {
+      "business_date": "2026-12-02",
+      "created": 1,
+      "created_at": "2026-12-02T11:28:42.563045+00:00",
+      "deferred": 0,
+      "error_summary": [],
+      "errors": 0,
+      "finished_at": "2026-12-02T11:28:42.58977+00:00",
+      "id": "54a4c474-5d1b-4a97-a14b-07b387ff5453",
+      "job_name": "recurring",
+      "processed": 1,
+      "request_key": "62459603-ef98-4072-a2c9-c4931f600558",
+      "skipped": 0,
+      "source": "manual",
+      "started_at": "2026-12-02T11:28:42.582294+00:00",
+      "status": "succeeded",
+      "updated_at": "2026-12-02T11:28:42.589829+00:00"
+    },
+    {
+      "business_date": "2026-12-02",
+      "created": 0,
+      "created_at": "2026-12-02T11:28:46.788571+00:00",
+      "deferred": 0,
+      "error_summary": [],
+      "errors": 0,
+      "finished_at": "2026-12-02T11:28:46.803471+00:00",
+      "id": "9709172d-e26a-4b13-b910-1b38cf5748f9",
+      "job_name": "recurring",
+      "processed": 0,
+      "request_key": "ef1c41c9-951f-4fe4-be84-08882391bda3",
+      "skipped": 0,
+      "source": "manual",
+      "started_at": "2026-12-02T11:28:46.80218+00:00",
+      "status": "succeeded",
+      "updated_at": "2026-12-02T11:28:46.803538+00:00"
+    },
+    {
+      "business_date": "2026-12-02",
+      "created": 5,
+      "created_at": "2026-12-02T11:28:48.696545+00:00",
+      "deferred": 0,
+      "error_summary": [],
+      "errors": 0,
+      "finished_at": "2026-12-02T11:28:48.731561+00:00",
+      "id": "a88b6b3d-6944-48ed-924c-1e46f3c316bc",
+      "job_name": "reminders",
+      "processed": 5,
+      "request_key": "18d3a8f0-404f-4d9e-8c1e-2fbc9aedd59c",
+      "skipped": 0,
+      "source": "manual",
+      "started_at": "2026-12-02T11:28:48.710909+00:00",
+      "status": "succeeded",
+      "updated_at": "2026-12-02T11:28:48.731636+00:00"
+    },
+    {
+      "business_date": "2026-12-02",
+      "created": 0,
+      "created_at": "2026-12-02T11:28:53.519593+00:00",
+      "deferred": 0,
+      "error_summary": [],
+      "errors": 0,
+      "finished_at": "2026-12-02T11:28:53.538187+00:00",
+      "id": "eccd0626-b023-4fcc-b9c5-d573b9e1df5d",
+      "job_name": "reminders",
+      "processed": 0,
+      "request_key": "d4c76eac-3250-4bb1-9909-0fa2fe735814",
+      "skipped": 0,
+      "source": "manual",
+      "started_at": "2026-12-02T11:28:53.532751+00:00",
+      "status": "succeeded",
+      "updated_at": "2026-12-02T11:28:53.538257+00:00"
+    }
+  ],
+  "schedules": [
+    {
+      "active": true,
+      "agreement_id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+      "amount": 1700000,
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "id": "8f1b7cb6-5b4d-48aa-8cdb-ddbf7c9c4fe1",
+      "last_generated_month": "2026-12-01",
+      "payment_day": 28,
+      "start_month": "2026-12-01",
+      "updated_at": "2026-12-02T11:28:42.589279+00:00"
+    }
+  ],
+  "settings": [
+    {
+      "business_timezone": "Asia/Jakarta",
+      "complaint_followups": false,
+      "created_at": "2026-12-02T09:18:56.504053+00:00",
+      "enabled": false,
+      "job_name": "recurring",
+      "retention_days": 30,
+      "schedule_utc": "0 1 1 * *",
+      "updated_at": "2026-12-02T11:28:46.804708+00:00"
+    },
+    {
+      "business_timezone": "Asia/Jakarta",
+      "complaint_followups": true,
+      "created_at": "2026-12-02T09:18:56.504053+00:00",
+      "enabled": false,
+      "job_name": "reminders",
+      "retention_days": 30,
+      "schedule_utc": "15 1 * * *",
+      "updated_at": "2026-12-02T11:28:53.539314+00:00"
+    }
+  ],
+  "suggestions": [
+    {
+      "complaint_id": "74b4ab6d-9ccb-43cc-8576-574f0748efb6",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "result": {
+        "action": "Sampaikan lokasi gangguan kepada pengelola dan hindari lantai licin.",
+        "category": "Air",
+        "emergency": false,
+        "priority": "medium",
+        "reasons": [
+          "Kata kunci terkait Air ditemukan.",
+          "Prioritas sedang menunggu penilaian pengelola."
+        ],
+        "rule_version": "indonesian-rules-v3",
+        "suggested_hours": 48,
+        "summary": "Kran bocorr dan air terus menetes di kamar testing."
+      },
+      "rule_version": "indonesian-rules-v3",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00"
+    },
+    {
+      "complaint_id": "d6c5332d-a895-46e3-a46e-9d5d1d459857",
+      "created_at": "2026-12-02T11:28:37.264323+00:00",
+      "result": {
+        "action": "Catat gejala AC dan jadwalkan pemeriksaan oleh pengelola atau teknisi.",
+        "category": "AC",
+        "emergency": false,
+        "priority": "medium",
+        "reasons": [
+          "Kata kunci terkait AC ditemukan.",
+          "Prioritas sedang menunggu penilaian pengelola."
+        ],
+        "rule_version": "indonesian-rules-v3",
+        "suggested_hours": 48,
+        "summary": "AC tidak dingin di kamar testing sejak kemarin."
+      },
+      "rule_version": "indonesian-rules-v3",
+      "updated_at": "2026-12-02T11:28:37.264323+00:00"
+    },
+    {
+      "complaint_id": "f6af3631-bb10-4761-813d-59aba478ae82",
+      "created_at": "2026-12-02T11:28:39.095438+00:00",
+      "result": {
+        "action": "Segera menjauh dari sumber bahaya dan cari bantuan petugas keamanan, pengelola atau layanan darurat setempat. Aplikasi ini bukan saluran penanganan darurat.",
+        "category": "Listrik",
+        "emergency": true,
+        "priority": "urgent",
+        "reasons": [
+          "Indikasi bahaya: percikan api",
+          "Prioritas mendesak perlu penilaian dan bantuan segera."
+        ],
+        "rule_version": "indonesian-rules-v3",
+        "suggested_hours": 0,
+        "summary": "Fixture testing: lampu rusak dengan percikan api, bukan laporan keadaan darurat nyata."
+      },
+      "rule_version": "indonesian-rules-v3",
+      "updated_at": "2026-12-02T11:28:39.095438+00:00"
+    }
+  ]
+}

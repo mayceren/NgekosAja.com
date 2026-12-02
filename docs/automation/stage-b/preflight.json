@@ -1,0 +1,1454 @@
+{
+  "checked_at": "2026-12-02T10:16:33.287Z",
+  "scope": "actual-cloud-read-only-stage-b1",
+  "remote_mutations": false,
+  "login_attempts": 0,
+  "emails_requested": 0,
+  "project": {
+    "name": "ngekosaja-development",
+    "ref": "wfmhsbdfdcugxblqsaob"
+  },
+  "checks": {
+    "applied_functions_unchanged": true,
+    "schema": true,
+    "safe_functions": true,
+    "kill_switch": true,
+    "jobs_inactive": true,
+    "effective_cron_browser_denial": true,
+    "no_pending": true,
+    "six_existing_fixture_accounts": true
+  },
+  "postflight": {
+    "automation_runs": 0,
+    "browser_new_table_writes": false,
+    "complaint_suggestions": 0,
+    "cron_anon_schema_usage": false,
+    "cron_browser_function_execute": 5,
+    "cron_browser_schema_usage": false,
+    "cron_effective_browser_function_access": 0,
+    "cron_installed": true,
+    "foreign_keys": 64,
+    "history": [
+      "20261118000100",
+      "20261118000200",
+      "20261118000300",
+      "20261118000400",
+      "20261118000500",
+      "20261118000600",
+      "20261118000700",
+      "20261118000800",
+      "20261118000900",
+      "20261118001000",
+      "20261118001100",
+      "20261119000100",
+      "20261119000200",
+      "20261119000300",
+      "20261120000100",
+      "20261202000100"
+    ],
+    "invalid_constraints": 0,
+    "invalid_indexes": 0,
+    "monitor_anon": false,
+    "monitoring_publication": 2,
+    "policies": 52,
+    "public_execute_grants": 0,
+    "public_tables": 38,
+    "rls_disabled": 0,
+    "scheduler_timezone": "GMT",
+    "server_writer_anon": false,
+    "server_writer_authenticated": false,
+    "server_writer_count": 1,
+    "server_writer_owner": "postgres",
+    "settings": [
+      {
+        "business_timezone": "Asia/Jakarta",
+        "enabled": false,
+        "job_name": "recurring",
+        "schedule_utc": "0 1 1 * *"
+      },
+      {
+        "business_timezone": "Asia/Jakarta",
+        "enabled": false,
+        "job_name": "reminders",
+        "schedule_utc": "15 1 * * *"
+      }
+    ],
+    "suggestion_trigger": 1,
+    "unsafe_definer_paths": 0
+  },
+  "cron": {
+    "jobs": [
+      {
+        "active": false,
+        "database": "postgres",
+        "id": 1,
+        "name": "ngekosaja-generate-recurring-invoices",
+        "schedule": "0 1 1 * *",
+        "username": "postgres"
+      },
+      {
+        "active": false,
+        "database": "postgres",
+        "id": 2,
+        "name": "ngekosaja-generate-payment-reminders",
+        "schedule": "15 1 * * *",
+        "username": "postgres"
+      }
+    ],
+    "log_count": 0,
+    "other_job_count": 0
+  },
+  "inventory": {
+    "accounts": [
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "c334a3b9-0dd8-4599-b6bd-c0dd5fc5880b",
+        "key": "admin",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "admin",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+        "key": "owner-a",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "owner",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "e7092f72-c814-4c1c-ba4d-65f7cd5ea8b6",
+        "key": "owner-b",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "owner",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "9b37b9d6-1df5-4e1d-9ca5-a3c2e0bf0612",
+        "key": "prospect",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "2030f457-0150-4da5-bf26-8aa66d51ae0f",
+        "key": "tenant-a",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "prospect",
+          "tenant"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "939dad29-4833-4c45-b25b-4530e0e29cae",
+        "key": "tenant-b",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "prospect",
+          "tenant"
+        ],
+        "run_valid": true
+      }
+    ],
+    "agreements": [
+      {
+        "end_date": "2027-11-19",
+        "id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "invoice_periods": [
+          "2026-11-01",
+          "2026-12-01"
+        ],
+        "owner_key": "owner-a",
+        "payment_day": 5,
+        "property_id": "b40c09a6-d832-40fe-af7b-aae0952a3302",
+        "property_name": "DEVELOPMENT TEST Kos A",
+        "publication_status": "draft",
+        "recurring_schedule": null,
+        "rent": 1500000,
+        "room_id": "224ba9c4-f757-4d1d-aa94-2519cbf9e7be",
+        "room_number": "A-01",
+        "start_date": "2026-11-19",
+        "status": "active",
+        "tenant_key": "tenant-a"
+      },
+      {
+        "end_date": "2027-11-19",
+        "id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+        "invoice_periods": [
+          "2026-11-01"
+        ],
+        "owner_key": "owner-b",
+        "payment_day": 5,
+        "property_id": "7e50aeea-7d65-413d-a98d-18fb01340ecb",
+        "property_name": "DEVELOPMENT TEST Kos B",
+        "publication_status": "draft",
+        "recurring_schedule": null,
+        "rent": 1700000,
+        "room_id": "bf2c4319-4e6c-440b-ad87-1c316e0c8555",
+        "room_number": "B-01",
+        "start_date": "2026-11-19",
+        "status": "active",
+        "tenant_key": "tenant-b"
+      }
+    ],
+    "business_date": "2026-12-02",
+    "counts": {
+      "agreements": 2,
+      "auth_users": 7,
+      "complaints": 0,
+      "invoices": 3,
+      "notifications": 8,
+      "payment_attempts": 3,
+      "profiles": 7,
+      "schedules": 0,
+      "storage_objects": 1,
+      "transactions": 3
+    },
+    "invoices": [
+      {
+        "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "amount": 1500000,
+        "due_date": "2026-11-19",
+        "fixture_owned": true,
+        "id": "060b787e-49b2-41d9-943a-fb82e874755d",
+        "non_development_ref": null,
+        "owner_key": "owner-a",
+        "period_start": "2026-11-01",
+        "reminder_candidate": true,
+        "status": "pending",
+        "tenant_key": "tenant-a"
+      },
+      {
+        "agreement_id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+        "amount": 1700000,
+        "due_date": "2026-11-28",
+        "fixture_owned": true,
+        "id": "24aca803-688b-42b9-9797-b8b79c17f65a",
+        "non_development_ref": null,
+        "owner_key": "owner-b",
+        "period_start": "2026-11-01",
+        "reminder_candidate": false,
+        "status": "paid",
+        "tenant_key": "tenant-b"
+      },
+      {
+        "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "amount": 1500000,
+        "due_date": "2026-12-28",
+        "fixture_owned": true,
+        "id": "3c2179ab-7a9c-4d2a-8316-890df6624eeb",
+        "non_development_ref": null,
+        "owner_key": "owner-a",
+        "period_start": "2026-12-01",
+        "reminder_candidate": false,
+        "status": "paid",
+        "tenant_key": "tenant-a"
+      }
+    ],
+    "outside_fixture_reminder_candidates": 0,
+    "prior_phase5_properties": [
+      {
+        "id": "c5a40f26-3b9e-4196-ae81-8328fe7fd746",
+        "image_count": 1,
+        "name": "DEVELOPMENT E2E PHASE5 67d79b2a",
+        "owner_key": "owner-a",
+        "status": "archived"
+      }
+    ],
+    "publication": [
+      "automation_runs",
+      "automation_settings",
+      "boost_campaigns",
+      "complaint_histories",
+      "complaints",
+      "conversation_members",
+      "invoices",
+      "messages",
+      "notifications",
+      "payment_attempts",
+      "properties",
+      "rental_agreements",
+      "rental_offers",
+      "rooms",
+      "transactions"
+    ],
+    "storage_buckets": [
+      {
+        "id": "avatars",
+        "limit": 512000,
+        "public": false
+      },
+      {
+        "id": "chat-attachments",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "complaint-attachments",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "property-images",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "room-images",
+        "limit": 1048576,
+        "public": false
+      }
+    ],
+    "storage_policies": [
+      {
+        "command": "DELETE",
+        "name": "ngekosaja_media_delete"
+      },
+      {
+        "command": "INSERT",
+        "name": "ngekosaja_media_insert"
+      },
+      {
+        "command": "SELECT",
+        "name": "ngekosaja_media_read"
+      }
+    ]
+  },
+  "function_fingerprints": [
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "ticket_title text, ticket_description text",
+      "body_md5": "431933c2c140c23ba4691ae6fffc1f7e",
+      "name": "analyze_complaint_text",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "e0dc40daa4261c5acf82bf43c8d567ea",
+      "name": "apply_rent_payment",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "928853a134cd2a4700562ece1c8c0333",
+      "name": "audit_change",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "aid uuid",
+      "body_md5": "bfcb0a19aaf9e9f6887ff84e6a404b93",
+      "name": "can_read_agreement",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "cid uuid",
+      "body_md5": "53853e7f9af941ee7e3cb9edca86a45c",
+      "name": "can_read_complaint",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "rid uuid",
+      "body_md5": "54efebc17f2aafbb25d64cb16e6d118c",
+      "name": "can_read_room",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "target_tenant uuid, target_room uuid, starts date, ends date, monthly_rent bigint, due_day smallint",
+      "body_md5": "5ce03b202a5ea8bceed951e6a5d5badd",
+      "name": "check_in_consented",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "ticket complaints, d date",
+      "body_md5": "46ffb72d58a813de0d1a17bd8e75da78",
+      "name": "complaint_followup_needed",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "d82f5f3e400a92142ebf0e22cff65fcf",
+      "name": "complaint_rule_catalog",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "afe185ad45414a44d7f6def71a76bb7a",
+      "name": "complaint_timeline",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "b text, p text, k text, s uuid",
+      "body_md5": "a7c994cda357c5fc301a2f06a3c2b157",
+      "name": "finalize_media",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "83b9da86645a8fc31e1fec47eebb79ae",
+      "name": "guard_agreement",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "09655308a59ad570877e1f72462b1df6",
+      "name": "guard_campaign",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "1bca5323ed0fa98a2a25f4b112adbfd1",
+      "name": "guard_complaint",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "3d08a79d3ac267d0962837da942e06b9",
+      "name": "guard_invoice",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "67ca7042ca7b0922fa750cb00df50452",
+      "name": "guard_member",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "cff8e188f85fa7bdb4fae9afda8c8b04",
+      "name": "guard_property",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "a39e5a2e7db2b9b1d2397a9affa98237",
+      "name": "guard_recurring",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "2d492e31ee1eef07dbf731e60403f68e",
+      "name": "guard_room",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "9c7204cae0e9c1fad47a6279c9e3c06a",
+      "name": "guard_simulated_attempt",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "87659aa9eabee4e7b38368da95be86a6",
+      "name": "guard_transaction",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "a304f6c42ced0e4a1a6be80b045abcfc",
+      "name": "handle_auth_user",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "wanted text",
+      "body_md5": "1cbb61cd47ce2adcd55b8e59ab8e5a7d",
+      "name": "has_role",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "6fa340228dd295eabbb84d442c687ddd",
+      "name": "immutable_record",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "8620d56dc81aab0326ccfae1c985f8f2",
+      "name": "is_admin",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "cid uuid",
+      "body_md5": "23de6b2b910587252057290a2dfde602",
+      "name": "is_member",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "b text, p text",
+      "body_md5": "6bcb897d7b6996c2fe0cf2a39b414536",
+      "name": "media_deletable",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "b text, p text",
+      "body_md5": "77bea74ccdea3b7a6bfd08070135683c",
+      "name": "media_in_use",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "b text, p text",
+      "body_md5": "5dd754e2764cc6e924d85780af339a0f",
+      "name": "media_insertable",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "b text, p text",
+      "body_md5": "69eb433d433f0be7af5805de9ec2aac0",
+      "name": "media_readable",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "k text, s uuid",
+      "body_md5": "a94b7636c405045eed4f712a119da30b",
+      "name": "media_scope_allowed",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "recipient uuid, dedup text, subject text, content text, target_route text, target_invoice uuid",
+      "body_md5": "f780d5d997dab0ca86ab64974fbac840",
+      "name": "notify",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "069b3f5f5227c318e1a089629d508eff",
+      "name": "notify_complaint",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "602e6af8a4f581e93ef89c350a33a61a",
+      "name": "notify_invoice",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "b29b4c6d7d41ffdbb1db7da14f040ee6",
+      "name": "notify_message",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "pid uuid",
+      "body_md5": "0fcaacb7c0d9727d61ab28c3ad7b5673",
+      "name": "owns_property",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "rid uuid",
+      "body_md5": "b319102e41ab35e09b7fa9870694bd81",
+      "name": "owns_room",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "inv invoices, d date",
+      "body_md5": "7e03e08308e8b52279a9a77700d89dfd",
+      "name": "payment_reminder_needed",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "pid uuid",
+      "body_md5": "5d804fa0cceb4b2e4e5ab0f302a47df3",
+      "name": "property_party",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "tid uuid",
+      "body_md5": "8677f8fa178272ca3b5a480d3dbcd76d",
+      "name": "related_tenant",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "8a41a22cd1af6c7197ba841ad652d216",
+      "name": "require_automation_operator",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "95f1780a647b6f231c0068a0559457da",
+      "name": "require_server",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "job text, dry_run boolean, on_date date, batch_size integer, run_key uuid, run_source text",
+      "body_md5": "c5b8eac0c4fbba1a2710b3f1cd3d8a9c",
+      "name": "run_automation",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "payload jsonb",
+      "body_md5": "1a1af09da2ba5e387d64efaa95a36e1e",
+      "name": "save_property_local",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "payload jsonb",
+      "body_md5": "291abe1109a2772befbff2f6b74ed300",
+      "name": "save_room_local",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "target regclass",
+      "body_md5": "aeaf338e5b4ae07f9525d7c099e04315",
+      "name": "secure_table",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "48f6bb3da5a47577e2d64d3b29467a30",
+      "name": "stop_recurring",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "9aa4cad143aea497319d9ef2b7139735",
+      "name": "suggest_new_complaint",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "04b8e59eb3de1f5179910d6662fed4a9",
+      "name": "today",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "eea2f6a53a45baa245ba8e087b10ae21",
+      "name": "touch_updated_at",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "a549817e56064bef6a625a14e8901971",
+      "name": "validate_message_content",
+      "owner": "postgres",
+      "schema": "private"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "f9f84644a757503c4f8cbe7ed6e6aafe",
+      "name": "automation_capabilities",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "616a10393e3ad55c4ff7d88da63547e7",
+      "name": "automation_overview",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "media_kind text, target_scope uuid, file_mime text, file_size integer",
+      "body_md5": "8719a8e9dc2d32819dee803b858b2980",
+      "name": "begin_media_upload",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_complaint uuid, suggested_category text",
+      "body_md5": "cb3320b40a0abb815002a1146235d925",
+      "name": "complaint_similar",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_conversation uuid",
+      "body_md5": "6a64841110932391551152866063855c",
+      "name": "conversation_avatars",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "f6c5fb53efcd286148b89e3a8783a6f5",
+      "name": "conversation_directory",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "239386f250b18990d6cba36e1f8c0d35",
+      "name": "generate_payment_reminders",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_conversation uuid",
+      "body_md5": "6621cc09dcd1fdcedb1aa1b51de62332",
+      "name": "mark_conversation_read",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "upload_ids uuid[]",
+      "body_md5": "b6f430419391422630d567d4685a94c2",
+      "name": "media_upload_status",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_property uuid",
+      "body_md5": "8f342c06f54ffe6fd7a7dc274a997c5c",
+      "name": "open_conversation",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "platform_scope boolean, target_property uuid",
+      "body_md5": "550b9fe72100878ee921e4615057ecaa",
+      "name": "operational_summary",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_tenant uuid, target_room uuid, starts date, ends date, monthly_rent bigint, due_day smallint",
+      "body_md5": "40e59f12c16bab106e576cdec5def76a",
+      "name": "owner_check_in",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreement uuid, close_date date, reason text",
+      "body_md5": "038ea22e39baf5a003a14a846c49b98a",
+      "name": "owner_close_agreement",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreement uuid, billing_month date, due_on date, rent_amount bigint, invoice_notes text",
+      "body_md5": "128fd964a462e25a8ea1c3b77cdbb3e9",
+      "name": "owner_create_invoice",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreements uuid[], billing_month date, due_on date, fixed_rent bigint, invoice_notes text",
+      "body_md5": "8ed51420ef3d79db41de74ea77874112",
+      "name": "owner_create_invoices_bulk",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_property uuid",
+      "body_md5": "ba491b1ec9a414baf60d692e602e0940",
+      "name": "owner_delete_property",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_property uuid, from_date date, to_date date",
+      "body_md5": "1438f80b56b8ddc2478109d1e055be28",
+      "name": "owner_financial_report",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "billing_month date",
+      "body_md5": "fe0037d454a3e66bd1d2607396948a08",
+      "name": "owner_generate_recurring",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_property uuid, from_date date, to_date date",
+      "body_md5": "5017418d9de294638d81a4f77521c06a",
+      "name": "owner_monthly_revenue",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "payload jsonb",
+      "body_md5": "b03f74b697f29feceea40e5a57998d86",
+      "name": "owner_propose_rental",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "payload jsonb",
+      "body_md5": "7bab273fd6e127974d2eaa8d2d6eb51c",
+      "name": "owner_save_property",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "payload jsonb",
+      "body_md5": "d7464c40421726496c65fc345abe6576",
+      "name": "owner_save_room",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_invoice uuid",
+      "body_md5": "4c2e3ded83ea0c6ed876102b2a13cfa3",
+      "name": "owner_send_reminder",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreement uuid, rent_amount bigint, due_day smallint, starts date, enabled boolean",
+      "body_md5": "b3068105082293a3e12c201cd9d13a90",
+      "name": "owner_set_recurring",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreement uuid, target_room uuid, moving_on date, ends date, monthly_rent bigint, due_day smallint",
+      "body_md5": "f3b3467bfbac9322e080da5eb3b95aad",
+      "name": "owner_transfer_agreement",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_invoice uuid, rent_amount bigint, due_on date, invoice_notes text, cancel boolean",
+      "body_md5": "fd465aa71ffc13bd0b5b0d28ae4f8650",
+      "name": "owner_update_invoice",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_property uuid, from_date date, to_date date",
+      "body_md5": "62a5ed82310bd33d09fc7d7878aaf698",
+      "name": "payment_accounting",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "82ded54b0efb7b5d435dd038f3da4e81",
+      "name": "payment_capabilities",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "b727d58500651128e7bd087858fc56f9",
+      "name": "phase4_capabilities",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "5f1343de3b603e0145e136c6a92fec46",
+      "name": "platform_financial_report",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "",
+      "body_md5": "8b216e048f9a98fb6241c4ec7f75647e",
+      "name": "public_listings",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_property uuid, event_kind text, event_session uuid",
+      "body_md5": "870904b025e3f87cc185c218a7322715",
+      "name": "record_listing_event",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_conversation uuid, message_body text",
+      "body_md5": "9b242d1ab23651a8f69d3cb20696d177",
+      "name": "send_message",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_conversation uuid, message_body text, request_key uuid, upload_ids uuid[]",
+      "body_md5": "9d4cdc961ee1e71bff442852bbbe0e5a",
+      "name": "send_message_media",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "target_user uuid, target_role text",
+      "body_md5": "f3241e72efe3ec6071cc22d3d1577c56",
+      "name": "server_grant_role",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "target_property uuid, payment_key text, succeeded boolean, payment_method text, simulated boolean",
+      "body_md5": "27d93ac43be3fd3fdad054c87ceea7a0",
+      "name": "server_record_boost",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "target_invoice uuid, payment_key text, succeeded boolean, payment_method text, simulated boolean, paid_at timestamp with time zone",
+      "body_md5": "479ce9cee718a1ef80edfce2f82e2c2b",
+      "name": "server_record_rent_payment",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "actor uuid, payment_kind text, resource_id uuid, simulated_method text, request_key uuid",
+      "body_md5": "aa8ba020d5de66d04c3548874bfa16fb",
+      "name": "server_simulate_payment",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "image_ref text",
+      "body_md5": "c035b6434750b524990db956fa9e50df",
+      "name": "set_my_avatar",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreement uuid, ticket_title text, ticket_description text, ticket_category text, ticket_urgency text",
+      "body_md5": "d407d852dae8b4968990812511787f4d",
+      "name": "tenant_create_complaint",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_agreement uuid, ticket_title text, ticket_description text, ticket_category text, ticket_urgency text, upload_ids uuid[]",
+      "body_md5": "27cb11740e909555e3b1baff303942c9",
+      "name": "tenant_create_complaint_media",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_offer uuid, accept boolean",
+      "body_md5": "261d073588d04a5f466c7159f8ae616b",
+      "name": "tenant_respond_rental",
+      "owner": "postgres",
+      "schema": "public"
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "target_complaint uuid, next_status text, treatment_note text, final_category text, final_priority text, eta date",
+      "body_md5": "50638df4365fe89725fa3dc0149dbbb2",
+      "name": "transition_complaint",
+      "owner": "postgres",
+      "schema": "public"
+    }
+  ],
+  "functions": [
+    {
+      "name": "simulate-boost-payment",
+      "status": "ACTIVE",
+      "version": 3,
+      "verify_jwt": true
+    },
+    {
+      "name": "simulate-rent-payment",
+      "status": "ACTIVE",
+      "version": 3,
+      "verify_jwt": true
+    }
+  ],
+  "dry_run": {
+    "upToDate": true,
+    "dryRun": true,
+    "migrations": [],
+    "seeds": [],
+    "roles": [],
+    "message": "Remote database is up to date.",
+    "target": {
+      "kind": "linked",
+      "project_ref": "wfmhsbdfdcugxblqsaob",
+      "project_name": "ngekosaja-development",
+      "environment": "production"
+    }
+  },
+  "local_migrations": [
+    {
+      "file": "20261118000100_foundation_identity.sql",
+      "sha256": "15c9d9bede183a46a2bc4e4e4a2cc7692a0814afe17673bb5835c11a51cc1367"
+    },
+    {
+      "file": "20261118000200_properties_rooms.sql",
+      "sha256": "974b1f81adae491fb2467839b0883a5b27189dc6e2f131091e3c2e7ac24ad13d"
+    },
+    {
+      "file": "20261118000300_tenants_agreements.sql",
+      "sha256": "7e50a9045ea0a0e5eaefb01a39abe3d0967e27857aa0debdf33363bc09187b3b"
+    },
+    {
+      "file": "20261118000400_finance_promotions.sql",
+      "sha256": "7ef60886be01e0ad6278bd88cc9859cb965a054f3bab88729b53243f91ba69a1"
+    },
+    {
+      "file": "20261118000500_complaints.sql",
+      "sha256": "69582a90035a2ca00c53fd1e72504f2cba913305b6fc83d9c9e4d004991328e1"
+    },
+    {
+      "file": "20261118000600_messaging_personal_data.sql",
+      "sha256": "2319aa3cca6718c9fe0a8e1015f0e77c9413325e80b5b29371612db1ebc59d23"
+    },
+    {
+      "file": "20261118000700_atomic_business_operations.sql",
+      "sha256": "0a496879f2d18eb347993fda0b98935027831cad9e54a29c1d4cb3c07d25c7c8"
+    },
+    {
+      "file": "20261118000800_complaint_chat_notifications.sql",
+      "sha256": "da2b90721527b43b774ad69c16c21d7e8698e5006902180e55ffb64f94dde1dc"
+    },
+    {
+      "file": "20261118000900_public_catalogue_reports.sql",
+      "sha256": "5a4c093efb23ff98f3767de393e44d296a9e9b9ef9fa80cee545353a5fea1cd0"
+    },
+    {
+      "file": "20261118001000_rls_and_audit.sql",
+      "sha256": "136299d7d5862d3cc84bd91df19d87505fb64a8378ba7bcf32ff3bfbdba1f1cd"
+    },
+    {
+      "file": "20261118001100_integrity_hardening.sql",
+      "sha256": "b6519d3fac122f4d2f82b2616448a56e2c037ac399a19d4779e1282f8570a724"
+    },
+    {
+      "file": "20261119000100_final_verification_fixes.sql",
+      "sha256": "638cc63d9cf37642d2424f856996af6abb26758d52f8a4d008922d0c3854cbe3"
+    },
+    {
+      "file": "20261119000200_backend_integration.sql",
+      "sha256": "ccee330228bf97b26138c4a486b01a0e24284ae076985ef7376ad8957ace9e49"
+    },
+    {
+      "file": "20261119000300_realtime_storage.sql",
+      "sha256": "876429b3e8d8e5feb9baf0ffbe329634a33792d83a0c044c4936dd2ae1738263"
+    },
+    {
+      "file": "20261120000100_internal_payment_simulator.sql",
+      "sha256": "d2cd2c4e11dded89408a46ec86471c7f43663fc6270f4ed3f515f4396044f4b5"
+    },
+    {
+      "file": "20261202000100_smart_automation.sql",
+      "sha256": "c68514ee1dc4054d8d95c0fc67cde55916ed309f1831ec5a8f95d411a154ad2c"
+    }
+  ],
+  "local_head": "6e39eb6907a3475c39ed7d1a2afe0a972a9bb781",
+  "success": true
+}

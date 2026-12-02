@@ -1,0 +1,72 @@
+{
+  "status": "outer-runner-failure",
+  "recorded_at": "2026-12-02T11:20:58.777925+00:00",
+  "diagnostic": {
+    "exception_type": "TypeError",
+    "errno": null,
+    "winerror": null,
+    "frames": [
+      {
+        "file": "automation-stage-b-cloud-e2e.py",
+        "line": 448,
+        "function": "<module>"
+      },
+      {
+        "file": "automation-stage-b-cloud-e2e.py",
+        "line": 440,
+        "function": "main"
+      },
+      {
+        "file": "automation-stage-b-cloud-e2e.py",
+        "line": 37,
+        "function": "finalize_report"
+      },
+      {
+        "file": "automation-stage-b-cloud-e2e.py",
+        "line": 93,
+        "function": "save"
+      },
+      {
+        "file": "__init__.py",
+        "line": 297,
+        "function": "dumps"
+      },
+      {
+        "file": "encoder.py",
+        "line": 215,
+        "function": "encode"
+      },
+      {
+        "file": "encoder.py",
+        "line": 475,
+        "function": "_iterencode"
+      },
+      {
+        "file": "encoder.py",
+        "line": 449,
+        "function": "_iterencode_dict"
+      },
+      {
+        "file": "encoder.py",
+        "line": 367,
+        "function": "_iterencode_list"
+      },
+      {
+        "file": "encoder.py",
+        "line": 449,
+        "function": "_iterencode_dict"
+      },
+      {
+        "file": "encoder.py",
+        "line": 482,
+        "function": "_iterencode"
+      },
+      {
+        "file": "encoder.py",
+        "line": 192,
+        "function": "default"
+      }
+    ]
+  },
+  "secrets_saved": false
+}

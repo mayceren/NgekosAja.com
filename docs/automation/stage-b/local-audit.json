@@ -1,0 +1,50 @@
+{
+  "scope": "local-static-and-unit",
+  "cloud_mutations": false,
+  "emails_requested": 0,
+  "checks": [
+    {
+      "name": "first 15 applied migrations match Git HEAD byte-for-byte",
+      "count": 15
+    },
+    {
+      "name": "Phase 6 migration matches approved Cloud deployment artifact when applied",
+      "status": "applied-artifact-unchanged",
+      "sha256": "c68514ee1dc4054d8d95c0fc67cde55916ed309f1831ec5a8f95d411a154ad2c"
+    },
+    {
+      "name": "JavaScript syntax",
+      "files": 104
+    },
+    {
+      "name": "all Node unit suites",
+      "suites": 10,
+      "passed": 95,
+      "failed": 0
+    },
+    {
+      "name": "Demo domain regression",
+      "output": "PASS seed has 16 properties, three owners, relational rooms, tenants and agreements\nPASS v1 migration preserves original identifiers, edits, messages, transactions, and original key\nPASS legacy financial metadata is not reassigned when a tenant moves\nPASS owner queries only return own data, including history and conversations\nPASS business guards reject other owner property, tenant, invoice, room, boost and complaint mutations\nPASS payment requires tenant, rejects other tenant and invalid method\nPASS failed payment keeps invoice open, success synchronizes fee, status, history and stops reminder\nPASS invoice creation rejects negative amount, impossible date, duplicate period, and inaccessible tenant\nPASS invoice can be edited/cancelled only before any payment attempts\nPASS bulk invoices commit atomically and use each lease rent\nPASS scheduled invoices are unique per month, next-period simulation does not move schedule backwards\nPASS H-3, due-day, overdue and manual reminders are scoped and de-duplicated\nPASS property CRUD, archival and image validation preserve records with history\nPASS room state changes update vacancy; occupied rooms and capacity removal are guarded\nPASS check-in prevents double occupancy, check-out frees room and retains invoice and agreement\nPASS wishlist persists per identity and compare is bounded at three\nPASS all search filters compose and explicit price sorting ignores promotion priority\nPASS complaint analysis changes with input, groups locally and detects emergencies safely\nPASS complaint photos and minimum details are validated\nPASS ticket end-to-end requires tenant confirmation, supports reopening and historical timeline\nPASS chat ownership, messages, local unread counts and attachments are isolated\nPASS boost failure and success, duration, history and recommendation priority\nPASS real interaction analytics de-duplicate exposures per property, user, session and day\nPASS owner income excludes platform fees and failed attempts; reports obey property/date scope\nPASS CSV scope, escaping and spreadsheet formula protection\nPASS demo registration, user-specific profile, notification and compact settings persist\nPASS failed LocalStorage writes leave every part of application state unchanged\nPASS reload persists changes, reset restores v2 without deleting v1 backup\nPASS registered prospect can be checked in with the same identity, favorites and conversation\nPASS report chart obeys date and property filters without adding admin fees\n\n30 domain regression scenarios passed."
+    },
+    {
+      "name": "private files are ignored",
+      "paths": 5
+    },
+    {
+      "name": "no secret credential patterns in browser source or new automation docs",
+      "files": 74,
+      "limitation": "Pattern scan only; not an audit of all Git history."
+    },
+    {
+      "name": "automation documentation local links",
+      "files": 13,
+      "links": 107
+    }
+  ],
+  "failures": [],
+  "phase6_migration": {
+    "file": "20261202000100_smart_automation.sql",
+    "sha256": "c68514ee1dc4054d8d95c0fc67cde55916ed309f1831ec5a8f95d411a154ad2c"
+  },
+  "executed_at": "2026-12-02T10:41:48.355Z"
+}

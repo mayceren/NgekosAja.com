@@ -1,0 +1,35 @@
+{
+    "checked_at":  "2026-12-02T11:26:23.3138873+00:00",
+    "approval_fingerprint":  "0c015a23d6140c2adcd32cf4dbbaa851106a9470d7a8b5f357d2e8acdd4dd7d4",
+    "original_receipt_sha256":  "9fc14bb15aae92c87d09dfc5d4a56b4db8ffc7250a2e80606df02a6709cf0862",
+    "partial_fixture_rows":  0,
+    "counts_unchanged":  true,
+    "preserved_hashes_equal":  true,
+    "cron_metadata_unchanged":  true,
+    "callback_bug_reproduced_and_fixed_locally":  true,
+    "diagnosis":  "Playwright optional second handler argument received Request instead of captured account; login denied by guard; Request in blocked audit caused JSON TypeError. Fixed one-argument factory closure.",
+    "offline_request_guard_tests_passed":  13,
+    "offline_lifecycle_tests_passed":  4,
+    "local_browser_startup_checks_passed":  3,
+    "cloud_tests_proven_passed":  0,
+    "original_receipts_preserved":  true,
+    "owned_orphan_static_server_stopped":  13276,
+    "fixed_sources":  [
+                          {
+                              "sha256":  "651f579247f6c80ec79f1fb02a74aa2ff8026f47f2cfa06e5911dc86b790d52f",
+                              "file":  "scripts/automation_cloud_guard.py"
+                          },
+                          {
+                              "sha256":  "23d79c7656df5f19c4d867251f502fc428a8a17005074e18f89c18dd61be027a",
+                              "file":  "scripts/automation-stage-b-cloud-e2e.py"
+                          },
+                          {
+                              "sha256":  "f56a567cdd2be3c20b16565e541e02f2b1d76d142d36929f6c62b70769247abb",
+                              "file":  "scripts/automation-stage-b-startup-smoke.py"
+                          },
+                          {
+                              "sha256":  "4ddaac43f5eef69a68ba48008e8ad9ad23fd1604962082ee5620c789213b98a0",
+                              "file":  "scripts/run-automation-stage-b-cloud.ps1"
+                          }
+                      ]
+}

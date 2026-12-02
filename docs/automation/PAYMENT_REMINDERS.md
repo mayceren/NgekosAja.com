@@ -2,7 +2,9 @@
 
 Job `reminders` dijadwalkan harian 08.15 WIB setelah approval/aktivasi. Output hanya tabel `notifications`, bukan email, SMS, WhatsApp, push browser atau pembayaran otomatis.
 
-Tahap A sudah mendaftarkan job **nonaktif**, settings false. Preview Cloud READ ONLY pada 2 Desember menemukan 1 kandidat reminder, tanpa membuat notifikasi: existing notifications tetap 8 dan automation run rows0. Aktivasi/live run belum disetujui. [Bukti](CLOUD_STAGE_A.md).
+**B2 actual 2 Desember 2026:** controlled manual worker membuat3payment reminders (H-3/H/overdue) dan2workflow followups (waiting/ETA), tepat sekali; replay/new-key/concurrent retries tidak menduplikasi. Paid/cancelled dan fresh awaiting-confirmation tidak mendapat reminder. Recipient dan preserved old notifications lolos [postflight read-only](stage-b/live/final-review.json). Confirmation48jam masih pending; Cron nonaktif, bukan bukti delivery scheduled. [Hasil terpisah](CLOUD_STAGE_B.md).
+
+Tahap A sudah mendaftarkan job **nonaktif**, settings false. Preview Cloud READ ONLY pada 2 Desember menemukan 1 kandidat reminder, tanpa membuat notifikasi: existing notifications tetap 8 dan automation run rows0. B2 kemudian disetujui untuk controlled manual run dan fixture yang spesifik; [status aktual B2](stage-b/live/APPROVED_EXECUTION.md). Aktivasi Cron belum disetujui. [Bukti historis Tahap A](CLOUD_STAGE_A.md).
 
 | Kondisi pending invoice | Dedupe key | Kebijakan |
 | --- | --- | --- |

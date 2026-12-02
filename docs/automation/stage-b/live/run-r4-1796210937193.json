@@ -1,0 +1,16 @@
+{
+  "key": "r4",
+  "checked_at": "2026-12-02T11:28:57.193Z",
+  "result": {
+    "business_date": "2026-12-02",
+    "created": 0,
+    "deferred": 0,
+    "dry_run": false,
+    "error_summary": [],
+    "errors": 0,
+    "job": "recurring",
+    "processed": 0,
+    "skipped": 0,
+    "status": "succeeded"
+  }
+}

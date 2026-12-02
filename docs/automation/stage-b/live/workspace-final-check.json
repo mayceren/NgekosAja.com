@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-12-02T11:42:03.580Z",
+  "scope": "local-documentation-and-frozen-artifacts-only",
+  "markdown_files": 14,
+  "local_links_checked": 261,
+  "missing_links": [],
+  "manifest_fingerprint_matches": true,
+  "frozen_artifacts_match": true,
+  "migration16_sha_matches": true,
+  "cloud_calls": 0
+}

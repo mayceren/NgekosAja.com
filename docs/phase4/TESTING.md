@@ -1,5 +1,7 @@
 # Phase 4 verification
 
+Latest actual regression, 2December2026: Phase6 B2 passed complaint-attachments upload/finalization/read with A/B access isolation, invoice INSERT/notifications/complaints/admin-monitor Realtime and Admin refresh. [Receipt](../automation/stage-b/live/callback-fixed-results.json), [independent read-only postflight](../automation/stage-b/live/final-review.json). These are browser/JWT Cloud checks, distinct from local/mock reports below. Room/avatar/chat positive Storage and other event types remain pending. Historical14-group Phase5 evidence is preserved; no replayed payment/provisioning.
+
 The user reports Phase 3 manual testing worked; no scenarios/results were provided. Do not infer more detailed manual evidence.
 
 | Layer | Evidence and scope |

@@ -1,0 +1,14 @@
+{
+  "scope": "local-postgresql-auth-cron-adapters-stage-b-guard",
+  "cloud_mutations": false,
+  "real_cron_worker": false,
+  "passed": [
+    "Guarded recurring commits one invoice; same/new key retries preserve unique period.",
+    "Three payment reminders plus waiting/ETA follow-ups; retry zero, settings restored, jobs inactive.",
+    "Outside invoice committed after eligibility guard remains invisible to worker in REPEATABLE READ.",
+    "Outside candidate visible before snapshot aborts before any notification/configuration change.",
+    "Deferred confirmation cannot run before approved date/real age; no timestamp or trigger bypass."
+  ],
+  "failed": [],
+  "executed_at": "2026-12-02T10:39:20.365Z"
+}

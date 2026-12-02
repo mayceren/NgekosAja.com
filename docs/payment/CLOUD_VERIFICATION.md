@@ -1,6 +1,6 @@
 # Verifikasi Cloud Internal Payment Simulator
 
-Status aktual 20 November 2026: **14 kelompok Cloud E2E utama lulus, nol gagal; NO-GO Phase 6 karena release gate akses yang tersisa.** Cloud JWT Prospect/Admin: belum ada login valid untuk uji penolakan; upaya Prospect berhenti saat login dan password Administrator tidak tersedia. Manual akun pribadi: response Edge settlement belum diverifikasi; hasil UI saja tidak membuktikan guard server.
+**Status terbaru 2 Desember 2026:** bukti14kelompok utama20November tetap berlaku pada scope historis. Phase6 B2 membuktikan rental denial Prospect/Admin; [receipt B2](../automation/stage-b/live/callback-fixed-results.json), [postflight independen](../automation/stage-b/live/final-review.json). **Boost denial kedua role kini lulus** pada [report suplemen7checks](boost-denials/results.json): actual JWT login/profil/role/logout, Edge403 `DEVELOPMENT_ACCOUNT_REQUIRED` dan hash bisnis/finansial utuh. Target properti QA archived existing; tanpa fixture/settlement/email baru. Akun pribadi manual belum diuji. Schema sekarang16migration/38tabel RLS; histori15migration/35tabel di bawah berlaku saat20November. Tidak mengulang deploy/migration/provisioning/payment sukses; tidak menyatakan seluruh verification/production readiness selesai.
 
 ## Bukti transaksi nyata Cloud
 
@@ -19,6 +19,8 @@ Realtime UPDATE invoice diterima Owner A dan Tenant A; subscriber Owner B tidak 
 Schema: 15 applied, 35 tabel public ber-RLS, 62 FK, 49 policies public, 40 fungsi public, 13 publication members INSERT/UPDATE; bucket tetap private. Tidak ada index/constraint invalid atau unsafe definer. Browser tidak mempunyai grant writer server-only, write attempt atau read switch private. Dua fungsi ACTIVE **versi 2** dengan verify_jwt=true saat postflight. Versi ini dicatat dari metadata; verification tidak menjalankan deploy/config/migration.
 
 ## Kasus yang belum lengkap
+
+Bagian ini menyimpan histori percobaan lama. Update B2 menutup rental denial, kemudian suplemen2Desember menutup Boost denial untuk kedua role. Pernyataan lama bahwa kedua role belum login tidak menggambarkan kondisi terbaru. Original `authorization-results.json` tetap dipertahankan. **Hanya akun pribadi manual dari dua gap otorisasi ini yang masih pending.**
 
 Percobaan tambahan tercatat di [authorization-results.json](cloud-e2e/authorization-results.json): berhenti pada login Prospect dengan `FIXTURE_LOGIN_FAILED`; password Administrator tidak diisi. Status/kode error Auth server tidak tersimpan pada percobaan ini, sehingga penyebabnya tidak dipastikan sebagai password salah. Tes kedua Edge untuk dua role tersebut belum dijalankan dan tidak boleh dianggap lulus.
 

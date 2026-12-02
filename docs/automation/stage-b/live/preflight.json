@@ -1,0 +1,314 @@
+{
+  "success": true,
+  "checked_at": "2026-12-02T11:28:19.472Z",
+  "fingerprint": "0c015a23d6140c2adcd32cf4dbbaa851106a9470d7a8b5f357d2e8acdd4dd7d4",
+  "remote_mutations": false,
+  "inventory": {
+    "accounts": [
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "c334a3b9-0dd8-4599-b6bd-c0dd5fc5880b",
+        "key": "admin",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "admin",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+        "key": "owner-a",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "owner",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "e7092f72-c814-4c1c-ba4d-65f7cd5ea8b6",
+        "key": "owner-b",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "owner",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "9b37b9d6-1df5-4e1d-9ca5-a3c2e0bf0612",
+        "key": "prospect",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "2030f457-0150-4da5-bf26-8aa66d51ae0f",
+        "key": "tenant-a",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "prospect",
+          "tenant"
+        ],
+        "run_valid": true
+      },
+      {
+        "confirmed": true,
+        "fixture_owned": true,
+        "id": "939dad29-4833-4c45-b25b-4530e0e29cae",
+        "key": "tenant-b",
+        "not_banned": true,
+        "not_deleted": true,
+        "profile_exists": true,
+        "roles": [
+          "prospect",
+          "tenant"
+        ],
+        "run_valid": true
+      }
+    ],
+    "agreements": [
+      {
+        "end_date": "2027-11-19",
+        "id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "invoice_periods": [
+          "2026-11-01",
+          "2026-12-01"
+        ],
+        "owner_key": "owner-a",
+        "payment_day": 5,
+        "property_id": "b40c09a6-d832-40fe-af7b-aae0952a3302",
+        "property_name": "DEVELOPMENT TEST Kos A",
+        "publication_status": "draft",
+        "recurring_schedule": null,
+        "rent": 1500000,
+        "room_id": "224ba9c4-f757-4d1d-aa94-2519cbf9e7be",
+        "room_number": "A-01",
+        "start_date": "2026-11-19",
+        "status": "active",
+        "tenant_key": "tenant-a"
+      },
+      {
+        "end_date": "2027-11-19",
+        "id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+        "invoice_periods": [
+          "2026-11-01"
+        ],
+        "owner_key": "owner-b",
+        "payment_day": 5,
+        "property_id": "7e50aeea-7d65-413d-a98d-18fb01340ecb",
+        "property_name": "DEVELOPMENT TEST Kos B",
+        "publication_status": "draft",
+        "recurring_schedule": null,
+        "rent": 1700000,
+        "room_id": "bf2c4319-4e6c-440b-ad87-1c316e0c8555",
+        "room_number": "B-01",
+        "start_date": "2026-11-19",
+        "status": "active",
+        "tenant_key": "tenant-b"
+      }
+    ],
+    "business_date": "2026-12-02",
+    "counts": {
+      "agreements": 2,
+      "auth_users": 7,
+      "complaints": 0,
+      "invoices": 3,
+      "notifications": 8,
+      "payment_attempts": 3,
+      "profiles": 7,
+      "schedules": 0,
+      "storage_objects": 1,
+      "transactions": 3
+    },
+    "invoices": [
+      {
+        "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "amount": 1500000,
+        "due_date": "2026-11-19",
+        "fixture_owned": true,
+        "id": "060b787e-49b2-41d9-943a-fb82e874755d",
+        "non_development_ref": null,
+        "owner_key": "owner-a",
+        "period_start": "2026-11-01",
+        "reminder_candidate": true,
+        "status": "pending",
+        "tenant_key": "tenant-a"
+      },
+      {
+        "agreement_id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+        "amount": 1700000,
+        "due_date": "2026-11-28",
+        "fixture_owned": true,
+        "id": "24aca803-688b-42b9-9797-b8b79c17f65a",
+        "non_development_ref": null,
+        "owner_key": "owner-b",
+        "period_start": "2026-11-01",
+        "reminder_candidate": false,
+        "status": "paid",
+        "tenant_key": "tenant-b"
+      },
+      {
+        "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "amount": 1500000,
+        "due_date": "2026-12-28",
+        "fixture_owned": true,
+        "id": "3c2179ab-7a9c-4d2a-8316-890df6624eeb",
+        "non_development_ref": null,
+        "owner_key": "owner-a",
+        "period_start": "2026-12-01",
+        "reminder_candidate": false,
+        "status": "paid",
+        "tenant_key": "tenant-a"
+      }
+    ],
+    "outside_fixture_reminder_candidates": 0,
+    "prior_phase5_properties": [
+      {
+        "id": "c5a40f26-3b9e-4196-ae81-8328fe7fd746",
+        "image_count": 1,
+        "name": "DEVELOPMENT E2E PHASE5 67d79b2a",
+        "owner_key": "owner-a",
+        "status": "archived"
+      }
+    ],
+    "publication": [
+      "automation_runs",
+      "automation_settings",
+      "boost_campaigns",
+      "complaint_histories",
+      "complaints",
+      "conversation_members",
+      "invoices",
+      "messages",
+      "notifications",
+      "payment_attempts",
+      "properties",
+      "rental_agreements",
+      "rental_offers",
+      "rooms",
+      "transactions"
+    ],
+    "storage_buckets": [
+      {
+        "id": "avatars",
+        "limit": 512000,
+        "public": false
+      },
+      {
+        "id": "chat-attachments",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "complaint-attachments",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "property-images",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "room-images",
+        "limit": 1048576,
+        "public": false
+      }
+    ],
+    "storage_policies": [
+      {
+        "command": "DELETE",
+        "name": "ngekosaja_media_delete"
+      },
+      {
+        "command": "INSERT",
+        "name": "ngekosaja_media_insert"
+      },
+      {
+        "command": "SELECT",
+        "name": "ngekosaja_media_read"
+      }
+    ]
+  },
+  "postflight": {
+    "automation_runs": 0,
+    "browser_new_table_writes": false,
+    "complaint_suggestions": 0,
+    "cron_anon_schema_usage": false,
+    "cron_browser_function_execute": 5,
+    "cron_browser_schema_usage": false,
+    "cron_effective_browser_function_access": 0,
+    "cron_installed": true,
+    "foreign_keys": 64,
+    "history": [
+      "20261118000100",
+      "20261118000200",
+      "20261118000300",
+      "20261118000400",
+      "20261118000500",
+      "20261118000600",
+      "20261118000700",
+      "20261118000800",
+      "20261118000900",
+      "20261118001000",
+      "20261118001100",
+      "20261119000100",
+      "20261119000200",
+      "20261119000300",
+      "20261120000100",
+      "20261202000100"
+    ],
+    "invalid_constraints": 0,
+    "invalid_indexes": 0,
+    "monitor_anon": false,
+    "monitoring_publication": 2,
+    "policies": 52,
+    "public_execute_grants": 0,
+    "public_tables": 38,
+    "rls_disabled": 0,
+    "scheduler_timezone": "GMT",
+    "server_writer_anon": false,
+    "server_writer_authenticated": false,
+    "server_writer_count": 1,
+    "server_writer_owner": "postgres",
+    "settings": [
+      {
+        "business_timezone": "Asia/Jakarta",
+        "enabled": false,
+        "job_name": "recurring",
+        "schedule_utc": "0 1 1 * *"
+      },
+      {
+        "business_timezone": "Asia/Jakarta",
+        "enabled": false,
+        "job_name": "reminders",
+        "schedule_utc": "15 1 * * *"
+      }
+    ],
+    "suggestion_trigger": 1,
+    "unsafe_definer_paths": 0
+  }
+}
