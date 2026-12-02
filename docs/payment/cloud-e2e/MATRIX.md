@@ -1,5 +1,7 @@
 # Matriks bukti final Phase 5
 
+**Update2Desember2026:** matriks di bawah adalah histori20November. Rental denial Prospect/Admin kini lulus pada [B2](../../automation/stage-b/live/callback-fixed-results.json); Boost denial keduanya lulus pada [suplemen7checks](../boost-denials/results.json), Edge403 `DEVELOPMENT_ACCOUNT_REQUIRED`, hash bisnis/finansial identik. Manual akun pribadi masih belum dilaporkan. Receipt lama tidak diubah atau dijalankan ulang. [Status terbaru](../CLOUD_VERIFICATION.md).
+
 Status 20 November 2026: **NO-GO untuk Phase 6**. Hasil runner Cloud utama: **14 kelompok lulus, nol gagal**, 20:14–20:23 WIB. Postflight database read-only lulus dan sesuai fixture yang disetujui. Blocker: Cloud JWT Prospect/Admin: belum ada login valid untuk uji penolakan; upaya Prospect berhenti saat login dan password Administrator tidak tersedia. Manual akun pribadi: response Edge settlement belum diverifikasi; hasil UI saja tidak membuktikan guard server.
 
 ## Pemisahan sumber bukti
