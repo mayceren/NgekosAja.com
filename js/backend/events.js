@@ -59,7 +59,7 @@
    else if(action==='quick-reply'){const input=document.querySelector('form[data-backend-form="message"] textarea,form[data-p4-form="message"] textarea');if(input){input.value=id;input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();}}
    else if(action==='save-analysis'){
     const c=B.currentComplaint,a=B.analysis;if(!c||c.id!==id||!a)throw B.fail('Buka kembali laporan untuk membaca analisis.');
-    await S.complaint.analyze({complaint_id:id,rule_version:'local-keywords-v2',suggested_category:a.category,suggested_priority:{Rendah:'low',Sedang:'medium',Tinggi:'high',Mendesak:'urgent'}[a.priority],summary:a.summary,safe_action:a.action,emergency:a.emergency});N.toast('Rekomendasi tersimpan. Keputusan penanganan tetap pada pengelola.');
+    await S.complaint.analyze({complaint_id:id,rule_version:a.rule_version||'indonesian-rules-v3',suggested_category:a.category,suggested_priority:{Rendah:'low',Sedang:'medium',Tinggi:'high',Mendesak:'urgent'}[a.priority],summary:a.summary,safe_action:a.action,emergency:a.emergency});N.toast('Rekomendasi tersimpan. Keputusan penanganan tetap pada pengelola.');
    }else if(action==='export-finance'){
     const report=B.pageData.report;if(!report)throw B.fail('Muat laporan terlebih dahulu.');
     const rows=[['Metrik','Nilai'],...Object.entries(report).map(([k,v])=>[k,v]),[],['Bulan','Pendapatan sewa'],...B.pageData.monthly.map(r=>[r.month,r.rent_revenue])];B.download('laporan-keuangan.csv',B.csv(rows));

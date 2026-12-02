@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-11-20T13:46:49.792956+00:00",
+  "phase6_decision": "NO-GO",
+  "cloud_read_only_preflight": "passed",
+  "cloud_read_only_postflight": "passed",
+  "cloud_e2e_status": "passed-scoped-cloud-e2e-with-explicit-exclusions",
+  "cloud_checks_passed": 14,
+  "cloud_e2e_failed": 0,
+  "fixture_approval": "approval.json",
+  "additional_authorization_status": "failed-or-cancelled",
+  "additional_authorization_failed_stages": [
+    {
+      "stage": "prospect-login-profile-role",
+      "code": "FIXTURE_LOGIN_FAILED"
+    }
+  ],
+  "remote_mutations_performed_by_approved_e2e": true,
+  "mutations_match_approved_plan": true,
+  "cloud_checkout_test_passed": true,
+  "cloud_realtime_storage_e2e_passed": true,
+  "prospect_admin_cloud_negative_tests": "not-completed",
+  "manual_personal_test": "Belum diuji manual (dikonfirmasi pengguna); akun pribadi dikecualikan dari otomatisasi",
+  "personal_account_automation": "forbidden",
+  "emails_requested": 0,
+  "blockers": [
+    "Cloud JWT Prospect/Admin: belum ada login valid untuk uji penolakan; upaya Prospect berhenti saat login dan password Administrator tidak tersedia.",
+    "Manual akun pribadi: response Edge settlement belum diverifikasi; hasil UI saja tidak membuktikan guard server."
+  ],
+  "scope_limitations": [
+    "Property-image Storage smoke only; not all attachment buckets.",
+    "Invoice Realtime on isolated browser contexts, not all event types or physical devices.",
+    "Cloud double-submit and paid-invoice retries; unpaid two-tab race is historical local SQL evidence.",
+    "Not production-ready."
+  ]
+}

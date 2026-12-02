@@ -121,7 +121,7 @@ with sync_playwright() as p:
 
  role('tenant','t1');route('tenant/complaints');page.locator('[data-action=add-complaint]').click()
  page.locator('#complaint-form [name=title]').fill('AC kamar tidak dingin');page.locator('#complaint-form [name=description]').fill('AC mengeluarkan suara berisik dan tidak dingin sejak kemarin.');page.locator('[data-action=analyze-complaint]').click()
- expect(page.locator('#live-analysis')).to_contain_text('Simulasi AI');expect(page.locator('.analysis-recommendations')).to_contain_text('AC')
+ expect(page.locator('#live-analysis')).to_contain_text('Smart Complaint Analysis');expect(page.locator('.analysis-recommendations')).to_contain_text('AC')
  page.locator('[data-action=apply-analysis]').click();assert page.locator('#complaint-form [name=category]').input_value()=='AC'
  page.locator('#complaint-form [name=photo]').set_input_files({'name':'laporan.png','mimeType':'image/png','buffer':PNG});page.locator('#complaint-form [type=submit]').click();expect(page.locator('#complaint-form')).to_have_count(0)
  report_id=state('NK.state().complaints.find(c=>c.title==="AC kamar tidak dingin").id')

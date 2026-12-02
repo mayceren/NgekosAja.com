@@ -14,6 +14,10 @@ test('image signatures require actual JPEG/PNG/WebP bytes',()=>{
 test('event dedup has bounded memory and permits events after TTL',()=>{
  const seen=new Seen(2,10);assert.ok(seen.accept('a',0));assert.equal(seen.accept('a',1),false);assert.ok(seen.accept('a',11));seen.accept('b',12);seen.accept('c',13);assert.equal(seen.items.size,2);assert.ok(seen.accept('a',14));seen.clear();assert.equal(seen.items.size,0);
 });
+test('automation settings use constrained natural keys while other ID-less events are ignored',()=>{
+ const client=fake(),events=[];const m=new Subscriptions(client,p=>events.push(p),()=>{},()=>{});m.sync({admin:[{table:'automation_settings'}]});const fn=client.channels[0].handlers[0].fn;
+ fn({table:'automation_settings',new:{job_name:'recurring',updated_at:'first'}});fn({table:'automation_settings',new:{job_name:'recurring',updated_at:'first'}});fn({table:'automation_settings',new:{job_name:'recurring',updated_at:'second'}});fn({table:'messages',new:{job_name:'recurring'}});assert.equal(events.length,2);m.dispose();
+});
 function fake(){const channels=[],removed=[];return {channels,removed,channel(name){const c={name,handlers:[],on(kind,filter,fn){this.handlers.push({kind,filter,fn});return this;},subscribe(fn){this.status=fn;return this;}};channels.push(c);return c;},async removeChannel(c){removed.push(c);c?.status?.('CLOSED');}};}
 test('subscriptions are deduplicated, scoped, INSERT/UPDATE only, and catch up on reconnect',()=>{
  const client=fake(),events=[],states=[],catchup=[];const m=new Subscriptions(client,p=>events.push(p),s=>states.push(s),k=>catchup.push(k));const groups={notices:[{table:'notifications',filter:'user_id=eq.'+uid}]};m.sync(groups);m.sync(groups);assert.equal(client.channels.length,1);

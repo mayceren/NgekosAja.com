@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-11-20 13:44:08 UTC",
+  "source": "user-reported-manual-test",
+  "status": "not-performed",
+  "user_statement": "Belum diuji manual",
+  "ui_tested": false,
+  "personal_edge_denied": null,
+  "checks": [],
+  "personal_account_used_by_automation": false,
+  "passwords_or_tokens_collected": false,
+  "emails_requested": 0
+}

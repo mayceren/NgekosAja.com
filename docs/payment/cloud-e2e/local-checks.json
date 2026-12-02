@@ -1,0 +1,20 @@
+{
+  "scope": "local-offline-only-final-phase5-verification",
+  "recorded_on": "2026-11-20",
+  "cloud_requests": 0,
+  "remote_mutations": false,
+  "emails_requested": 0,
+  "checks": [
+    {"command": "node --test tests/payment-edge.test.mjs tests/backend-core.test.mjs tests/live-core.test.mjs tests/development-provision.test.mjs tests/development-verification.test.mjs", "passed": 52, "failed": 0},
+    {"command": "node tests/domain.cjs", "passed": 30, "failed": 0},
+    {"command": "python tests/payment_cloud_guard_test.py", "passed": 14, "failed": 0},
+    {"command": "node --check scripts/payment-cloud-e2e-plan.mjs", "passed": true},
+    {"command": "python -m py_compile scripts/payment-cloud-e2e.py scripts/payment_cloud_guard.py", "passed": true},
+    {"check": "Playwright BrowserContext.route_web_socket available", "passed": true}
+  ],
+  "limitations": [
+    "Cloud E2E runner not executed; its real browser/JWT scenarios are unverified until approval and private password entry.",
+    "Historical SQL, Deno and browser/mock totals were not all rerun during this audit.",
+    "No signup, password recovery, resend, OTP, invitation, Auth admin or account changes were tested remotely."
+  ]
+}

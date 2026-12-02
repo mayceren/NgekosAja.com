@@ -68,6 +68,7 @@
      active=[filter('messages','conversation_id',d.conversations.map(c=>c.id)),{table:'conversation_members',filter:'user_id=eq.'+id}];
     }else if(route==='admin'&&A.allowed('admin')){
      active=['rooms','rental_agreements','invoices','complaints','rental_offers','properties'].map(table=>({table}));
+     if(window.NAuto?.installed)active.push({table:'automation_runs'},{table:'automation_settings'});
     }else{
      const agreements=d.agreements.map(a=>a.id),props=d.rooms.map(r=>r.property_id);
      active=[filter('invoices','agreement_id',agreements),filter('complaints','agreement_id',agreements),filter('rooms','property_id',props),filter('rental_agreements','room_id',d.rooms.map(r=>r.id))];

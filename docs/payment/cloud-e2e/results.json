@@ -1,0 +1,45 @@
+{
+  "scope": "actual-cloud-browser-jwt-no-mocks",
+  "started_at": "2026-11-20T13:14:46.886573+00:00",
+  "approval_fingerprint": "6cdee3278db8190c48cd92fe46ef9473abf2450e0b2e3ca59e5677310c19748f",
+  "execution_started": true,
+  "status": "passed-scoped-cloud-e2e-with-explicit-exclusions",
+  "passed": [
+    "Cloud login/profile/role/session persistence: tenant-a",
+    "Cloud login/profile/role/session persistence: tenant-b",
+    "Cloud login/profile/role/session persistence: owner-a",
+    "Cloud login/profile/role/session persistence: owner-b",
+    "Real Storage upload/finalization/download; draft image and staging denied to other owner/tenant",
+    "Owner B cannot edit Owner A QA property",
+    "Tenant B / Owner B cannot read Tenant A invoice; Tenant B Edge settlement denied",
+    "Cloud tenant-a: custom checkout/double submit, committed Edge, paid invoice, one simulated transaction, receipt/history/notifications, repeat idempotency",
+    "Cloud tenant-b: custom checkout/double submit, committed Edge, paid invoice, one simulated transaction, receipt/history/notifications, repeat idempotency",
+    "Real JWT WebSocket delivery to owner/tenant, no foreign-owner event, live owner list and tenant dashboard reflect paid state",
+    "Browser JWTs cannot invoke server-only settlement RPC (non-settling null-resource probes)",
+    "Cloud Boost: custom Rp30,000 checkout, exactly one simulation/campaign, active exactly 30 days, promoted catalogue, foreign-owner financial access denied",
+    "Only the new QA property archived; paid invoices, campaign and file preserved",
+    "All tested accounts logout via confirmation; independent Demo context sends no Cloud HTTP requests"
+  ],
+  "failed": [],
+  "not_run": [
+    "Cloud JWT settlement denial: prospect (private password not supplied)",
+    "Cloud JWT settlement denial: admin (private password not supplied)",
+    "Personal-account JWT settlement: deliberately excluded from automated testing; local guard/SQL evidence separate, manual check pending."
+  ],
+  "fixture_ids": {
+    "property": "c5a40f26-3b9e-4196-ae81-8328fe7fd746",
+    "upload": "0ee9f9e3-f58b-408e-9d59-67b3d0e17b33",
+    "storage_path": "c5a40f26-3b9e-4196-ae81-8328fe7fd746/9634d68e-ae71-481a-a94d-07942389670c.webp",
+    "invoices": {
+      "tenant-a": "3c2179ab-7a9c-4d2a-8316-890df6624eeb",
+      "tenant-b": "24aca803-688b-42b9-9797-b8b79c17f65a"
+    }
+  },
+  "blocked_request_count": 0,
+  "email_requests_sent": 0,
+  "passwords_saved": false,
+  "service_role_used": false,
+  "manual_user_tests": "not-reported",
+  "screenshots_traces_har": false,
+  "finished_at": "2026-11-20T13:23:13.879610+00:00"
+}

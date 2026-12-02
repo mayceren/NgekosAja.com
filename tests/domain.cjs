@@ -4,7 +4,7 @@ function boot(saved,key='ngekosaja.demo.v2'){
  const cache=new Map(saved?[[key,JSON.stringify(saved)]]:[]);let full=false;
  const localStorage={getItem:k=>cache.get(k)||null,setItem:(k,v)=>{if(full)throw Error('Quota');cache.set(k,v);}};
  const ctx=vm.createContext({window:{NK:{}},localStorage,Date,Math,JSON,Intl});
- for(const file of ['data.js','schema.js','storage.js','analysis.js','finance.js','marketplace.js'])vm.runInContext(fs.readFileSync('js/'+file,'utf8'),ctx,{filename:file});
+ for(const file of ['data.js','schema.js','storage.js','core/complaint-rules.js','core/complaint-engine.js','analysis.js','finance.js','marketplace.js'])vm.runInContext(fs.readFileSync('js/'+file,'utf8'),ctx,{filename:file});
  return {N:ctx.window.NK,cache,quota:v=>full=v};
 }
 let passed=0;

@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-11-20T13:46:09.241Z",
+  "scope": "actual-cloud-read-only-fixture-account-readiness",
+  "remote_mutations": false,
+  "login_attempts": 0,
+  "emails_requested": 0,
+  "accounts": [
+    {
+      "email_confirmed": true,
+      "exists": true,
+      "fixture_owned": true,
+      "id": "c334a3b9-0dd8-4599-b6bd-c0dd5fc5880b",
+      "key": "admin",
+      "not_banned": true,
+      "not_deleted": true,
+      "password_configured": true,
+      "profile_exists": true,
+      "roles": [
+        "admin",
+        "prospect"
+      ]
+    },
+    {
+      "email_confirmed": true,
+      "exists": true,
+      "fixture_owned": true,
+      "id": "9b37b9d6-1df5-4e1d-9ca5-a3c2e0bf0612",
+      "key": "prospect",
+      "not_banned": true,
+      "not_deleted": true,
+      "password_configured": true,
+      "profile_exists": true,
+      "roles": [
+        "prospect"
+      ]
+    }
+  ],
+  "success": true
+}

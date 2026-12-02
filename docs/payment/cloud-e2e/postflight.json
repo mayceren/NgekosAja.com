@@ -1,0 +1,158 @@
+{
+  "checked_at": "2026-11-20T13:45:08.314Z",
+  "scope": "actual-cloud-read-only-after-approved-e2e",
+  "remote_mutations": false,
+  "project": {
+    "ref": "wfmhsbdfdcugxblqsaob",
+    "name": "ngekosaja-development"
+  },
+  "success": true,
+  "fixture_state": {
+    "counts": {
+      "attempts": 3,
+      "auth_users": 7,
+      "campaigns": 1,
+      "invoices": 3,
+      "profiles": 7,
+      "storage_objects": 1,
+      "transactions": 3
+    },
+    "duplicate_successful_invoices": 0,
+    "invoices": [
+      {
+        "admin_fee": 2000,
+        "agreement_id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+        "amount": 1700000,
+        "id": "24aca803-688b-42b9-9797-b8b79c17f65a",
+        "period": "2026-11-01",
+        "simulation_only": true,
+        "status": "paid",
+        "successful_attempts": 1,
+        "successful_transactions": 1
+      },
+      {
+        "admin_fee": 2000,
+        "agreement_id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "amount": 1500000,
+        "id": "3c2179ab-7a9c-4d2a-8316-890df6624eeb",
+        "period": "2026-12-01",
+        "simulation_only": true,
+        "status": "paid",
+        "successful_attempts": 1,
+        "successful_transactions": 1
+      }
+    ],
+    "properties": [
+      {
+        "campaigns": [
+          {
+            "active": true,
+            "days": 30,
+            "id": "bc4bee96-6564-407a-97a0-8a1da782f81c",
+            "transaction_id": "2db1364b-c312-4d3f-b4d2-b9a257af773a"
+          }
+        ],
+        "id": "c5a40f26-3b9e-4196-ae81-8328fe7fd746",
+        "images": 1,
+        "name": "DEVELOPMENT E2E PHASE5 67d79b2a",
+        "owner_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+        "publication_status": "archived",
+        "successful_boost_attempts": 1,
+        "successful_boost_transactions": 1
+      }
+    ]
+  },
+  "existing_development_accounts_unchanged": true,
+  "schema": {
+    "browser_attempt_write": false,
+    "browser_config_read": false,
+    "foreign_keys": 62,
+    "history": [
+      "20261118000100",
+      "20261118000200",
+      "20261118000300",
+      "20261118000400",
+      "20261118000500",
+      "20261118000600",
+      "20261118000700",
+      "20261118000800",
+      "20261118000900",
+      "20261118001000",
+      "20261118001100",
+      "20261119000100",
+      "20261119000200",
+      "20261119000300",
+      "20261120000100"
+    ],
+    "invalid_constraints": 0,
+    "invalid_indexes": 0,
+    "policies": 49,
+    "public_functions": 40,
+    "publication": {
+      "delete": false,
+      "insert": true,
+      "truncate": false,
+      "update": true
+    },
+    "published_tables": [
+      "boost_campaigns",
+      "complaint_histories",
+      "complaints",
+      "conversation_members",
+      "invoices",
+      "messages",
+      "notifications",
+      "payment_attempts",
+      "properties",
+      "rental_agreements",
+      "rental_offers",
+      "rooms",
+      "transactions"
+    ],
+    "rls_disabled": 0,
+    "server_functions": [
+      {
+        "anon": false,
+        "browser": false,
+        "name": "server_record_boost",
+        "service": true
+      },
+      {
+        "anon": false,
+        "browser": false,
+        "name": "server_record_rent_payment",
+        "service": true
+      },
+      {
+        "anon": false,
+        "browser": false,
+        "name": "server_simulate_payment",
+        "service": true
+      }
+    ],
+    "simulator_enabled": true,
+    "tables": 35,
+    "unsafe_definers": 0
+  },
+  "count_deltas_match_approved_plan": true,
+  "functions": [
+    {
+      "slug": "simulate-rent-payment",
+      "status": "ACTIVE",
+      "version": 2,
+      "verify_jwt": true
+    },
+    {
+      "slug": "simulate-boost-payment",
+      "status": "ACTIVE",
+      "version": 2,
+      "verify_jwt": true
+    }
+  ],
+  "scoped_cloud_checks_passed": 14,
+  "remaining_cases": [
+    "Cloud JWT settlement denial: prospect (private password not supplied)",
+    "Cloud JWT settlement denial: admin (private password not supplied)",
+    "Personal-account JWT settlement: deliberately excluded from automated testing; local guard/SQL evidence separate, manual check pending."
+  ]
+}

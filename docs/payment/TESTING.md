@@ -1,30 +1,41 @@
 # Pengujian Internal Payment Simulator
 
-Bukti revisi dipisahkan dari pengujian Midtrans historis. Semua transaksi testing baru tetap berada pada database scratch/HTTP mock. Migration, dua fungsi dan konfigurasi Cloud sudah diterapkan setelah persetujuan; tidak ada transaksi Cloud baru, perubahan akun/password, email atau provider API.
+Status final sementara: **NO-GO Phase 6**. Cloud JWT Prospect/Admin: belum ada login valid untuk uji penolakan; upaya Prospect berhenti saat login dan password Administrator tidak tersedia. Manual akun pribadi: response Edge settlement belum diverifikasi; hasil UI saja tidak membuktikan guard server.
 
-| Lapisan | Bukti aktual |
+## Local/mock
+
+| Kelompok | Hasil dan bukti |
 | --- | --- |
-| Unit handler | tests/payment-edge.test.mjs: 14 tes guard project/production/akun, metode, payload, CORS, error dan hasil tersimpan |
-| SQL fresh | [Hasil](../../tests/phase5-simulator-fresh-results.json): seluruh migration sebelum fixture simulator |
-| SQL upgrade / Phase 1–5 | [Hasil](../../tests/phase5-simulator-upgrade-results.json): constraints/RLS, dua tab, rollback setelah ledger, fee/harga, notifikasi, 30 hari, isolasi A/B, receipt dan pemisahan keuangan |
-| HTTP + PostgreSQL | Handler asli dengan SQL scratch, Auth adapter; tanpa provider |
-| Deno + SDK | [Hasil](deno-verification-results.json): dua entry TypeScript dan tujuh tes SDK dengan HTTP dicegat, tanpa izin jaringan untuk tes |
-| Browser custom checkout | [Hasil](../../tests/payment-simulator/browser/results.json): 21 tes DOM/SDK, responsive, keyboard, reduced motion, gagal/sukses, retry reload, duplikasi submit, receipt/print, guard UI dan scoped Realtime mock |
-| Regresi backend/Auth/Phase 4/Demo | tests/payment-simulator/regression-*; hasil baru disimpan terpisah |
-| Cloud sebelum apply | [Preflight](revision-preflight-results.json) dan [dry-run](revision-remote-review-results.json) historis: 14 applied, satu migration revisi pending, tanpa seed/role apply |
-| Cloud setelah aktivasi | [Hasil](cloud-activation-resume-results.json): 15 applied, schema/RLS/grants cocok, dua fungsi ACTIVE/JWT wajib, switch aktif, fingerprint data existing sama dan nol pending |
-| HTTP Cloud | Capability enabled 200; kedua fungsi tanpa autentikasi 401; origin asing 403; RPC writer anonim ditolak; CORS origin lokal 204 |
-| Akun development Cloud | Enam profil/role/marker diperiksa read-only; tidak login atau mengganti akun/password |
-| Cloud E2E | Transaksi dengan login/password existing belum dijalankan; fixture testing memerlukan persetujuan tersendiri atau dibuat pengguna lewat UI |
+| Local final verification | 52 unit Node dan 30 domain Demo lulus; [hasil](cloud-e2e/local-checks.json) |
+| Guard Cloud runner | 14 unit Python lulus, endpoint email/account mutation diblokir; [hasil](cloud-e2e/local-guard-results.json) |
+| Guard denial-only | Lima unit Node lulus; hanya dua dev email, own-profile/role GET, approved-resource negative probes dan logout; [hasil](cloud-e2e/authorization-local-checks.json) |
+| SQL historis | [19 fresh](../../tests/phase5-simulator-fresh-results.json), [117 upgrade](../../tests/phase5-simulator-upgrade-results.json); scratch/Auth adapter, bukan GoTrue Cloud |
+| Deno/SDK historis | [Tujuh tes](deno-verification-results.json), HTTP diintercept; bukan JWT Cloud |
+| Browser pembayaran historis | [21 tes](../../tests/payment-simulator/browser/results.json); DOM/SDK asli dengan HTTP/Realtime mock |
+| Regresi historis | Backend 30, Auth 51, Phase 4 18, Demo 11; [ringkasan lokal](local-verification-results.json), tidak seluruhnya rerun pada audit ini |
 
-Perintah: npm run test:payment, npm run test:payment-sql, npm run test:payment-runtime, npm run test:payment-audit; python tests/payment_browser.py. Fresh SQL: node scripts/database-test.mjs --native --phase5-fresh --output=tests/phase5-simulator-fresh-results.json. Website uji dijalankan dengan npm run dev (tes browser default 127.0.0.1:5501; NGEKOSAJA_TEST_ORIGIN dapat disesuaikan).
+Perintah lokal: `npm run test:payment`, `npm run test:frontend`, `npm run test:payment-cloud-guard`, `node --test tests/payment-negative-guard.test.mjs`. SQL scratch membutuhkan PostgreSQL loopback; jangan reset remote. Browser mock: `python tests/payment_browser.py`; hasilnya tidak boleh dijadikan bukti Cloud.
 
-Tooling opsional Node >=20, pg, PostgreSQL loopback 55432, Python/Playwright, serta Deno 2.9.6 untuk tes binding. Runner Deno menerima NGEKOSAJA_DENO bila binary tidak ada di PATH. Seluruh scratch database dibuat acak dan hanya database milik runner yang dibuang; tidak mereset input database/remote.
+## Cloud sungguhan
 
-SQL menguji is_simulation=true, nominal DB, invoice berubah paid, unique successes, key collision, distinct-key two-tab race, role/server-only, personal account/metadata forgery, environment guard dan rollback semua tabel setelah kegagalan. Kelompok nonsimulasi di SQL hanya control fixture lokal untuk membuktikan pemisahan; bukan transaksi uang asli.
+[Hasil runner utama](cloud-e2e/results.json): 14 kelompok lulus, nol gagal, 20 November 2026 pukul 20:14–20:23 WIB. Empat akun existing Tenant A/B dan Owner A/B login melalui browser, session reload dan logout. Custom checkout dua invoice menghasilkan committed Edge response, paid invoice, transaction is_simulation=true, fee Rp2.000, receipt/history, notifikasi; double submit dan retry tidak menggandakan transaksi. Boost menghasilkan satu campaign/transaction/attempt Rp30.000 selama 30 hari. Owner B/Tenant B ditolak pada fixture pihak A. Empat JWT browser ditolak server-only RPC.
 
-Browser menguji response gagal tidak menghasilkan sukses palsu, idempotency key bertahan reload, state bersih setelah logout, metode ilustratif dan ketiadaan request Midtrans. Realtime delivery memakai mock; publication/RLS dan subscriptions diuji terpisah. Tidak mengklaim delivery WebSocket/JWT Cloud sebagai lulus.
+Realtime invoice benar-benar diterima dua JWT pihak A, tidak bocor kepada subscriber Owner B. Storage Canvas WebP upload/finalize/sign/download lulus serta draft-read/foreign-staging denial. Demo context tidak mencoba HTTP Cloud. Tidak ada response Cloud mock, service role, atau password yang disimpan.
 
-Screenshot: [desktop](../../tests/payment-simulator/browser/checkout-desktop.png), [mobile](../../tests/payment-simulator/browser/checkout-mobile.png), [success](../../tests/payment-simulator/browser/success-desktop.png), [receipt](../../tests/payment-simulator/browser/receipt-desktop.png). Angka suite final yang dijalankan ulang tersedia pada local-verification-results.json.
+[Reconciliation](cloud-e2e/postflight.json) memeriksa hasil persistent dengan SELECT: tepat dua invoice baru paid, tiga transaksi/attempt simulasi, satu campaign aktif 30 hari, satu objek Storage, nol successful duplicates; QA property archived. Tujuh akun/profil tetap tujuh dan marker/role/ID keenam akun cocok. Schema/RLS/grants/functions juga lulus. Tidak mengulang settlement, migration, deploy atau konfigurasi.
 
-Hasil final revisi: 69 unit gabungan, 7 Deno/SDK, 30 domain Demo, 19 SQL fresh, 117 SQL upgrade, 21 browser pembayaran, 30 backend, 51 Auth, 18 Phase 4, 11 Demo; tidak ada kegagalan atau exception JavaScript pada hasil akhir.
+## Manual pengguna dan pengujian tertinggal
+
+Percobaan runner tambahan berhenti pada login Prospect (`FIXTURE_LOGIN_FAILED`), Administrator dilewati karena password tidak diisi. Ini kegagalan tahap login untuk tes, bukan bukti bahwa server membolehkan settlement role terlarang. Detail status/kode Auth server tidak dicatat oleh versi runner saat percobaan tersebut; diagnostik tersanitasi ditambahkan untuk upaya mendatang tanpa menjalankan ulang login. [Readiness akun read-only](cloud-e2e/account-readiness.json) lulus untuk keberadaan, konfirmasi email, status tidak diblokir, profil/role/marker dan boolean password configured; tidak membuktikan password input benar.
+
+Prospect/Admin: **BELUM TERVERIFIKASI — runner tambahan berhenti pada login Prospect (FIXTURE_LOGIN_FAILED); password Administrator tidak diisi. Tidak mengklaim password salah karena report tidak menyimpan kode/status Auth server. Tidak ada retry, reset, email atau business writes**. [Bukti tambahan](cloud-e2e/authorization-results.json).
+
+Akun pribadi: **Belum diuji manual (dikonfirmasi pengguna); akun pribadi dikecualikan dari otomatisasi**. Tidak meminta password/token pribadi dan tidak memakai akun tersebut untuk automated testing. UI disabled saja tidak dihitung sebagai penolakan Edge. [Panduan manual terpisah](cloud-e2e/MANUAL_PERSONAL_CHECK.md) memakai fixture existing tanpa menyalin token. Signup/recover/resend/OTP/invite/email sengaja tidak diuji oleh suite ini.
+
+[Matriks lengkap](cloud-e2e/MATRIX.md), [approval](cloud-e2e/approval.json), [plan immutable](cloud-e2e/plan.json), [release state](cloud-e2e/execution-state.json). Pengecualian laporan utama dipertahankan; bukti tambahan tidak mengubah sejarah eksekusi pertama.
+
+## Keamanan eksekusi dan batas
+
+Jangan menjalankan ulang runner `scripts/payment-cloud-e2e.py` atau provisioning accounts: fixture dan ledger telah ada. Runner tambahan hanya menggunakan fixture existing dan private TTY; tidak mengambil service key/Admin API atau melakukan business writes. Password tidak boleh di chat, args, env, repository, trace/HAR atau log. Endpoint Auth email/account update diblokir sebelum network. Tidak ada remote reset, provider berbayar atau git push.
+
+Realtime smoke mencakup invoice pada isolated contexts, Storage smoke mencakup property-images; tidak semua event/lampiran/perangkat fisik. Pending two-tab race masih bukti SQL lokal, sedangkan double-submit/retry sudah terbukti di Cloud. Screenshot [checkout](../../tests/payment-simulator/browser/checkout-desktop.png), [success](../../tests/payment-simulator/browser/success-desktop.png) dan [receipt](../../tests/payment-simulator/browser/receipt-desktop.png) berasal dari mock, bukan eksekusi Cloud. Belum siap production.

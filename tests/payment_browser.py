@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[1]
 fixture=(ROOT/'tests/backend_browser.py').read_text(encoding='utf-8').split('with sync_playwright() as p:')[0]
 exec(compile(fixture,str(ROOT/'tests/backend_browser.py'),'exec'))
-OUT=ROOT/'tests/payment-simulator/browser';OUT.mkdir(parents=True,exist_ok=True)
+OUT=Path(os.environ.get('NGEKOSAJA_TEST_OUTPUT',str(ROOT/'tests/payment-simulator/browser')));OUT.mkdir(parents=True,exist_ok=True)
 passed=[];errors=[];attempts=[];campaigns=[];transactions=[];edge_calls=[];requests=[];backend_fail=False;server_enabled=True;personal=False;phase4_enabled=False;finance_reads=0
 base_handler=handle;base_user=user
 def user():

@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-11-20 13:14:20 UTC",
+  "approval_source": "explicit-user-reply",
+  "approved": true,
+  "fingerprint": "6cdee3278db8190c48cd92fe46ef9473abf2450e0b2e3ca59e5677310c19748f",
+  "scope": "Only the exact fixture plan: two invoices, one temporary published then archived QA property, one property image, two rent simulations and one boost simulation, retaining history.",
+  "existing_accounts_only": true,
+  "personal_accounts_automated": false,
+  "password_input": "private-interactive-terminal-only",
+  "emails_permitted": false,
+  "migration_deployment_configuration_permitted": false
+}

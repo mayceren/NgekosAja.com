@@ -1,0 +1,20 @@
+{
+  "scope": "actual-cloud-existing-prospect-admin-jwt-negative-only",
+  "started_at": "2026-11-20T13:43:39.804Z",
+  "status": "failed-or-cancelled",
+  "passed": [],
+  "failed": [
+    {
+      "stage": "prospect-login-profile-role",
+      "code": "FIXTURE_LOGIN_FAILED"
+    }
+  ],
+  "not_run": [
+    "admin: existing password not supplied"
+  ],
+  "business_writes": false,
+  "emails_requested": 0,
+  "passwords_saved": false,
+  "service_role_used": false,
+  "finished_at": "2026-11-20T13:43:49.227Z"
+}

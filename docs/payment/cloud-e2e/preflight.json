@@ -1,0 +1,214 @@
+{
+  "checked_at": "2026-11-20T12:38:29.350Z",
+  "scope": "actual-cloud-read-only",
+  "success": true,
+  "remote_mutations": false,
+  "postflight": {
+    "browser_attempt_write": false,
+    "browser_config_read": false,
+    "foreign_keys": 62,
+    "history": [
+      "20261118000100",
+      "20261118000200",
+      "20261118000300",
+      "20261118000400",
+      "20261118000500",
+      "20261118000600",
+      "20261118000700",
+      "20261118000800",
+      "20261118000900",
+      "20261118001000",
+      "20261118001100",
+      "20261119000100",
+      "20261119000200",
+      "20261119000300",
+      "20261120000100"
+    ],
+    "invalid_constraints": 0,
+    "invalid_indexes": 0,
+    "policies": 49,
+    "public_functions": 40,
+    "publication": {
+      "delete": false,
+      "insert": true,
+      "truncate": false,
+      "update": true
+    },
+    "published_tables": [
+      "boost_campaigns",
+      "complaint_histories",
+      "complaints",
+      "conversation_members",
+      "invoices",
+      "messages",
+      "notifications",
+      "payment_attempts",
+      "properties",
+      "rental_agreements",
+      "rental_offers",
+      "rooms",
+      "transactions"
+    ],
+    "rls_disabled": 0,
+    "server_functions": [
+      {
+        "anon": false,
+        "browser": false,
+        "name": "server_record_boost",
+        "service": true
+      },
+      {
+        "anon": false,
+        "browser": false,
+        "name": "server_record_rent_payment",
+        "service": true
+      },
+      {
+        "anon": false,
+        "browser": false,
+        "name": "server_simulate_payment",
+        "service": true
+      }
+    ],
+    "simulator_enabled": true,
+    "tables": 35,
+    "unsafe_definers": 0
+  },
+  "inventory": {
+    "accounts": [
+      {
+        "fixture_owned": true,
+        "id": "c334a3b9-0dd8-4599-b6bd-c0dd5fc5880b",
+        "key": "admin",
+        "profile_exists": true,
+        "roles": [
+          "admin",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "fixture_owned": true,
+        "id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+        "key": "owner-a",
+        "profile_exists": true,
+        "roles": [
+          "owner",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "fixture_owned": true,
+        "id": "e7092f72-c814-4c1c-ba4d-65f7cd5ea8b6",
+        "key": "owner-b",
+        "profile_exists": true,
+        "roles": [
+          "owner",
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "fixture_owned": true,
+        "id": "9b37b9d6-1df5-4e1d-9ca5-a3c2e0bf0612",
+        "key": "prospect",
+        "profile_exists": true,
+        "roles": [
+          "prospect"
+        ],
+        "run_valid": true
+      },
+      {
+        "fixture_owned": true,
+        "id": "2030f457-0150-4da5-bf26-8aa66d51ae0f",
+        "key": "tenant-a",
+        "profile_exists": true,
+        "roles": [
+          "prospect",
+          "tenant"
+        ],
+        "run_valid": true
+      },
+      {
+        "fixture_owned": true,
+        "id": "939dad29-4833-4c45-b25b-4530e0e29cae",
+        "key": "tenant-b",
+        "profile_exists": true,
+        "roles": [
+          "prospect",
+          "tenant"
+        ],
+        "run_valid": true
+      }
+    ],
+    "agreements": [
+      {
+        "end_date": "2027-11-19",
+        "id": "2231cc5d-625d-40e6-a641-91d44b5b5eb5",
+        "invoice_periods": [
+          "2026-11-01"
+        ],
+        "owner_id": "c7a8beb7-b8ed-4259-b0d8-de4ef14fffee",
+        "property_id": "b40c09a6-d832-40fe-af7b-aae0952a3302",
+        "property_status": "draft",
+        "rent": 1500000,
+        "room_id": "224ba9c4-f757-4d1d-aa94-2519cbf9e7be",
+        "start_date": "2026-11-19",
+        "status": "active",
+        "tenant_id": "2030f457-0150-4da5-bf26-8aa66d51ae0f"
+      },
+      {
+        "end_date": "2027-11-19",
+        "id": "ddca09d1-7f2c-4354-ab73-c84c02590332",
+        "invoice_periods": [],
+        "owner_id": "e7092f72-c814-4c1c-ba4d-65f7cd5ea8b6",
+        "property_id": "7e50aeea-7d65-413d-a98d-18fb01340ecb",
+        "property_status": "draft",
+        "rent": 1700000,
+        "room_id": "bf2c4319-4e6c-440b-ad87-1c316e0c8555",
+        "start_date": "2026-11-19",
+        "status": "active",
+        "tenant_id": "939dad29-4833-4c45-b25b-4530e0e29cae"
+      }
+    ],
+    "buckets": [
+      {
+        "id": "avatars",
+        "limit": 512000,
+        "public": false
+      },
+      {
+        "id": "chat-attachments",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "complaint-attachments",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "property-images",
+        "limit": 1048576,
+        "public": false
+      },
+      {
+        "id": "room-images",
+        "limit": 1048576,
+        "public": false
+      }
+    ],
+    "counts": {
+      "attempts": 0,
+      "auth_users": 7,
+      "campaigns": 0,
+      "invoices": 1,
+      "profiles": 7,
+      "storage_objects": 0,
+      "transactions": 0
+    },
+    "prior_e2e_properties": [],
+    "storage_policy_count": 3
+  }
+}

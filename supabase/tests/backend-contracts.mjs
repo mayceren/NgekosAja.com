@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {randomUUID} from 'node:crypto';
 import {connect} from '../../scripts/local-database.mjs';
 import {readFileSync} from 'node:fs';
-export async function runBackendContracts(db,config,results){
+export async function runBackendContracts(db,config,results,expected={tables:32,policies:46,foreign_keys:53,public_functions:30}){
  const ids=Object.fromEntries(['owner','other','tenant','tenant2','stranger'].map(k=>[k,randomUUID()]));
  const val=async(sql,args=[])=>Object.values((await db.query(sql,args)).rows[0]||{})[0];
  const as=async(key,fn,client=db,role='authenticated')=>{
@@ -115,7 +115,7 @@ export async function runBackendContracts(db,config,results){
   'public_functions',(select count(*) from pg_proc p join pg_namespace n on n.oid=p.pronamespace where n.nspname='public'),
   'rls_disabled',(select count(*) from pg_tables where schemaname='public' and not rowsecurity)) structure`)).rows[0].structure;
  const postflight=(await db.query(readFileSync('supabase/review/backend-postflight.sql','utf8'))).rows[0].backend_postflight;
- assert.equal(postflight.tables,32);assert.equal(postflight.policies,46);assert.equal(postflight.foreign_keys,53);assert.equal(postflight.public_functions,30);
+ for(const [key,value]of Object.entries(expected))assert.equal(postflight[key],value);
  for(const field of ['rls_disabled','unsafe_definer_paths','public_execute_grants'])assert.equal(postflight[field],0);
  for(const field of ['browser_direct_offer_write','browser_private_checkin','browser_server_payment','browser_server_boost','browser_role_grant','anonymous_property_save','anonymous_base_properties'])assert.equal(postflight[field],false);
  assert.equal(postflight.anonymous_catalogue,true);assert.equal(postflight.offer_read_policy,1);

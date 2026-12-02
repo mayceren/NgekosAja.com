@@ -1,0 +1,11 @@
+{
+  "recorded_on": "2026-11-20",
+  "scope": "offline-only-negative-runner-security-guard",
+  "command": "node --test tests/payment-negative-guard.test.mjs",
+  "passed": 5,
+  "failed": 0,
+  "cloud_requests": 0,
+  "emails_requested": 0,
+  "syntax_checked": "scripts/payment-cloud-authorization.mjs",
+  "limitation": "This is not proof of Prospect/Admin Cloud JWT denial. That requires private existing passwords and the separate actual Cloud runner."
+}

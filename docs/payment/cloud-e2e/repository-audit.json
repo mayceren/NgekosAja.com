@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-20T13:46:56.235Z",
+  "scope": "offline-repository-audit",
+  "cloud_requests": 0,
+  "remote_mutations": false,
+  "doc_links_checked": 118,
+  "frontend_edge_config_unchanged": true,
+  "applied_migrations_unchanged": 15,
+  "migration15_sha256_unchanged": true,
+  "private_paths_ignored": 3,
+  "frontend_secret_pattern_findings": 0,
+  "cloud_e2e_result_exists": true,
+  "success": true
+}

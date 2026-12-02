@@ -1,0 +1,20 @@
+{
+  "scope": "real-browser-sdk-explicit-http-mock",
+  "passed": [
+    "Anonymous monitoring route requires login",
+    "Admin sees actual-response status cards, schedule, kill switch, empty history and operator-only execution guidance",
+    "Read-only monitoring offers refresh, no privileged execution control",
+    "Explicit refresh rereads backend",
+    "Desktop/tablet/mobile cards and empty history fit viewport without horizontal overflow",
+    "Backend failure shows an honest error, not invented execution success",
+    "Unapplied migration presents safe unavailable state without demo fallback",
+    "Tenant cannot enter admin Automation Center",
+    "Connected complaint review shows versioned reasons, manual acceptance and scoped similar count",
+    "No privileged job/payment/email request and no uncaught JavaScript error"
+  ],
+  "errors": [],
+  "cloud_writes": false,
+  "real_cron_execution": false,
+  "emails_requested": 0,
+  "executed_at": "2026-12-02T08:45:48Z"
+}

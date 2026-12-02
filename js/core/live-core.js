@@ -31,9 +31,9 @@
     if(!valid())return;
     const channel=entry.channel=this.client.channel('nk:'+key+':'+epoch+':'+entry.attempts);
     for(const item of spec)for(const event of ['INSERT','UPDATE'])channel.on('postgres_changes',{event,schema:'public',...item},payload=>{
-     if(!valid()||entry.channel!==channel)return;const row=payload.new;if(!row?.id)return;
+     if(!valid()||entry.channel!==channel)return;const row=payload.new,rowKey=row?.id||(payload.table==='automation_settings'&&['recurring','reminders'].includes(row?.job_name)?row.job_name:null);if(!rowKey)return;
      const stamp=row.updated_at||row.created_at||payload.commit_timestamp;
-     if(this.seen.accept([payload.table,event,row.id,stamp].join(':')))this.onEvent(payload,key);
+     if(this.seen.accept([payload.table,event,rowKey,stamp].join(':')))this.onEvent(payload,key);
     });
     channel.subscribe(status=>{
      if(!valid()||entry.channel!==channel)return;this.onState(status,key);
