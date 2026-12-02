@@ -25,6 +25,8 @@ Phase4: migration14 applied; property-images dan invoice UPDATE historis lulus. 
 
 **Cari Kos, Bayar Sewa, Kelola Semua dalam Satu Tempat.**
 
+**Katalog Connected:** 20 listing contoh tambahan sudah dipublikasikan ke Supabase setelah persetujuan pada 2 Desember 2026. Total saat verifikasi 21 listing, dengan 120 kamar baru (100 tersedia). Lima kelompok pemeriksaan Cloud katalog/filter/pagination/detail lulus; enam kelompok SQL lokal lulus terpisah. Data/foto/alamat bersifat ilustrasi UAS, terpisah dari Mode Demo. Tidak mengubah akun/password, menambah pembayaran, atau mengirim email. [Daftar dan hasil aktual](docs/catalogue/README.md). Ini tidak menutup gate publikasi Phase 7 di atas.
+
 ## Product Overview
 
 NgekosAja.com merupakan platform digital yang menghubungkan calon penghuni, penghuni, serta pemilik atau pengelola kos melalui layanan pencarian properti, pembayaran sewa, dan pengelolaan operasional dalam satu sistem yang terintegrasi.

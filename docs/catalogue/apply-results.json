@@ -1,0 +1,40 @@
+{
+  "completed_at": "2026-12-02T15:31:11.055Z",
+  "target": {
+    "ref": "wfmhsbdfdcugxblqsaob",
+    "name": "ngekosaja-development"
+  },
+  "fingerprint": "293c202e2cf70f9757921b919f93b0bba678f26cde72966ec01da5a3d2ca43bc",
+  "status": "committed-and-verified",
+  "result": {
+    "available_rooms": 100,
+    "new_agreements": 0,
+    "promoted": 0,
+    "properties": 20,
+    "property_facilities": 95,
+    "property_images": 60,
+    "property_landmarks": 20,
+    "property_rules": 40,
+    "published": 20,
+    "rooms": 120
+  },
+  "postflight": {
+    "available_rooms": 100,
+    "new_agreements": 0,
+    "promoted": 0,
+    "properties": 20,
+    "property_facilities": 95,
+    "property_images": 60,
+    "property_landmarks": 20,
+    "property_rules": 40,
+    "published": 20,
+    "rooms": 120
+  },
+  "anonymous_catalogue": {
+    "http_status": 200,
+    "listings": 20,
+    "private_identity_fields_absent": true
+  },
+  "auth_calls": 0,
+  "emails_requested": 0
+}

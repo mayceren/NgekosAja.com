@@ -1,0 +1,2057 @@
+[
+  {
+    "id": "15854119-34ca-488f-abb9-461e99c0595a",
+    "owner": "owner-a",
+    "name": "Kos Taman Tanjung Duren",
+    "location": "Tanjung Duren",
+    "address": "Area Tanjung Duren, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar praktis untuk mahasiswa di area Tanjung Duren. Tersedia dapur bersama dan area parkir. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1100000,
+    "gender_policy": "mixed",
+    "room_size": "3 × 3 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "furniture",
+      "shared_kitchen",
+      "parking"
+    ],
+    "images": [
+      {
+        "id": "c61f9b4b-c47a-435f-a466-c48e07783983",
+        "image_path": "assets/images/room-1.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Taman"
+      },
+      {
+        "id": "7c29faa7-9a91-4015-abf6-d023b321e425",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Taman"
+      },
+      {
+        "id": "3adbd463-8fe6-41b1-aba4-ee20d0df2861",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Taman"
+      }
+    ],
+    "rules": [
+      {
+        "id": "62d43b43-6b14-4084-a671-7519962e1bbb",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "24086aca-1896-470f-ab7c-023a9ee299c7",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "e9e2a95f-c0f6-4e03-a4fb-dd4c7138489a",
+        "name": "Pusat aktivitas Tanjung Duren",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "43df9df2-693b-4ceb-ac8d-1a74d5389ff4",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1100000,
+        "operational_status": "available"
+      },
+      {
+        "id": "d162c055-dbdc-4992-a7be-274ad4f3cf90",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1100000,
+        "operational_status": "available"
+      },
+      {
+        "id": "cd6d2219-704a-422d-a0d9-262bd5591f19",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1100000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c417c95a-81cc-4cdb-ae02-8564b2264c3e",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1100000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c5354fc8-7f38-4511-aacb-a871fead629e",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1100000,
+        "operational_status": "available"
+      },
+      {
+        "id": "4776c83e-053c-4c6b-a188-9f812f2972c2",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1100000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "7e0932d6-8f66-4c9e-a7ec-8ac325bcf72f",
+    "owner": "owner-b",
+    "name": "Kos Anggrek Tanjung Duren",
+    "location": "Tanjung Duren",
+    "address": "Area Tanjung Duren, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar nyaman untuk bekerja dan beristirahat di area Tanjung Duren. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1600000,
+    "gender_policy": "female",
+    "room_size": "3 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom"
+    ],
+    "images": [
+      {
+        "id": "3e42a15e-389e-4bd9-a452-859a2a12e7a0",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Anggrek"
+      },
+      {
+        "id": "619fd0fa-29fd-402a-a520-c561c16b9678",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Anggrek"
+      },
+      {
+        "id": "21eede11-2f6b-439b-a269-cad6dcfc908c",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Anggrek"
+      }
+    ],
+    "rules": [
+      {
+        "id": "fe20245d-08a9-40cc-a39f-dfff1d57259c",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "7a117d07-d8bf-43bb-a2c4-adc172f11b6b",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "8e271f7f-58ac-4a7a-ada5-b8b026f27595",
+        "name": "Pusat aktivitas Tanjung Duren",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "29b70a5c-1635-4acd-adc9-e0b2d4fdfe1b",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "6690eb4d-d951-47ac-a978-d172fcaac41a",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "1f319464-edf7-4283-a4e3-f82d573e6e67",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c582ca10-a5de-45f5-adb3-d46b0dd31ff0",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "4e676fc8-28ce-451f-ac35-fe4c4e9cfca4",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c00d8f55-eb91-4fa9-a5d8-4395b4f27564",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1600000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "d970a65a-0b66-40c2-aa70-99c1c8fe9512",
+    "owner": "owner-a",
+    "name": "Kos Duren Tanjung Duren",
+    "location": "Tanjung Duren",
+    "address": "Area Tanjung Duren, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar dengan ruang pribadi yang tertata di area Tanjung Duren. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2050000,
+    "gender_policy": "male",
+    "room_size": "3.5 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "shared_kitchen"
+    ],
+    "images": [
+      {
+        "id": "8d10bec7-1e08-4594-a5f5-b59af3629e82",
+        "image_path": "assets/images/room-3.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Duren"
+      },
+      {
+        "id": "e24df763-2014-4b30-a0b3-0f92a17ac1aa",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Duren"
+      },
+      {
+        "id": "08015132-6dfd-42df-ab11-0bdb50058b92",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Duren"
+      }
+    ],
+    "rules": [
+      {
+        "id": "de20ba1d-7242-441d-ac03-8db3315e5c64",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "3382b742-edcf-4f88-ad4b-19eff869d1c9",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "a561d8cb-c410-4fec-a1ac-7df730ec9180",
+        "name": "Pusat aktivitas Tanjung Duren",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "1f1e4b0e-b1ad-4bed-a932-029d106f235d",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 2050000,
+        "operational_status": "available"
+      },
+      {
+        "id": "f012dca1-2a7f-459c-a3f2-e918a9d57db6",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 2050000,
+        "operational_status": "available"
+      },
+      {
+        "id": "4634d11c-2bc2-4178-a37d-0832ba6952a9",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 2050000,
+        "operational_status": "available"
+      },
+      {
+        "id": "233aba50-59cc-4b7c-a6e0-589cdd397c7e",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 2050000,
+        "operational_status": "available"
+      },
+      {
+        "id": "a9207c23-b797-4356-a80d-9bea0ad4c0d7",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 2050000,
+        "operational_status": "available"
+      },
+      {
+        "id": "b7500a26-95ed-4654-af8e-5f9362976d9d",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 2050000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "8447fab0-908c-496b-a66e-c187a5a96316",
+    "owner": "owner-b",
+    "name": "Kos Teduh Tanjung Duren",
+    "location": "Tanjung Duren",
+    "address": "Area Tanjung Duren, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar untuk aktivitas harian yang lebih tenang di area Tanjung Duren. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2700000,
+    "gender_policy": "mixed",
+    "room_size": "4 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "parking",
+      "laundry"
+    ],
+    "images": [
+      {
+        "id": "7a9a6335-5dbe-4661-a02f-e6fc0d153544",
+        "image_path": "assets/images/room-4.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Teduh"
+      },
+      {
+        "id": "3ad019af-03da-417d-a3bd-6723d478393e",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Teduh"
+      },
+      {
+        "id": "a52fd42b-cada-4fc2-ad1d-223359f0004a",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Teduh"
+      }
+    ],
+    "rules": [
+      {
+        "id": "81cb8b53-a917-4e0b-a63c-4db1894b7768",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "a2cea88d-38e5-4a2c-ab79-e1a3aa81eb8a",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "9390baa4-fbd8-4c3a-a9c0-47216cc71bd5",
+        "name": "Pusat aktivitas Tanjung Duren",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "cb6ac13b-ca22-4091-a142-84a4f71c27e3",
+        "number": "01",
+        "room_type": "Deluxe",
+        "rent": 2700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "3effde41-9609-405c-ada7-8deed7ddc0c5",
+        "number": "02",
+        "room_type": "Deluxe",
+        "rent": 2700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "b4cc06ff-6ebd-49b3-a2ee-518f2d102f6c",
+        "number": "03",
+        "room_type": "Deluxe",
+        "rent": 2700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "b9af2372-573b-457a-a736-c6326ba32c34",
+        "number": "04",
+        "room_type": "Deluxe",
+        "rent": 2700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "ba665eb2-7f14-4a1e-a26b-25b3ee40f681",
+        "number": "05",
+        "room_type": "Deluxe",
+        "rent": 2700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "5828124e-e88b-4c19-a3ec-9e90491d1e3b",
+        "number": "06",
+        "room_type": "Deluxe",
+        "rent": 2700000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "b1b4b9bf-e45d-4b6d-a79d-6ea5df89a31b",
+    "owner": "owner-a",
+    "name": "Kos Cendana Grogol",
+    "location": "Grogol",
+    "address": "Area Grogol, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar praktis untuk mahasiswa di area Grogol. Tersedia dapur bersama dan area parkir. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 900000,
+    "gender_policy": "mixed",
+    "room_size": "3 × 3 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "furniture",
+      "shared_kitchen",
+      "parking"
+    ],
+    "images": [
+      {
+        "id": "b7f634b6-d2ca-4e49-a7a1-110e3eabcef0",
+        "image_path": "assets/images/room-5.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Cendana"
+      },
+      {
+        "id": "a52fb880-45b9-477c-a80a-d683918466b8",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Cendana"
+      },
+      {
+        "id": "4a1b1ebc-2366-4c2a-af59-cf09028734b3",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Cendana"
+      }
+    ],
+    "rules": [
+      {
+        "id": "6d5744db-52aa-4dd9-a23d-f8ce26f672b3",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "2cb1fc29-a035-4bec-a67c-976fa3359dad",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "bdd4979b-7d1d-454d-abf5-a19a39cd3b15",
+        "name": "Pusat aktivitas Grogol",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "34b22ec2-876d-4037-ae14-781763154e3e",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "d2d31ab8-ef06-4b2e-aeaa-fcc30f6e8bec",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "e8493a42-121f-44f0-a42f-4d99c0d7a43f",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "6e14d62a-b460-4240-ae07-c1b409021590",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "265ab7ac-901f-4b20-a6b1-b8d832bbc1f2",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "cc8a5778-48e6-40a0-ab35-e36eb9548a0e",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 900000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "41f1034b-d4c9-40bb-ad7e-bc7e949a462b",
+    "owner": "owner-b",
+    "name": "Kos Ruang Grogol",
+    "location": "Grogol",
+    "address": "Area Grogol, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar nyaman untuk bekerja dan beristirahat di area Grogol. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1400000,
+    "gender_policy": "female",
+    "room_size": "3 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom"
+    ],
+    "images": [
+      {
+        "id": "e2a35789-661a-45f8-a3fc-3367b9c93654",
+        "image_path": "assets/images/room-6.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Ruang"
+      },
+      {
+        "id": "84e0f17a-9d39-4348-aedc-a39fbac37de1",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Ruang"
+      },
+      {
+        "id": "706748fb-96cd-40a7-a261-19bc136e912c",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Ruang"
+      }
+    ],
+    "rules": [
+      {
+        "id": "25255fb1-dc99-426b-a7f7-4cf9ef31f8c6",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "015336d5-d69a-4546-aac3-a9078dec000d",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "536de4a0-d66b-452f-a302-25cc1fc7bb1f",
+        "name": "Pusat aktivitas Grogol",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "fd919e73-37b6-4f55-ad16-030162c49dc1",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1400000,
+        "operational_status": "available"
+      },
+      {
+        "id": "7f737f2f-14a3-48e3-a35c-55c3da0941cc",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1400000,
+        "operational_status": "available"
+      },
+      {
+        "id": "d034e18b-a388-4390-a5ed-5acf05cedea9",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1400000,
+        "operational_status": "available"
+      },
+      {
+        "id": "0eb7747e-8cb5-465d-a0b9-cc6a21985384",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1400000,
+        "operational_status": "available"
+      },
+      {
+        "id": "d0b92fde-fa21-4e05-a661-fe850262ad6f",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1400000,
+        "operational_status": "available"
+      },
+      {
+        "id": "fb0629ca-becb-4293-a421-53ffae61b11d",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1400000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "362e77b1-5672-4412-a4a9-b234998f23d6",
+    "owner": "owner-a",
+    "name": "Kos Sahabat Grogol",
+    "location": "Grogol",
+    "address": "Area Grogol, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar dengan ruang pribadi yang tertata di area Grogol. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1850000,
+    "gender_policy": "male",
+    "room_size": "3.5 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "shared_kitchen"
+    ],
+    "images": [
+      {
+        "id": "2b9e48e5-db23-4975-ae6b-45d257be247b",
+        "image_path": "assets/images/room-7.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Sahabat"
+      },
+      {
+        "id": "ededa7fc-e4c7-437e-ae4b-66db849bde89",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Sahabat"
+      },
+      {
+        "id": "bb41a3f7-5a64-466d-a5b9-51e2d73d30ee",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Sahabat"
+      }
+    ],
+    "rules": [
+      {
+        "id": "8af258ad-d218-402b-a50c-143428ef480a",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "f084881f-5b9e-48ea-acef-d2f6fb52e485",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "9e16b4e8-064e-4aa5-a227-81cd12d1b13e",
+        "name": "Pusat aktivitas Grogol",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "5ef91666-ef25-4144-aed9-e77a501490c1",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1850000,
+        "operational_status": "available"
+      },
+      {
+        "id": "58558764-4ec9-4642-ae4a-8f4d649df549",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1850000,
+        "operational_status": "available"
+      },
+      {
+        "id": "ae7da5ad-cd89-4507-a193-caa32f577485",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1850000,
+        "operational_status": "available"
+      },
+      {
+        "id": "9956f2f9-d76d-4dd2-a3cf-c725438403d4",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1850000,
+        "operational_status": "available"
+      },
+      {
+        "id": "db1edfad-d4c8-48e5-a78b-9fb2ce1e43a7",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1850000,
+        "operational_status": "available"
+      },
+      {
+        "id": "be36ee70-aea6-4804-a635-06d42cfd9ac9",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1850000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "26555011-e113-4d40-ab64-fca5d9e33369",
+    "owner": "owner-b",
+    "name": "Kos Harmoni Grogol",
+    "location": "Grogol",
+    "address": "Area Grogol, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar untuk aktivitas harian yang lebih tenang di area Grogol. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2500000,
+    "gender_policy": "mixed",
+    "room_size": "4 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "parking",
+      "laundry"
+    ],
+    "images": [
+      {
+        "id": "847165d1-f85a-458d-ac27-2b7b81c8145f",
+        "image_path": "assets/images/room-8.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Harmoni"
+      },
+      {
+        "id": "39a8dd51-2c84-4930-aecb-ce752bf71d09",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Harmoni"
+      },
+      {
+        "id": "11360c83-db92-4b3b-afb3-5f3b01bc59fa",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Harmoni"
+      }
+    ],
+    "rules": [
+      {
+        "id": "f7c3a862-0356-4c69-a5ae-5ca5bc419e3c",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "2e22e01e-6b95-478e-adf0-e874b7b4083b",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "f78087d3-7b65-4c78-ae6c-40be1d5a4d0c",
+        "name": "Pusat aktivitas Grogol",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "32d8eb72-bfe4-479e-aed5-b2184154ee80",
+        "number": "01",
+        "room_type": "Deluxe",
+        "rent": 2500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "492153c4-6bfd-4a44-a56d-551ad6b8229e",
+        "number": "02",
+        "room_type": "Deluxe",
+        "rent": 2500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "e1f74958-2159-4c85-a0ec-420c6af879ef",
+        "number": "03",
+        "room_type": "Deluxe",
+        "rent": 2500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "beabfc35-8d5c-4629-ac50-23f93f505fb1",
+        "number": "04",
+        "room_type": "Deluxe",
+        "rent": 2500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "e066e53f-4936-4b7c-a36c-49d905a88d0c",
+        "number": "05",
+        "room_type": "Deluxe",
+        "rent": 2500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "b1edf886-eeee-4949-a044-1f3789b1d3b4",
+        "number": "06",
+        "room_type": "Deluxe",
+        "rent": 2500000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "b3481f8b-a8e6-4cb8-aa0a-7050bf7da0b5",
+    "owner": "owner-a",
+    "name": "Kos Paviliun Tomang",
+    "location": "Tomang",
+    "address": "Area Tomang, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar praktis untuk mahasiswa di area Tomang. Tersedia dapur bersama dan area parkir. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1200000,
+    "gender_policy": "mixed",
+    "room_size": "3 × 3 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "furniture",
+      "shared_kitchen",
+      "parking"
+    ],
+    "images": [
+      {
+        "id": "57131e66-e81d-4472-a3a9-542b3bc30b97",
+        "image_path": "assets/images/room-9.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Paviliun"
+      },
+      {
+        "id": "ebef6c87-0964-4415-a5ff-9fa196f2d6d1",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Paviliun"
+      },
+      {
+        "id": "fde08b38-e8f3-47ef-a07e-c24ae55a991f",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Paviliun"
+      }
+    ],
+    "rules": [
+      {
+        "id": "167755db-58db-4823-aafa-575ceca89109",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "8aa00d04-c2d3-4e5a-adcf-c0aa7b0640d8",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "44bd97be-0ea2-4ce8-adba-a73ce7423a31",
+        "name": "Pusat aktivitas Tomang",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "5beb30a1-aa73-4f7d-a5b6-0abb1ef58bd7",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1200000,
+        "operational_status": "available"
+      },
+      {
+        "id": "a7f06ce6-c8a0-4b65-aa55-3a82bcf022e6",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1200000,
+        "operational_status": "available"
+      },
+      {
+        "id": "79c31afd-fa2c-4c2d-a42f-9adeedae946c",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1200000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c6562fac-c5e2-4a18-a336-b67a9c07d2ed",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1200000,
+        "operational_status": "available"
+      },
+      {
+        "id": "9a67dc4b-f1d2-4b04-a0af-5dfb8df4fa0d",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1200000,
+        "operational_status": "available"
+      },
+      {
+        "id": "858a8546-85f3-41c9-ab7a-827029263a67",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1200000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "bcb53cec-fe01-4f6d-a8f2-f9922d217a98",
+    "owner": "owner-b",
+    "name": "Kos Seroja Tomang",
+    "location": "Tomang",
+    "address": "Area Tomang, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar nyaman untuk bekerja dan beristirahat di area Tomang. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1700000,
+    "gender_policy": "female",
+    "room_size": "3 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom"
+    ],
+    "images": [
+      {
+        "id": "4fae5ec1-37d8-498d-acbe-be0219788328",
+        "image_path": "assets/images/room-10.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Seroja"
+      },
+      {
+        "id": "c7755c9f-43fe-4cee-a19b-e89edbfef080",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Seroja"
+      },
+      {
+        "id": "8bd978ed-e411-4446-ad9f-aec0ad92343a",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Seroja"
+      }
+    ],
+    "rules": [
+      {
+        "id": "84432f5b-fef1-4869-a6bb-be33e30755a8",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "8c5eacd5-733c-4f50-a1f1-2974c67084ac",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "c41bb983-43f0-4404-a658-f6981d42efba",
+        "name": "Pusat aktivitas Tomang",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "7dce4c35-8b90-4ed7-a5f4-17ef5cc504c6",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "770d9f09-20d6-4414-afec-c3d91c6094dd",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c56c45e7-31ed-48c1-ae44-ea304a308ebb",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "af471704-1b41-46bc-a5f7-5c5453a6b126",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "30d5723d-055e-43c7-a041-620e8b8c8846",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1700000,
+        "operational_status": "available"
+      },
+      {
+        "id": "38046e7e-be4d-4126-a482-922601567984",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1700000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "b1647735-a04f-4d86-ab40-2301ee0db989",
+    "owner": "owner-a",
+    "name": "Kos Senja Tomang",
+    "location": "Tomang",
+    "address": "Area Tomang, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar dengan ruang pribadi yang tertata di area Tomang. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2150000,
+    "gender_policy": "male",
+    "room_size": "3.5 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "shared_kitchen"
+    ],
+    "images": [
+      {
+        "id": "87b03e5d-43ad-422b-a3eb-df81d13c120f",
+        "image_path": "assets/images/room-11.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Senja"
+      },
+      {
+        "id": "d13ded0b-680a-4f66-aae5-3bb4def8dfe4",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Senja"
+      },
+      {
+        "id": "7b32b812-b9b3-49af-a92c-e71b492d0048",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Senja"
+      }
+    ],
+    "rules": [
+      {
+        "id": "12144d96-7c18-41d2-a5f1-b4ce6d3163c5",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "5b6a987f-ea56-423e-a521-cbb392056644",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "f2ae1d06-8c6f-46d2-a869-44122dbd6640",
+        "name": "Pusat aktivitas Tomang",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "d9582272-01d5-43d1-a141-42d9e3065556",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 2150000,
+        "operational_status": "available"
+      },
+      {
+        "id": "23f53bb9-e476-4023-acbe-96b621c30f80",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 2150000,
+        "operational_status": "available"
+      },
+      {
+        "id": "939d40b8-8b80-4dfe-a48d-cc66c082b809",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 2150000,
+        "operational_status": "available"
+      },
+      {
+        "id": "f7db9fcc-4119-4c9d-a93a-2689408ce6b6",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 2150000,
+        "operational_status": "available"
+      },
+      {
+        "id": "eec97bdb-7fad-44b4-a076-0362e55f5319",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 2150000,
+        "operational_status": "available"
+      },
+      {
+        "id": "cb53c15b-26a5-4b41-a728-855605ecf2d4",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 2150000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "a9eaabc0-4fe5-4cbc-ad79-9f63e1f2c634",
+    "owner": "owner-b",
+    "name": "Kos Mentari Tomang",
+    "location": "Tomang",
+    "address": "Area Tomang, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar untuk aktivitas harian yang lebih tenang di area Tomang. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2800000,
+    "gender_policy": "mixed",
+    "room_size": "4 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "parking",
+      "laundry"
+    ],
+    "images": [
+      {
+        "id": "f05c5383-0753-4bf2-a801-274b9b91de23",
+        "image_path": "assets/images/room-12.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Mentari"
+      },
+      {
+        "id": "d593262d-44e5-4df1-aea0-240a382e284c",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Mentari"
+      },
+      {
+        "id": "2a2552ab-7476-4586-aa92-a07e6a54ff76",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Mentari"
+      }
+    ],
+    "rules": [
+      {
+        "id": "1a1f5155-4798-4270-aaad-8a5e9854a26c",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "5efa154b-a59f-484d-a7f2-0007db02f7c5",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "edb21a06-48a6-4e73-a423-0aace07d30df",
+        "name": "Pusat aktivitas Tomang",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "556e1792-c4bc-46f9-a86b-517e26a127f3",
+        "number": "01",
+        "room_type": "Deluxe",
+        "rent": 2800000,
+        "operational_status": "available"
+      },
+      {
+        "id": "140adb72-3fb1-470b-ac30-dc562a4321cc",
+        "number": "02",
+        "room_type": "Deluxe",
+        "rent": 2800000,
+        "operational_status": "available"
+      },
+      {
+        "id": "879611c9-dce2-4ae2-adcc-64a516b1b680",
+        "number": "03",
+        "room_type": "Deluxe",
+        "rent": 2800000,
+        "operational_status": "available"
+      },
+      {
+        "id": "6585a6fb-104b-4d87-a45c-89ba45874b1a",
+        "number": "04",
+        "room_type": "Deluxe",
+        "rent": 2800000,
+        "operational_status": "available"
+      },
+      {
+        "id": "5831c700-ce0d-4c59-a8f5-8fb42f76f247",
+        "number": "05",
+        "room_type": "Deluxe",
+        "rent": 2800000,
+        "operational_status": "available"
+      },
+      {
+        "id": "f8766352-3cf1-44f3-a299-ff45a637d6c3",
+        "number": "06",
+        "room_type": "Deluxe",
+        "rent": 2800000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "e0f4d600-e42a-49d0-a395-bd17f161b6e5",
+    "owner": "owner-a",
+    "name": "Kos Asri Kebon Jeruk",
+    "location": "Kebon Jeruk",
+    "address": "Area Kebon Jeruk, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar praktis untuk mahasiswa di area Kebon Jeruk. Tersedia dapur bersama dan area parkir. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1000000,
+    "gender_policy": "mixed",
+    "room_size": "3 × 3 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "furniture",
+      "shared_kitchen",
+      "parking"
+    ],
+    "images": [
+      {
+        "id": "ed1b0bc3-fbbc-4881-a07a-a5b003b210de",
+        "image_path": "assets/images/room-1.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Asri"
+      },
+      {
+        "id": "ab2e4bde-e189-48ea-a9b0-586d229d1dae",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Asri"
+      },
+      {
+        "id": "bf3f8fee-3f4a-4758-a5ea-b1f1674d0e2b",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Asri"
+      }
+    ],
+    "rules": [
+      {
+        "id": "0df58cce-7004-409c-ae2b-5df96545f85b",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "b8f9dbc9-fe13-4901-a5c1-79b94ebbf657",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "617a6d69-412f-4c56-ab38-e55a3c245d13",
+        "name": "Pusat aktivitas Kebon Jeruk",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "61070d6e-2380-413c-adea-8fc964c875b0",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1000000,
+        "operational_status": "available"
+      },
+      {
+        "id": "0f6f8548-7248-4689-a5fa-516713f8d848",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1000000,
+        "operational_status": "available"
+      },
+      {
+        "id": "4b2ee686-a16d-4490-a235-9a6f94a484ed",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1000000,
+        "operational_status": "available"
+      },
+      {
+        "id": "82ef45fa-cf17-40de-a40d-9fe3cc838dd6",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1000000,
+        "operational_status": "available"
+      },
+      {
+        "id": "46d5cde7-ba56-45d0-a74f-ab679446c41e",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1000000,
+        "operational_status": "available"
+      },
+      {
+        "id": "c02d7177-0bf4-4ba1-ab58-d725c2694626",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1000000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "b82b536b-69a9-43a7-ab1d-7ba332ad10bd",
+    "owner": "owner-b",
+    "name": "Kos Beringin Kebon Jeruk",
+    "location": "Kebon Jeruk",
+    "address": "Area Kebon Jeruk, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar nyaman untuk bekerja dan beristirahat di area Kebon Jeruk. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1500000,
+    "gender_policy": "female",
+    "room_size": "3 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom"
+    ],
+    "images": [
+      {
+        "id": "9311b64d-c66d-41b8-a151-34b8e0127423",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Beringin"
+      },
+      {
+        "id": "8f1c8e9d-4d60-418b-a453-a22ec6616adb",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Beringin"
+      },
+      {
+        "id": "4147e53e-ed61-4612-af9a-7f23089cb917",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Beringin"
+      }
+    ],
+    "rules": [
+      {
+        "id": "75b0f48c-0956-4876-a582-588ec8da8112",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "6912127a-1bce-4dab-abfe-a1ffdf6be5a1",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "70f5289f-4d4e-4505-aca9-d01aacfee85c",
+        "name": "Pusat aktivitas Kebon Jeruk",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "3b7329f8-678d-4b06-a88a-a0b19c302f2c",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "7ccdef4e-c859-4aad-ac4e-ceedb6fd4a28",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "fc9520eb-ff04-4806-a032-2e8071f67ffa",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "f63a5482-362d-470b-a978-4b6f580975a4",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "eed80683-32f9-4130-a4d4-a6b55715f657",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1500000,
+        "operational_status": "available"
+      },
+      {
+        "id": "1a1c561c-c284-4bee-a72f-c5760f1d4bc5",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1500000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "8231fdbe-f2f1-456a-a154-ef9f8a207f7c",
+    "owner": "owner-a",
+    "name": "Kos Rindang Kebon Jeruk",
+    "location": "Kebon Jeruk",
+    "address": "Area Kebon Jeruk, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar dengan ruang pribadi yang tertata di area Kebon Jeruk. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1950000,
+    "gender_policy": "male",
+    "room_size": "3.5 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "shared_kitchen"
+    ],
+    "images": [
+      {
+        "id": "3b7a85e7-fb82-47d7-acfe-86efa9a51cfc",
+        "image_path": "assets/images/room-3.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Rindang"
+      },
+      {
+        "id": "d0e5d007-da33-4b6a-aa01-362263bf64c5",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Rindang"
+      },
+      {
+        "id": "e7ac2bd9-0eb7-4a4b-a813-f1d31fc2d086",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Rindang"
+      }
+    ],
+    "rules": [
+      {
+        "id": "73b6e2e3-8b8f-4c74-a22c-e6c08a5d647f",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "4595f918-876d-41a8-aacb-9f6e40bc0dcf",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "d242ab4c-1181-4775-a45d-6dde65205b87",
+        "name": "Pusat aktivitas Kebon Jeruk",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "838f9174-157d-48da-a4c8-cbeb1ff5a02b",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "1322e975-7b7c-4f27-acd3-8b125deea32e",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "5360f423-d58b-48bb-af42-0f2fce693139",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "293ebac5-cd14-4643-aa44-a22b7b5935c1",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "6dd1ec44-0b10-4e1b-af87-b1cc0022dd44",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "acc94856-7cad-4c94-a0ec-b21711a016d8",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1950000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "d8f92665-7a3b-4f43-aae0-b5e739a3e6d7",
+    "owner": "owner-b",
+    "name": "Kos Nirmala Kebon Jeruk",
+    "location": "Kebon Jeruk",
+    "address": "Area Kebon Jeruk, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar untuk aktivitas harian yang lebih tenang di area Kebon Jeruk. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2600000,
+    "gender_policy": "mixed",
+    "room_size": "4 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "parking",
+      "laundry"
+    ],
+    "images": [
+      {
+        "id": "6075649b-024e-4b99-ac24-73ab408b5e28",
+        "image_path": "assets/images/room-4.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Nirmala"
+      },
+      {
+        "id": "2dcd221b-9aa9-40d8-a7e7-8dcc4e807e6b",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Nirmala"
+      },
+      {
+        "id": "eef5c8c3-0f95-4fd8-a7fb-eb28dec8cf5a",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Nirmala"
+      }
+    ],
+    "rules": [
+      {
+        "id": "bf9d56cc-3692-459d-a9bd-5f7df23bde55",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "546ad4aa-ede0-4ff2-a7d6-b098e2d9e143",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "87d1678f-a584-42f7-a30b-d79a1e35efd4",
+        "name": "Pusat aktivitas Kebon Jeruk",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "8ea96ee1-cf26-4fda-ac99-76d67fe93bd0",
+        "number": "01",
+        "room_type": "Deluxe",
+        "rent": 2600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "16e45760-0d2b-444b-a82c-6f46271d339f",
+        "number": "02",
+        "room_type": "Deluxe",
+        "rent": 2600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "1d8338a1-718c-4a6f-a20b-1910edfcefc0",
+        "number": "03",
+        "room_type": "Deluxe",
+        "rent": 2600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "17529237-a6cd-441b-a56a-ff497b38baa2",
+        "number": "04",
+        "room_type": "Deluxe",
+        "rent": 2600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "0748e2a6-2036-4f59-ab69-03063f99d23b",
+        "number": "05",
+        "room_type": "Deluxe",
+        "rent": 2600000,
+        "operational_status": "available"
+      },
+      {
+        "id": "d6dcfb8d-1423-41b1-aff6-f76757ab5916",
+        "number": "06",
+        "room_type": "Deluxe",
+        "rent": 2600000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "d1bb7a32-79dd-4ce8-a13f-e5579a9d5262",
+    "owner": "owner-a",
+    "name": "Kos Teras Palmerah",
+    "location": "Palmerah",
+    "address": "Area Palmerah, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar praktis untuk mahasiswa di area Palmerah. Tersedia dapur bersama dan area parkir. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 950000,
+    "gender_policy": "mixed",
+    "room_size": "3 × 3 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "furniture",
+      "shared_kitchen",
+      "parking"
+    ],
+    "images": [
+      {
+        "id": "d4307a22-854e-4ecb-a807-f9c3cbe2b927",
+        "image_path": "assets/images/room-5.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Teras"
+      },
+      {
+        "id": "e361be63-8c84-4b03-a89a-c4dd31697fc5",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Teras"
+      },
+      {
+        "id": "0b52e892-71cd-46c1-a811-6351b2ae57fe",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Teras"
+      }
+    ],
+    "rules": [
+      {
+        "id": "6b9bad23-c33a-4ce7-a585-8a9eafaad7c9",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "f35bad93-816a-4055-aadf-24cecc1d3797",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "8339f4e3-12a5-4c76-ac70-ab65b22e2289",
+        "name": "Pusat aktivitas Palmerah",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "1d11fa9b-30e1-4f63-af85-fad91e6b73eb",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "7872edf7-67c2-427d-ac7b-27b5c28d0737",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "eda6d545-8dd7-49bf-a3af-7b7f83a7fc94",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "4bae91f3-c332-4f90-a54e-881f95d48b00",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "8b4c7a3e-5d9f-408f-a274-0c0f52ed64ac",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 950000,
+        "operational_status": "available"
+      },
+      {
+        "id": "3466d6cd-08b7-42c5-a0b5-19c4f3898476",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 950000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "21816e1d-13ac-4274-a729-fe8131e784ea",
+    "owner": "owner-b",
+    "name": "Kos Sakura Palmerah",
+    "location": "Palmerah",
+    "address": "Area Palmerah, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar nyaman untuk bekerja dan beristirahat di area Palmerah. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1450000,
+    "gender_policy": "female",
+    "room_size": "3 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom"
+    ],
+    "images": [
+      {
+        "id": "d441a4c7-381e-4697-ad46-07719080fdc1",
+        "image_path": "assets/images/room-6.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Sakura"
+      },
+      {
+        "id": "26f5eba0-d3fb-4694-a273-f9dc57e905db",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Sakura"
+      },
+      {
+        "id": "5b15fe74-0450-401e-a178-c228ea26dde6",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Sakura"
+      }
+    ],
+    "rules": [
+      {
+        "id": "1e9335a1-da6a-43cc-a3b2-5a987fd108e1",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "a7716820-acd1-494f-a423-70a7fa97e5e6",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "c5cee198-ca26-47ac-a906-995f97565fa0",
+        "name": "Pusat aktivitas Palmerah",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "46be57ca-0658-43d1-a0c4-31dd299ba273",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1450000,
+        "operational_status": "available"
+      },
+      {
+        "id": "9309e1e3-379f-4745-a280-9f76dd807c4a",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1450000,
+        "operational_status": "available"
+      },
+      {
+        "id": "f19e484f-6e71-4c57-aa4b-79852e54978e",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1450000,
+        "operational_status": "available"
+      },
+      {
+        "id": "b3a0560e-2fc9-4d78-a920-be2340e67170",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1450000,
+        "operational_status": "available"
+      },
+      {
+        "id": "9c7bee4f-6c09-43cd-a2f5-4a4894f71f89",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1450000,
+        "operational_status": "available"
+      },
+      {
+        "id": "10226fe4-01d8-4a5a-a565-3a343c724d49",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1450000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "568ac4b8-4db8-4b48-adfa-d0c56af02855",
+    "owner": "owner-a",
+    "name": "Kos Loka Palmerah",
+    "location": "Palmerah",
+    "address": "Area Palmerah, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar dengan ruang pribadi yang tertata di area Palmerah. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 1900000,
+    "gender_policy": "male",
+    "room_size": "3.5 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "shared_kitchen"
+    ],
+    "images": [
+      {
+        "id": "b1ecee69-3b5a-4fdf-a60b-5eeb24fbed18",
+        "image_path": "assets/images/room-7.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Loka"
+      },
+      {
+        "id": "c5c06326-f2fb-4e41-acbc-9ab52791696d",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Loka"
+      },
+      {
+        "id": "dd18326a-a1c4-4f45-a533-4cbf9da3e62c",
+        "image_path": "assets/images/kitchen.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Loka"
+      }
+    ],
+    "rules": [
+      {
+        "id": "a5e436d7-f30a-4d54-a73c-af14bd16a09a",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "497bd199-fec4-4964-a055-0ee663c38d42",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "50ce332c-dcad-430f-a104-c9efb6611d83",
+        "name": "Pusat aktivitas Palmerah",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "4a23492e-c0eb-4021-ad87-556f8563b8b8",
+        "number": "01",
+        "room_type": "Standard",
+        "rent": 1900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "bf32dc56-f537-400d-a8ba-0229d1e89c1a",
+        "number": "02",
+        "room_type": "Standard",
+        "rent": 1900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "22411828-9476-4cb8-ac8a-b2448fd0c5a2",
+        "number": "03",
+        "room_type": "Standard",
+        "rent": 1900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "a4124d53-bb05-495c-a082-566b0dbeee9b",
+        "number": "04",
+        "room_type": "Standard",
+        "rent": 1900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "698d8ec9-168f-4633-aef1-77fe6c65ed0d",
+        "number": "05",
+        "room_type": "Standard",
+        "rent": 1900000,
+        "operational_status": "available"
+      },
+      {
+        "id": "5ade532a-b585-4a00-a44c-3e6ddd673913",
+        "number": "06",
+        "room_type": "Standard",
+        "rent": 1900000,
+        "operational_status": "maintenance"
+      }
+    ]
+  },
+  {
+    "id": "8efc82a5-de19-4ee5-aa49-4a973f3cfddf",
+    "owner": "owner-b",
+    "name": "Kos Puspa Palmerah",
+    "location": "Palmerah",
+    "address": "Area Palmerah, Jakarta Barat (alamat ilustrasi)",
+    "description": "Pilihan kamar untuk aktivitas harian yang lebih tenang di area Palmerah. AC dan kamar mandi dalam tersedia. Listing contoh untuk presentasi NgekosAja.com; nama, alamat, harga, ketersediaan, dan foto bersifat ilustrasi, bukan penawaran sewa terverifikasi.",
+    "base_rent": 2550000,
+    "gender_policy": "mixed",
+    "room_size": "4 × 4 m",
+    "publication_status": "published",
+    "facilities": [
+      "wifi",
+      "ac",
+      "furniture",
+      "private_bathroom",
+      "parking",
+      "laundry"
+    ],
+    "images": [
+      {
+        "id": "63d662f3-4682-4263-a6d2-bd81d4ea84d9",
+        "image_path": "assets/images/room-8.jpg",
+        "position": 0,
+        "alt_text": "Foto ilustrasi kamar Puspa"
+      },
+      {
+        "id": "cfa77ca2-c8c8-455b-a1fb-c6b3b9f7349c",
+        "image_path": "assets/images/bathroom.jpg",
+        "position": 1,
+        "alt_text": "Foto ilustrasi fasilitas Puspa"
+      },
+      {
+        "id": "2cdba68d-b2bf-4fd6-a915-7ddb7aa72c60",
+        "image_path": "assets/images/room-2.jpg",
+        "position": 2,
+        "alt_text": "Foto ilustrasi fasilitas Puspa"
+      }
+    ],
+    "rules": [
+      {
+        "id": "a8b2362c-46a3-4131-a168-deddaa15a861",
+        "rule_text": "Jaga ketenangan dan kebersihan area bersama.",
+        "position": 0
+      },
+      {
+        "id": "455edb1d-8318-4015-aae6-2050f4677d80",
+        "rule_text": "Tamu mengikuti ketentuan dan jam kunjungan pengelola.",
+        "position": 1
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "ee219bed-d1db-479b-a061-70767235a66b",
+        "name": "Pusat aktivitas Palmerah",
+        "distance_label": "Sekitar 10 menit berjalan kaki (ilustrasi)",
+        "is_illustrative": true
+      }
+    ],
+    "rooms": [
+      {
+        "id": "238e7175-8ab3-49f3-ab48-6f2d2a81aa06",
+        "number": "01",
+        "room_type": "Deluxe",
+        "rent": 2550000,
+        "operational_status": "available"
+      },
+      {
+        "id": "7acd09a2-9335-47f7-adc8-7f3a25439bbd",
+        "number": "02",
+        "room_type": "Deluxe",
+        "rent": 2550000,
+        "operational_status": "available"
+      },
+      {
+        "id": "68279177-a8a5-4d82-a1d2-e37a80b384da",
+        "number": "03",
+        "room_type": "Deluxe",
+        "rent": 2550000,
+        "operational_status": "available"
+      },
+      {
+        "id": "051cb0e2-b678-495d-ad24-90f9397c7660",
+        "number": "04",
+        "room_type": "Deluxe",
+        "rent": 2550000,
+        "operational_status": "available"
+      },
+      {
+        "id": "6ad7336e-8468-44b9-a2cf-cea7b3d1cc34",
+        "number": "05",
+        "room_type": "Deluxe",
+        "rent": 2550000,
+        "operational_status": "available"
+      },
+      {
+        "id": "74b4ec45-d860-4bd4-ae69-950d1c9b4b60",
+        "number": "06",
+        "room_type": "Deluxe",
+        "rent": 2550000,
+        "operational_status": "maintenance"
+      }
+    ]
+  }
+]

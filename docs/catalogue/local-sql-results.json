@@ -1,0 +1,15 @@
+{
+  "scope": "disposable-local-postgresql-auth-storage-adapters",
+  "cloud_calls": 0,
+  "emails_requested": 0,
+  "passed": [
+    "Missing master facility aborts before any listing is inserted.",
+    "All 16 migrations: insert 20 published properties, 120 rooms (100 available), all images/facilities/rules; existing Auth/financial/automation rows unchanged.",
+    "Repeated insertion refuses collisions and leaves counts unchanged.",
+    "Owner A and Owner B see exactly their own 10 properties/60 rooms; cross-owner direct access/update denied.",
+    "Anonymous public catalogue returns 20 safe projections, location filter and second page; base tables denied.",
+    "Authenticated prospect can browse all published listings while direct property ownership data stays hidden."
+  ],
+  "failed": [],
+  "checked_at": "2026-12-02T15:27:55.432Z"
+}

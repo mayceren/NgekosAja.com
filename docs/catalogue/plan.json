@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-02T15:27:39.502Z",
+  "target": {
+    "ref": "wfmhsbdfdcugxblqsaob",
+    "name": "ngekosaja-development"
+  },
+  "status": "ready-for-approval",
+  "fingerprint": "293c202e2cf70f9757921b919f93b0bba678f26cde72966ec01da5a3d2ca43bc",
+  "counts": {
+    "properties": 20,
+    "rooms": 120,
+    "available_rooms": 100,
+    "property_images": 60,
+    "property_rules": 40,
+    "property_landmarks": 20,
+    "property_facilities": 95
+  },
+  "preflight": {
+    "facility_codes": [
+      "ac",
+      "furniture",
+      "laundry",
+      "parking",
+      "private_bathroom",
+      "shared_kitchen",
+      "wifi"
+    ],
+    "migrations": 16,
+    "owners": [
+      {
+        "key": "owner-a",
+        "ready": true
+      },
+      {
+        "key": "owner-b",
+        "ready": true
+      }
+    ],
+    "published_listings": 1,
+    "rls_enabled": true,
+    "target_name_collisions": 0,
+    "target_properties": 0
+  },
+  "remote_mutations": false,
+  "auth_calls": 0,
+  "emails_requested": 0,
+  "apply_command": "node scripts/catalogue-listings.mjs --apply --approve-remote=293c202e2cf70f9757921b919f93b0bba678f26cde72966ec01da5a3d2ca43bc"
+}

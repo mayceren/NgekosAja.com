@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-02T15:32:00.394Z",
+  "scope": "cloud-anonymous-catalogue-read-only",
+  "target": {
+    "ref": "wfmhsbdfdcugxblqsaob",
+    "name": "ngekosaja-development"
+  },
+  "fingerprint": "293c202e2cf70f9757921b919f93b0bba678f26cde72966ec01da5a3d2ca43bc",
+  "auth_calls": 0,
+  "emails_requested": 0,
+  "remote_mutations": false,
+  "passed": [
+    "Twenty committed listings match approved names, prices, descriptions, room counts, local image paths and supporting data; no private identity fields.",
+    "Location filters return exactly four new listings in each of five areas.",
+    "Ascending rent, maximum-price and AC facility filters work through the actual public RPC."
+  ],
+  "failed": [
+    "Anonymous catalogue verification incomplete; inspect read-only data before any further mutation."
+  ],
+  "total_published": 21,
+  "batch_published": 20,
+  "status": "failed"
+}
