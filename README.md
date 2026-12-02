@@ -1,5 +1,16 @@
 # NgekosAja.com
 
+**Phase7 — persiapan GitHub Pages untuk public product demo.** Target `https://mayceren.github.io/NgekosAja.com/`; **belum dipublikasikan/diverifikasi live**. Build menghasilkan `dist/` dengan allowlist eksplisit dan config Demo-only tanpa key/backend connection. Workflow GitHub Actions men-deploy hanya artifact tersebut; tidak menjalankan migration, Edge deployment, email atau konfigurasi Supabase. UI/UX dan source Connected localhost existing dipertahankan.
+
+```powershell
+npm run test:pages
+npm run build
+npm run verify:pages
+npm run preview:pages
+```
+
+Buka **http://127.0.0.1:5501/NgekosAja.com/**. [Setup dan langkah commit/push/Settings Pages](docs/deployment/GITHUB_PAGES_SETUP.md), [arsitektur](docs/deployment/DEPLOYMENT_ARCHITECTURE.md), [security review](docs/deployment/SECURITY_CHECKLIST.md), [hasil test terpisah](docs/deployment/TESTING.md), [readiness](docs/deployment/PHASE7_READINESS.md). Commit/push/aktivasi Pages memerlukan persetujuan; tidak dilakukan pada persiapan lokal. Redirect Auth dan Connected publik tetap audit/persetujuan tersendiri; origin payment simulator tidak ditambahkan. GO persiapan Demo ini mengikuti keputusan hosting terbaru dan tidak menutup gate backend Phase6 berikut.
+
 Phase 6 menambahkan **Smart Automation & Intelligent Operations**: recurring invoice dan reminder server-only, follow-up keluhan, analisis aturan v3, serta Automation Center administrator read-only. **Cloud:16migration applied, pg_cron1.6.4, dua jobs/settings nonaktif. B2 langsung lulus18kelompok Cloud E2E dan postflight read-only terpisah21checks pada2Desember2026.** Delapan run nyata **manual**, bukan scheduled worker. [Hasil B2](docs/automation/CLOUD_STAGE_B.md), [completion](docs/automation/PHASE6_COMPLETION.md), [testing terpisah](docs/automation/TESTING.md), [Tahap A/ACL](docs/automation/CLOUD_STAGE_A.md). Fixture approved dibuat dan ditutup tanpa DELETE; tidak ada email, perubahan akun/password/role, settlement baru, reset, deploy ulang atau git push.
 
 **Keenam akun development login/profil/role/session/logout lulus; recurring, reminder H-3/H/overdue, waiting/ETA followups, analisis manual, A/B isolation, Realtime dan complaint Storage lulus pada scope fixture.** [Receipt actual](docs/automation/stage-b/live/callback-fixed-results.json), [postflight independen](docs/automation/stage-b/live/final-review.json), [manifest approved](docs/automation/stage-b/APPROVAL_PLAN.md), [jejak retry lokal](docs/automation/stage-b/live/APPROVED_EXECUTION.md). Empat invoice baru cancelled, schedule inactive, dua complaint resolved. Keluhan konfirmasi menunggu48jam nyata: lanjut mulai **4Desember2026 pukul18.29WIB**, dalam window72jam yang didokumentasikan. **B2 belum ditutup penuh; Stage C/aktivasi Cron dan Phase7 tetap NO-GO.** [Rencana C terpisah](docs/automation/STAGE_C_PLAN.md).

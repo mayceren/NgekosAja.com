@@ -1,0 +1,162 @@
+{
+  "recorded_at": "2026-12-02T13:58:55.108Z",
+  "scope": "local-static-deployment-preparation-only",
+  "local_head": "a56cb9cf4bb6d883b146ef78f662a5dc6c363da0",
+  "artifact": {
+    "success": true,
+    "scope": "local-static-artifact",
+    "files": 72,
+    "asset_references": 54,
+    "base_path": "/NgekosAja.com/",
+    "connected_enabled": false,
+    "credentials_found": 0,
+    "remote_operations": 0
+  },
+  "source_allowlist": 70,
+  "local_links": {
+    "files": 6,
+    "checked": 81,
+    "missing": []
+  },
+  "javascript_syntax_files": 47,
+  "protected_paths_unchanged": true,
+  "migrations": [
+    {
+      "file": "20261118000100_foundation_identity.sql",
+      "sha256": "15c9d9bede183a46a2bc4e4e4a2cc7692a0814afe17673bb5835c11a51cc1367"
+    },
+    {
+      "file": "20261118000200_properties_rooms.sql",
+      "sha256": "974b1f81adae491fb2467839b0883a5b27189dc6e2f131091e3c2e7ac24ad13d"
+    },
+    {
+      "file": "20261118000300_tenants_agreements.sql",
+      "sha256": "7e50a9045ea0a0e5eaefb01a39abe3d0967e27857aa0debdf33363bc09187b3b"
+    },
+    {
+      "file": "20261118000400_finance_promotions.sql",
+      "sha256": "7ef60886be01e0ad6278bd88cc9859cb965a054f3bab88729b53243f91ba69a1"
+    },
+    {
+      "file": "20261118000500_complaints.sql",
+      "sha256": "69582a90035a2ca00c53fd1e72504f2cba913305b6fc83d9c9e4d004991328e1"
+    },
+    {
+      "file": "20261118000600_messaging_personal_data.sql",
+      "sha256": "2319aa3cca6718c9fe0a8e1015f0e77c9413325e80b5b29371612db1ebc59d23"
+    },
+    {
+      "file": "20261118000700_atomic_business_operations.sql",
+      "sha256": "0a496879f2d18eb347993fda0b98935027831cad9e54a29c1d4cb3c07d25c7c8"
+    },
+    {
+      "file": "20261118000800_complaint_chat_notifications.sql",
+      "sha256": "da2b90721527b43b774ad69c16c21d7e8698e5006902180e55ffb64f94dde1dc"
+    },
+    {
+      "file": "20261118000900_public_catalogue_reports.sql",
+      "sha256": "5a4c093efb23ff98f3767de393e44d296a9e9b9ef9fa80cee545353a5fea1cd0"
+    },
+    {
+      "file": "20261118001000_rls_and_audit.sql",
+      "sha256": "136299d7d5862d3cc84bd91df19d87505fb64a8378ba7bcf32ff3bfbdba1f1cd"
+    },
+    {
+      "file": "20261118001100_integrity_hardening.sql",
+      "sha256": "b6519d3fac122f4d2f82b2616448a56e2c037ac399a19d4779e1282f8570a724"
+    },
+    {
+      "file": "20261119000100_final_verification_fixes.sql",
+      "sha256": "638cc63d9cf37642d2424f856996af6abb26758d52f8a4d008922d0c3854cbe3"
+    },
+    {
+      "file": "20261119000200_backend_integration.sql",
+      "sha256": "ccee330228bf97b26138c4a486b01a0e24284ae076985ef7376ad8957ace9e49"
+    },
+    {
+      "file": "20261119000300_realtime_storage.sql",
+      "sha256": "876429b3e8d8e5feb9baf0ffbe329634a33792d83a0c044c4936dd2ae1738263"
+    },
+    {
+      "file": "20261120000100_internal_payment_simulator.sql",
+      "sha256": "d2cd2c4e11dded89408a46ec86471c7f43663fc6270f4ed3f515f4396044f4b5"
+    },
+    {
+      "file": "20261202000100_smart_automation.sql",
+      "sha256": "c68514ee1dc4054d8d95c0fc67cde55916ed309f1831ec5a8f95d411a154ad2c"
+    }
+  ],
+  "terminal_test_results": {
+    "provenance": "Recorded from successful terminal commands; no suites rerun by this audit.",
+    "node": {
+      "command": "node --test tests/pages-build.test.mjs tests/backend-core.test.mjs tests/live-core.test.mjs tests/complaint-engine.test.mjs",
+      "passed": 37,
+      "failed": 0,
+      "pages_build_tests_included": 10
+    },
+    "demo_domain": {
+      "command": "node tests/domain.cjs",
+      "passed": 30,
+      "failed": 0
+    },
+    "workflow_yaml": {
+      "parser": "PyYAML BaseLoader",
+      "status": "valid",
+      "permissions_and_dist_path": "passed"
+    }
+  },
+  "browser": {
+    "local_subpath_groups": 6,
+    "demo_regression_groups": 11,
+    "responsive": [
+      {
+        "width": 1440,
+        "height": 900,
+        "public_routes": 5,
+        "dashboards": 3,
+        "overflow": false
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "public_routes": 5,
+        "dashboards": 3,
+        "overflow": false
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "public_routes": 5,
+        "dashboards": 3,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "public_routes": 5,
+        "dashboards": 3,
+        "overflow": false
+      },
+      {
+        "width": 360,
+        "height": 800,
+        "public_routes": 5,
+        "dashboards": 3,
+        "overflow": false
+      }
+    ],
+    "receipt_pdf": true,
+    "console_errors": 0,
+    "resource_errors": 0
+  },
+  "auth_mock": {
+    "groups": 51,
+    "cloud_requests_sent": 0,
+    "email_requests_sent": 0
+  },
+  "live_github_actions_run": false,
+  "live_pages_tested": false,
+  "supabase_cloud_mutations": 0,
+  "emails_sent": 0,
+  "git_push": false
+}

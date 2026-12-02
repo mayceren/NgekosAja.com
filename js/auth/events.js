@@ -10,6 +10,10 @@
     }
   }
   async function switchMode(mode) {
+    if (mode === "connected" && !A.connectedAvailable) {
+      N.toast("Versi publik ini menggunakan demo. Pilih peran untuk menjelajahi fitur.");
+      return;
+    }
     if (mode === "demo" && A.user) {
       N.toast("Keluar dari akun terlebih dahulu untuk mencoba demo.");
       return;

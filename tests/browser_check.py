@@ -1,17 +1,29 @@
 """NgekosAja 2.0 browser regression. No test packages are needed by the website itself."""
 import argparse, base64, json, os
+from urllib.parse import urlsplit
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(os.environ.get('NGEKOSAJA_TEST_OUTPUT',str(ROOT/'tests')));OUT.mkdir(parents=True,exist_ok=True)
 parser=argparse.ArgumentParser()
 parser.add_argument('--url',default='http://127.0.0.1:5500')
+parser.add_argument('--offline',action='store_true',help='Block every non-preview request before transport')
 args=parser.parse_args()
 PNG=base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a4WQAAAAASUVORK5CYII=')
-passed=[];errors=[];resources=[]
+passed=[];errors=[];resources=[];blocked_external=[]
 with sync_playwright() as p:
  browser=p.chromium.launch(headless=True)
  context=browser.new_context(viewport={'width':1440,'height':900},locale='id-ID',timezone_id='Asia/Jakarta',accept_downloads=True)
+ if args.offline:
+  origin=urlsplit(args.url)
+  assert origin.hostname in ('127.0.0.1','localhost'), 'Offline regression requires a loopback preview'
+  def offline_guard(route):
+   target=urlsplit(route.request.url)
+   if (target.scheme,target.netloc)==(origin.scheme,origin.netloc): route.continue_()
+   else:
+    blocked_external.append(target.scheme+'://'+target.netloc+target.path)
+    route.abort()
+  context.route('**/*',offline_guard)
  context.add_init_script("localStorage.setItem('ngekosaja.mode.v3','demo')")
  page=context.new_page()
  page.on('pageerror',lambda e:errors.append(str(e)))
@@ -183,6 +195,7 @@ with sync_playwright() as p:
  passed.append('Browser v1 migration preserves source, confirmed reset, mobile menu and functional bottom-sheet filter')
  assert not resources,resources
  assert not errors,errors
- result={'base_url':args.url,'passed':passed,'javascript_errors':errors,'failed_resources':resources}
+ assert not blocked_external,blocked_external
+ result={'base_url':args.url,'passed':passed,'javascript_errors':errors,'failed_resources':resources,'offline_boundary':args.offline,'blocked_external':blocked_external}
  (OUT/'browser-results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps(result,ensure_ascii=True,indent=2));browser.close()

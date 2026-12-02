@@ -398,10 +398,10 @@
   N.navbar = (active) =>
     A.mode === "connected"
       ? A.navbar(active)
-      : '<div class="demo-mode-bar">DEMO MODE · Data simulasi lokal <button data-auth-action="connected">Kembali ke akun sungguhan</button></div>' +
+      : `<div class="demo-mode-bar">DEMO MODE · Data simulasi lokal ${A.connectedAvailable ? '<button data-auth-action="connected">Kembali ke akun sungguhan</button>' : '<button data-action="roles">Jelajahi peran demo</button>'}</div>` +
         oldNavbar(active);
   N.footer = () => (A.mode === "connected" ? A.footer() : oldFooter());
   N.dashboardShell = (page, body) =>
-    '<div class="demo-mode-bar">DEMO MODE · Tidak terhubung ke backend <button data-auth-action="connected">Kembali ke akun sungguhan</button></div>' +
+    `<div class="demo-mode-bar">DEMO MODE · Tidak terhubung ke backend ${A.connectedAvailable ? '<button data-auth-action="connected">Kembali ke akun sungguhan</button>' : '<button data-action="roles">Ganti peran demo</button>'}</div>` +
     oldDashboard(page, body);
 })(window.NA, window.NK);
