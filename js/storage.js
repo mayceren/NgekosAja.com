@@ -3,7 +3,18 @@
 const KEY='ngekosaja.demo.v2';let state,volatile=false;N.STORAGE_KEY=KEY;N.storageWarning='';
 try{const raw=localStorage.getItem(KEY),old=localStorage.getItem('ngekosaja.demo.v1');state=raw?N.migrate(JSON.parse(raw)):old?N.migrate(JSON.parse(old)):N.seed();N.migrated=!raw&&!!old;localStorage.setItem(KEY,JSON.stringify(state));}catch(e){state=state||N.seed();volatile=true;N.storageWarning='Penyimpanan tidak tersedia. Sesi memakai data sementara; data lama tidak dihapus.';}
 N.state=()=>state;
-N.update=fn=>{if(window.NA?.mode==='connected')throw new Error('Aksi data demo tidak tersedia pada Connected Mode.');const next=JSON.parse(JSON.stringify(state)),result=fn(next);if(!volatile){try{localStorage.setItem(KEY,JSON.stringify(next));}catch(e){throw new Error('Penyimpanan penuh atau tidak tersedia. Perubahan dibatalkan; gunakan foto lebih kecil.');}}state=next;return result;};
+N.update=(fn, {persistent = false} = {})=>{
+ if(window.NA?.mode==='connected')throw new Error('Aksi data demo tidak tersedia pada Connected Mode.');
+ if(persistent){
+  let stored;
+  try{stored=localStorage.getItem(KEY);}catch{}
+  if(volatile||stored==null)throw new Error('Penyimpanan browser tidak tersedia. Perubahan dibatalkan.');
+  if(stored!==JSON.stringify(state))throw new Error('Data demo berubah di tab lain. Muat ulang sebelum mencoba lagi.');
+ }
+ const next=JSON.parse(JSON.stringify(state)),result=fn(next);
+ if(!volatile){try{localStorage.setItem(KEY,JSON.stringify(next));}catch(e){throw new Error(persistent?'Penyimpanan penuh atau tidak tersedia. Perubahan dibatalkan.':'Penyimpanan penuh atau tidak tersedia. Perubahan dibatalkan; gunakan foto lebih kecil.');}}
+ state=next;return result;
+};
 N.reset=()=>{if(window.NA?.mode==='connected')throw new Error('Reset hanya tersedia pada Demo Mode.');const next=N.seed();if(!volatile)localStorage.setItem(KEY,JSON.stringify(next));state=next;};
 N.property=id=>state.properties.find(p=>p.id===id);N.tenant=id=>state.tenants.find(t=>t.id===id);N.owner=id=>state.owners.find(o=>o.id===id);N.room=(pid,rid)=>N.property(pid)?.rooms.find(r=>r.id===rid);
 N.actorId=()=>state.role==='owner'?state.activeOwnerId:state.role==='tenant'?state.activeTenantId:state.role==='admin'?'admin':state.activeUserId||'guest';
@@ -17,8 +28,18 @@ N.visible=group=>{if(state.role==='admin')return [...state[group]];if(state.role
 N.log=(s,text,oid)=>{s.activities.unshift({id:N.id('act'),text,ownerId:oid||s.activeOwnerId,actorId:N.actorId(),date:new Date().toISOString()});s.activities=s.activities.slice(0,150);};
 N.notify=(s,userId,key,title,text,link,invoiceId='')=>{if(!s.notifications.some(n=>n.key===key&&n.userId===userId))s.notifications.unshift({id:N.id('notice'),userId,key,title,text,link,invoiceId,read:false,date:new Date().toISOString()});};
 N.setRole=(role,id)=>{if(!['guest','tenant','owner','admin'].includes(role))throw new Error('Peran tidak valid.');if(role==='tenant'&&!N.tenant(id||state.activeTenantId))throw new Error('Pilih penghuni yang tersedia.');if(role==='owner'&&!N.owner(id||state.activeOwnerId))throw new Error('Pilih pemilik yang tersedia.');N.update(s=>{s.role=role;if(role==='tenant')s.activeTenantId=id||s.activeTenantId;if(role==='owner')s.activeOwnerId=id||s.activeOwnerId;s.activeUserId=role==='guest'?(s.users.some(u=>u.id===id&&u.role==='guest')?id:'guest'):role==='owner'?s.activeOwnerId:role==='tenant'?s.activeTenantId:'admin';s.demoReminder=false;s.compare=[];});};
-N.registerDemo=f=>{if(!f.name?.trim()||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email||'')||!['guest','tenant','owner'].includes(f.role)||!f.consent)throw new Error('Lengkapi profil demo dan setujui ketentuan.');if(state.users.some(u=>u.email.toLowerCase()===f.email.trim().toLowerCase()))throw new Error('Email demo sudah terdaftar. Pilih akun pada halaman Masuk.');const id=N.update(s=>{const id=N.id(f.role),u={id,name:f.name.trim(),email:f.email.trim(),role:f.role,phone:''};s.users.push(u);if(f.role==='owner')s.owners.push({...u});if(f.role==='tenant')s.tenants.push({...u,propertyId:'',roomId:'',ownerId:'',leaseStatus:'Belum menempati',rent:0,joinedAt:N.dateKey(),endDate:'',paymentDay:5});return id;});N.setRole(f.role,id);return id;};
-N.saveSettings=f=>N.update(s=>{const id=N.actorId(),u=s.users.find(u=>u.id===id);if(!f.name?.trim())throw new Error('Nama profil wajib diisi.');u.name=f.name.trim();const mirror=s.owners.find(o=>o.id===id)||s.tenants.find(t=>t.id===id);if(mirror)mirror.name=u.name;s.settings[id]={...s.settings[id],notifications:!!f.notifications,compact:!!f.compact};});
+N.registerDemo=f=>{if(!f.name?.trim()||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email||'')||!['guest','tenant','owner'].includes(f.role)||!f.consent)throw new Error('Lengkapi profil demo dan setujui ketentuan.');if(state.users.some(u=>u.email.toLowerCase()===f.email.trim().toLowerCase()))throw new Error('Email demo sudah terdaftar. Pilih akun pada halaman Masuk.');const id=N.update(s=>{const id=N.id(f.role),u={id,name:f.name.trim(),email:f.email.trim(),role:f.role,phone:'',selfRegistered:true};s.users.push(u);if(f.role==='owner')s.owners.push({...u});if(f.role==='tenant')s.tenants.push({...u,propertyId:'',roomId:'',ownerId:'',leaseStatus:'Belum menempati',rent:0,joinedAt:N.dateKey(),endDate:'',paymentDay:5});return id;});N.setRole(f.role,id);return id;};
+N.saveSettings=f=>N.update(s=>{
+ const id=N.actorId(),user=s.users.find(u=>u.id===id),name=f.name?.trim();
+ if(!user||!name||name.length>70)throw new Error('Isi nama profil, maksimal 70 karakter.');
+ const phone=f.phone?.trim();
+ if(phone&&!/^[+0-9 -]{8,18}$/.test(phone))throw new Error('Nomor kontak memakai 8–18 karakter angka, +, spasi, atau tanda hubung.');
+ const fields=phone===undefined?{name}:{name,phone};
+ Object.assign(user,fields);
+ const mirror=s.owners.find(o=>o.id===id)||s.tenants.find(t=>t.id===id);
+ if(mirror)Object.assign(mirror,fields);
+ s.settings[id]={...s.settings[id],notifications:!!f.notifications,compact:!!f.compact};
+});
 N.toggleFavorite=id=>{if(!N.property(id))throw new Error('Listing tidak ditemukan.');N.update(s=>{const key=N.actorId(),ids=s.favorites[key]||[];s.favorites[key]=ids.includes(id)?ids.filter(x=>x!==id):[...ids,id];});};N.favoriteIds=()=>state.favorites[N.actorId()]||[];
 N.toggleCompare=id=>N.update(s=>{if(!N.property(id))throw new Error('Listing tidak ditemukan.');if(s.compare.includes(id))s.compare=s.compare.filter(x=>x!==id);else{if(s.compare.length===3)throw new Error('Maksimal tiga kos. Hapus salah satu pilihan terlebih dahulu.');s.compare.push(id);}});
 N.rememberSearch=q=>{const text=q.trim().slice(0,80);if(text)N.update(s=>{const id=N.actorId();s.recentSearches[id]=[text,...(s.recentSearches[id]||[]).filter(x=>x!==text)].slice(0,5);});};

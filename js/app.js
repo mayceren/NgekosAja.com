@@ -50,6 +50,9 @@ document.addEventListener('click',async event=>{
  case 'sidebar':{const layout=document.querySelector('.dashboard-layout'),open=layout.classList.toggle('sidebar-open');document.querySelector('[data-action=sidebar]')?.setAttribute('aria-expanded',open);break;}
  case 'collapse-sidebar':N.update(s=>{const key=N.actorId();s.settings[key]={...s.settings[key],sidebar:!s.settings[key]?.sidebar};});N.render();break;
  case 'guide':N.guideModal();break;
+ case 'account-delete':N.openAccountDeletion();break;
+ case 'account-delete-next':N.showDemoDeletionConfirmation();break;
+ case 'account-feedback':N.openAccountFeedback();break;
  case 'guide-step':N.setRole(el.dataset.role,el.dataset.role==='owner'?'o1':el.dataset.role==='tenant'?'t1':'guest');N.closeModal();N.navigate(el.dataset.path);break;
  case 'reset':N.confirm('Mulai ulang data demo versi 2?','Semua perubahan versi 2, foto unggahan, dan pesan akan direset. Salinan data versi 1 tetap dipertahankan sebagai cadangan migrasi.','reset-confirm');break;
  case 'reset-confirm':N.reset();N.selectedConversation='';N.pagination={};N.marketplaceFilters=N.defaultFilters();N.financeFilter={property:'all',from:'',to:'',months:6};N.closeModal();N.navigate('');N.render();N.toast('Data demo dikembalikan ke kondisi awal.');break;
@@ -133,6 +136,11 @@ document.addEventListener('submit',async event=>{
  case 'register-form':N.registerDemo(d);N.navigate(targetRolePath());N.toast('Profil demo dibuat. Tidak ada kata sandi yang disimpan.');break;
  case 'forgot-form':{const u=N.state().users.find(u=>u.id===d.account);N.modal('Akses akun demo',`<p class="modal-description">${N.e(u.name)} tidak memerlukan kata sandi di Demo Produk. Tidak ada email yang dikirim.</p><button class="btn btn-primary btn-full" data-action="login-selected" data-id="${u.id}">Lanjut sebagai ${N.e(u.name)} ${N.icon('arrow')}</button>`);break;}
  case 'settings-form':N.saveSettings({...d,notifications:fd.has('notifications'),compact:fd.has('compact')});N.refresh('Profil dan preferensi akun diperbarui.');break;
+ case 'demo-delete-form':N.deleteDemoAccount(form.dataset.actor,d.confirmation);N.selectedConversation='';N.pendingPayment=null;N.demoDeletionNotice=true;N.closeModal();N.navigate('login');break;
+ case 'demo-feedback-form':{
+  N.saveDemoFeedback(form.dataset.actor,d);form.hidden=true;
+  const success=document.getElementById('demo-feedback-success');success.hidden=false;success.querySelector('[role=status]').focus();break;
+ }
  case 'property-form':N.saveProperty({...d,facilities:fd.getAll('facilities'),photo:await N.readImage(form.elements.photo.files[0])},form.dataset.id||null);N.refresh('Properti disimpan. Marketplace mengikuti data terbaru.');break;
  case 'room-filter':N.roomFilter=d;N.render();break;
  case 'room-form':N.setRoom(form.dataset.property,form.dataset.id,{...d,facilities:fd.getAll('facilities')});N.refresh('Informasi dan status kamar diperbarui.');break;
@@ -150,7 +158,7 @@ document.addEventListener('submit',async event=>{
  case 'reopen-form':N.reopenComplaint(form.dataset.id,d.note);N.refresh('Laporan dibuka kembali untuk ditinjau pengelola.');break;
  case 'chat-search-form':N.chatQuery=d.query;N.render();break;
  case 'chat-form':N.sendMessage(form.dataset.id,d.message,await N.readImage(form.elements.photo.files[0]));N.render();document.getElementById('message-input')?.focus();break;
- }}catch(error){if(err)err.textContent=error.message;else N.toast(error.message,true);}finally{if(button?.isConnected)button.disabled=false;}
+ }}catch(error){if(err){err.textContent=error.message;if(err.hasAttribute('tabindex'))err.focus();}else N.toast(error.message,true);}finally{if(button?.isConnected)button.disabled=false;}
 });
 // Account recovery action is kept outside the generic switch so it can share login behavior.
 document.addEventListener('click',event=>{const el=event.target.closest('[data-action=login-selected]');if(!el)return;const u=N.state().users.find(u=>u.id===el.dataset.id);if(u)changeRole(u.role,u.id);});
@@ -170,8 +178,12 @@ document.addEventListener('change',async event=>{const el=event.target;try{
 let inputTimer;
 document.addEventListener('input',event=>{const el=event.target;if(el.matches('#complaint-form [name=title],#complaint-form [name=description]')){clearTimeout(inputTimer);inputTimer=setTimeout(N.showLiveAnalysis,260);}if(el.matches('#filter-form [name=query]')){clearTimeout(inputTimer);const query=el.value;inputTimer=setTimeout(()=>{N.marketplaceFilters.query=query;N.renderResults();N.observeCards();},180);}});
 document.addEventListener('keydown',event=>{if(event.key==='Enter'&&event.target.matches('.chart-point'))event.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));const modal=document.querySelector('.modal');if(!modal)return;if(event.key==='Escape'){N.closeModal();return;}if(event.key==='Tab'){const controls=[...modal.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea')].filter(e=>e.offsetParent!==null),first=controls[0],last=controls.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}}});
-window.addEventListener('hashchange',()=>{N.closeModal();document.body.classList.remove('filter-is-open');N.render();window.scrollTo(0,0);document.getElementById('main')?.focus({preventScroll:true});});
+window.addEventListener('hashchange',()=>{N.closeModal();if(N.route()[0]!=='login')N.demoDeletionNotice=false;document.body.classList.remove('filter-is-open');N.render();window.scrollTo(0,0);document.getElementById('main')?.focus({preventScroll:true});});
 window.addEventListener('storage',event=>{if(event.key===N.STORAGE_KEY)location.reload();});
 if(!window.NA||NA.mode==='demo'){try{N.runRecurring();N.syncReminders();}catch(error){N.storageWarning=error.message;}}
-N.render();if(window.NA)NA.start().then(()=>N.render());if(N.storageWarning)N.toast(N.storageWarning,true);if(N.migrated&&(!window.NA||NA.mode==='demo'))N.toast('Data versi 1 berhasil dimigrasikan. Salinan lama tetap disimpan.');
+const showWelcome=N.prepareOnboarding();
+N.render();
+if(window.NA)NA.start().then(()=>{N.render();showWelcome();});
+else showWelcome();
+if(N.storageWarning)N.toast(N.storageWarning,true);if(N.migrated&&(!window.NA||NA.mode==='demo'))N.toast('Data versi 1 berhasil dimigrasikan. Salinan lama tetap disimpan.');
 })(window.NK);

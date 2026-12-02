@@ -80,6 +80,10 @@ npm run dev
 
 Buka **http://127.0.0.1:5500/**. Server hanya melayani file publik dan menolak secret, tooling serta file internal. VS Code Live Server pada port 5500 juga dapat digunakan tanpa build. Membuka index.html melalui file:// hanya mendukung Demo Produk; Supabase Auth memerlukan HTTP dan internet. Gunakan origin yang sama sepanjang sesi.
 
+Pada kunjungan pertama ke beranda, onboarding memperkenalkan pencarian kos, pembayaran simulasi, dan pengelolaan kos. Untuk membukanya kembali, pilih **Kenali NgekosAja** di footer. Lihat [dokumentasi onboarding](docs/onboarding/ONBOARDING_IMPLEMENTATION.md) dan [panduan pengujian dan screenshot](docs/onboarding/TESTING.md).
+
+Pengaturan akun Demo menyediakan feedback lokal dan penghapusan profil yang dibuat sendiri tanpa riwayat bisnis. [Laporan prototyping BAB 2](docs/prototype/BAB_2_PROTOTYPING.md) memuat audit kedua mode, hasil pengujian, dan indeks screenshot.
+
 ## Installation & Configuration
 
 config/runtime.js berisi Project URL dan Publishable Key yang memang publik. Untuk checkout baru, ikuti bentuk config/runtime.example.js. Jangan menambahkan service role key, server secret atau password database ke frontend.

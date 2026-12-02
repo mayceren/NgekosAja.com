@@ -39,7 +39,7 @@
         "",
       )}</nav><div class="nav-actions">${A.user ? `<a class="connected-account-link" href="#/account/profile" aria-label="Buka profil akun">${N.avatar(A.profile?.display_name)}<span>${e(A.profile?.display_name)}</span></a>` : '<a class="login-btn" href="#/login">Masuk</a><a class="btn btn-primary btn-sm" href="#/register">Daftar</a><button class="demo-pill" data-auth-action="demo">Coba Demo</button>'}<button class="icon-btn mobile-menu" data-auth-action="menu" aria-label="Buka menu navigasi" aria-expanded="false">${N.icon("menu")}</button></div></div></header>`;
   A.footer = () =>
-    `<footer class="footer connected-footer"><div class="container"><div>${N.logo()}<p>Cari kos, bayar sewa, kelola semua dalam satu tempat.</p></div><div><a href="#/privacy">Privasi & ketentuan</a><a href="#/help">Bantuan</a>${A.user ? "" : '<button class="text-btn" data-auth-action="demo">Jelajahi demo terpisah</button>'}</div><small>© ${new Date().getFullYear()} NgekosAja.com</small></div></footer>`;
+    `<footer class="footer connected-footer"><div class="container"><div>${N.logo()}<p>Cari kos, bayar sewa, kelola semua dalam satu tempat.</p></div><div><a href="#/privacy">Privasi & ketentuan</a><a href="#/help">Bantuan</a><button class="text-btn" type="button" data-open-onboarding>Kenali NgekosAja</button>${A.user ? "" : '<button class="text-btn" data-auth-action="demo">Jelajahi demo terpisah</button>'}</div><small>© ${new Date().getFullYear()} NgekosAja.com</small></div></footer>`;
   A.authPage = (page) => {
     let title = "Senang bertemu lagi.",
       intro = "Masuk ke akunmu dan lanjutkan cerita yang lebih tertata.",
@@ -154,7 +154,10 @@
     } else {
       content = `<section class="panel"><h2>Identitas dan kontak</h2>${form("profile", input("name", "Nama lengkap", "text", 'required maxlength="70" autocomplete="name"', p.display_name) + input("phone", "Nomor kontak", "tel", 'maxlength="18" autocomplete="tel" placeholder="0812 3456 7890"', p.phone || "") + end("Simpan profil"))}</section>`;
     }
-    return `${N.heading("AKUN / " + current.title.toUpperCase(), current.title, current.description)}<div class="connected-profile-forms connected-account-content">${content}</div>`;
+    const management = current.id === "profile"
+      ? `<section class="panel settings-links" aria-label="Tindakan akun">${N.accountActions()}</section>`
+      : "";
+    return `${N.heading("AKUN / " + current.title.toUpperCase(), current.title, current.description)}<div class="connected-profile-forms connected-account-content">${content}${management}</div>`;
   };
   A.workspace = (route, page) => {
     const role = ["owner", "tenant", "admin"].includes(route)

@@ -1,0 +1,54 @@
+.settings-links .account-feedback-link {
+  color: var(--forest);
+}
+
+.settings-links .account-danger-link,
+.settings-links .account-danger-link .icon {
+  color: var(--danger);
+}
+
+.connected-account-content .settings-links {
+  margin-top: 0;
+}
+
+.account-action-modal .modal-head h2 {
+  color: var(--forest);
+}
+
+.account-action-modal .modal-head .icon-btn,
+.account-action-modal .modal-description,
+.account-action-modal .field {
+  color: var(--primary);
+}
+
+.account-action-modal .modal-description {
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.account-action-modal .modal-actions .btn {
+  min-height: 44px;
+  font-size: 12px;
+}
+
+.account-action-modal [role="status"],
+.demo-account-status {
+  color: var(--forest);
+}
+
+.demo-account-status {
+  margin-bottom: 16px;
+}
+
+#demo-delete-form .form-error:empty,
+#demo-feedback-form .form-error:empty {
+  display: none;
+}
+
+#demo-feedback-form .form-grid .field {
+  min-width: 0;
+}
+
+#demo-feedback-form textarea {
+  resize: vertical;
+}

@@ -56,8 +56,12 @@
             const close = document.querySelector('.modal [data-action="close-modal"]');
             close?.removeAttribute("data-action");
             if (close) close.dataset.authAction = "logout-cancel";
-          } else if (action === "logout-cancel") {
+          } else if (action === "logout-cancel" || action === "account-close") {
             N.closeModal();
+          } else if (action === "account-delete" && A.user) {
+            N.openAccountDeletion();
+          } else if (action === "account-feedback" && A.user) {
+            N.openAccountFeedback();
           } else if (action === "logout-confirm") {
             if (!A.user || el.disabled || !el.closest(".modal")) return;
             el.disabled = true;

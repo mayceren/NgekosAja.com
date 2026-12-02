@@ -17,6 +17,7 @@ with sync_playwright() as p:
  context.route('https://*.supabase.co/**',boundary)
  page=context.new_page();page.on('pageerror',lambda error:errors.append(str(error)))
  page.goto(ORIGIN);page.wait_for_function('NA.ready')
+ page.get_by_role('button',name='Lewati onboarding').click()
  description=page.locator('meta[name=description]').get_attribute('content')
  assert not ACADEMIC.search(description);assert 'NgekosAja.com' in description
  for width in [1440,390]:
